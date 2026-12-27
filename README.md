@@ -7,12 +7,21 @@
   <img src="assets/hero.gif" width="100%" alt="Santhosh R — Software Engineer, AI and Full-Stack Developer, with an animated Earth and orbital path">
 </picture>
 
-<table width="100%" cellpadding="3" cellspacing="0">
+<!-- SINGLE SHARED PILL NAVIGATION -->
+<table role="presentation" width="100%" border="1" bordercolor="#334a80" cellpadding="4" cellspacing="0" bgcolor="#080d1d" style="width:100%; border:1px solid #334a80; border-radius:999px; border-collapse:separate; border-spacing:0; box-shadow:0 0 18px rgba(99,102,241,.20);">
 <tr>
-<td align="center"><a href="#flagship-projects"><picture><source media="(min-width: 768px)" srcset="assets/btn-projects-wide.svg"><img src="assets/btn-projects.svg" alt="Projects"></picture></a></td>
-<td align="center"><a href="https://santhosh-portfolio-gamma.vercel.app/"><picture><source media="(min-width: 768px)" srcset="assets/btn-portfolio-wide.svg"><img src="assets/btn-portfolio.svg" alt="Portfolio"></picture></a></td>
-<td align="center"><a href="https://www.linkedin.com/in/santhosh-0407rv/"><picture><source media="(min-width: 768px)" srcset="assets/btn-linkedin-wide.svg"><img src="assets/btn-linkedin.svg" alt="LinkedIn"></picture></a></td>
-<td align="center"><a href="mailto:santhosh.rv.work@gmail.com"><picture><source media="(min-width: 768px)" srcset="assets/btn-email-wide.svg"><img src="assets/btn-email.svg" alt="Email"></picture></a></td>
+<td width="25%" align="center" valign="middle">
+<a href="#flagship-projects"><picture><source media="(max-width: 600px)" srcset="assets/nav-projects-active-mobile.svg"><img src="assets/nav-projects-active.svg" width="100%" alt="Projects"></picture></a>
+</td>
+<td width="25%" align="center" valign="middle">
+<a href="https://santhosh-portfolio-gamma.vercel.app/"><picture><source media="(max-width: 600px)" srcset="assets/nav-portfolio-mobile.svg"><img src="assets/nav-portfolio.svg" width="100%" alt="Portfolio"></picture></a>
+</td>
+<td width="25%" align="center" valign="middle">
+<a href="https://www.linkedin.com/in/santhosh-0407rv/"><picture><source media="(max-width: 600px)" srcset="assets/nav-linkedin-mobile.svg"><img src="assets/nav-linkedin.svg" width="100%" alt="LinkedIn"></picture></a>
+</td>
+<td width="25%" align="center" valign="middle">
+<a href="mailto:santhosh.rv.work@gmail.com"><picture><source media="(max-width: 600px)" srcset="assets/nav-email-mobile.svg"><img src="assets/nav-email.svg" width="100%" alt="Email"></picture></a>
+</td>
 </tr>
 </table>
 
