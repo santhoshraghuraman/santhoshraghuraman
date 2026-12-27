@@ -10,16 +10,16 @@
 <table role="presentation" width="100%" border="1" frame="box" rules="none" bordercolor="#33446f" cellpadding="3" cellspacing="0" bgcolor="#050b1b" style="width:100%; table-layout:fixed; border:1px solid #33446f; border-radius:58px; border-collapse:separate; border-spacing:0; background:#050b1b; box-shadow:0 0 18px rgba(79,70,229,.16); overflow:hidden;">
 <tr>
 <td width="25%" align="center" valign="middle">
-<a href="#flagship-projects"><img src="assets/nav-projects-active.svg" width="100%" alt="Projects — go to flagship projects"></a>
+<a href="#flagship-projects"><picture><source media="(max-width: 600px)" srcset="assets/nav-projects-active-mobile.svg"><img src="assets/nav-projects-active.svg" width="100%" alt="Projects — go to flagship projects"></picture></a>
 </td>
 <td width="25%" align="center" valign="middle">
-<a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/nav-portfolio.svg" width="100%" alt="Portfolio"></a>
+<a href="https://santhosh-portfolio-gamma.vercel.app/"><picture><source media="(max-width: 600px)" srcset="assets/nav-portfolio-mobile.svg"><img src="assets/nav-portfolio.svg" width="100%" alt="Portfolio"></picture></a>
 </td>
 <td width="25%" align="center" valign="middle">
-<a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/nav-linkedin.svg" width="100%" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/santhosh-0407rv/"><picture><source media="(max-width: 600px)" srcset="assets/nav-linkedin-mobile.svg"><img src="assets/nav-linkedin.svg" width="100%" alt="LinkedIn"></picture></a>
 </td>
 <td width="25%" align="center" valign="middle">
-<a href="mailto:santhosh.rv.work@gmail.com"><img src="assets/nav-email.svg" width="100%" alt="Email"></a>
+<a href="mailto:santhosh.rv.work@gmail.com"><picture><source media="(max-width: 600px)" srcset="assets/nav-email-mobile.svg"><img src="assets/nav-email.svg" width="100%" alt="Email"></picture></a>
 </td>
 </tr>
 </table>
