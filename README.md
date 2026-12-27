@@ -18,7 +18,9 @@
 <a name="projects"></a>
 <h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/title-projects-light.svg"><img src="assets/title-projects-dark.svg" width="340" alt="Flagship projects"></picture></h2>
 
-<picture><source media="(max-width: 600px)" srcset="assets/card-agentsentinel-mobile.png"><img src="assets/card-agentsentinel.png" width="100%" alt="AgentSentinel thumbnail with a screenshot of the application"></picture>
+<p align="center">
+  <img src="assets/agentsentinel-thumbnail.png" width="100%" alt="AgentSentinel — AI Agent Tool Call Governance">
+</p>
 
 ### [AgentSentinel](https://github.com/santhoshraghuraman/AgentSentinel)
 
@@ -29,7 +31,9 @@ Random Forest risk model: 72.40% accuracy and 0.7782 ROC-AUC on 250 held-out sam
 
 <a href="https://github.com/santhoshraghuraman/AgentSentinel">Source code</a>
 
-<picture><source media="(max-width: 600px)" srcset="assets/card-scipilot-mobile.png"><img src="assets/card-scipilot.png" width="100%" alt="SciPilot thumbnail with a screenshot of the application"></picture>
+<p align="center">
+  <img src="assets/scipilot-thumbnail.png" width="100%" alt="SciPilot — AI Research Assistant">
+</p>
 
 ### [SciPilot](https://github.com/santhoshraghuraman/SciPilot)
 
@@ -40,7 +44,9 @@ The IBM watsonx.ai path (Granite 13B, Slate embeddings) is implemented but not l
 
 <a href="https://github.com/santhoshraghuraman/SciPilot">Source code</a>
 
-<picture><source media="(max-width: 600px)" srcset="assets/card-adaptive-layout-mobile.png"><img src="assets/card-adaptive-layout.png" width="100%" alt="Adaptive Layout Engine thumbnail with a screenshot of the application"></picture>
+<p align="center">
+  <img src="assets/adaptive-layout-thumbnail.png" width="100%" alt="Adaptive Layout Engine — Multi-Format Layout Generation">
+</p>
 
 ### [Adaptive Layout Engine](https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine)
 
