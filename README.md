@@ -1,29 +1,15 @@
-<table width="100%" bgcolor="#050d1b">
-<tr>
-<td align="center" bgcolor="#050d1b">
+<div align="center">
 
-<img src="assets/hero.gif" width="100%" alt="Santhosh R — Software Engineer, AI and Full-Stack Developer, with an animated Earth and orbital path">
+<img src="assets/hero.gif" width="100%" alt="Santhosh R — Software Engineer, AI and Full-Stack Developer, with a rotating Earth and orbital path">
 
-<table width="100%" bgcolor="#050d1b">
-<tr>
-<td width="25%" align="center" bgcolor="#050d1b">
-<a href="#flagship-projects"><img src="assets/btn-projects.svg" width="88%" alt="Projects"></a>
-</td>
-<td width="25%" align="center" bgcolor="#050d1b">
-<a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/btn-portfolio.svg" width="88%" alt="Portfolio"></a>
-</td>
-<td width="25%" align="center" bgcolor="#050d1b">
-<a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/btn-linkedin.svg" width="88%" alt="LinkedIn"></a>
-</td>
-<td width="25%" align="center" bgcolor="#050d1b">
-<a href="mailto:santhosh.rv.work@gmail.com"><img src="assets/btn-email.svg" width="88%" alt="Email"></a>
-</td>
-</tr>
-</table>
+<p>
+<a href="#flagship-projects"><img src="assets/btn-projects.svg" height="40" alt="Projects"></a>
+<a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/btn-portfolio.svg" height="40" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
+<a href="mailto:santhosh.rv.work@gmail.com"><img src="assets/btn-email.svg" height="40" alt="Email"></a>
+</p>
 
-</td>
-</tr>
-</table>
+</div>
 
 <a name="flagship-projects"></a>
 
