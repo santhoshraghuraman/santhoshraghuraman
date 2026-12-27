@@ -1,6 +1,6 @@
 # Configuration & Project Documentation
 
-This repository contains my GitHub profile README and supporting visual assets. It is a static Markdown portfolio and does not require Node.js installation, environment variables or application runtime configuration.
+This is my GitHub profile repository (`santhoshraghuraman/santhoshraghuraman`). GitHub displays its `README.md` on my profile page. It holds that README, its supporting assets and the contribution-graph workflow. The profile itself does not require Node.js installation, environment variables or application runtime configuration.
 
 ## Project Setup & Configuration
 
@@ -28,11 +28,9 @@ Never commit:
 
 ## Profile Assets
 
-The profile README uses a custom SVG banner stored in:
+The profile README loads its artwork from `assets/` using relative paths: the hero (`hero*.gif`, `hero*.png`), section headings, focus cards, technology tiles, buttons and the three project thumbnails. The earlier `profile-header.svg` is kept but no longer referenced.
 
-`assets/profile-header.svg`
-
-The banner is loaded directly from this repository's default branch.
+The hero globe is rendered from NASA night-lights imagery distributed with the `three-globe` package.
 
 ## Maintenance
 
