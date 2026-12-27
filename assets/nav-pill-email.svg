@@ -1,6 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="350" height="120" viewBox="0 0 350 120">
-<path fill="#EA4335" d="M48 51c0-4 4-7 8-5l20 15 20-15c4-2 8 1 8 5v34c0 3-2 5-5 5H53c-3 0-5-2-5-5z"/>
-<path fill="#EA4335" d="m49 50 27 20 27-20-4-5-23 17-23-17z"/>
-<path fill="#f4f6ff" d="M48 52 76 73 104 52v5L76 78 48 57z" opacity=".18"/>
-<text x="123" y="77" font-family="Arial,Helvetica,sans-serif" font-size="33" font-weight="600" fill="#f4f6ff">Email</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="120" viewBox="0 0 350 120" preserveAspectRatio="none"><defs><linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#081125"/><stop offset=".5" stop-color="#071426"/><stop offset="1" stop-color="#080d1c"/></linearGradient></defs>
+<path d="M0 8H292A52 52 0 0 1 292 112H0Z" fill="url(#bar)"/>
+<path d="M0 8H292A52 52 0 0 1 292 112H0" fill="none" stroke="#526ed1" stroke-width="2.2" stroke-opacity=".82" stroke-linecap="round"/>
+<path d="M0 14H292M0 106H292" fill="none" stroke="#3e8de0" stroke-width="1" stroke-opacity=".18"/>
+<g transform="translate(54 39)">
+<path fill="#EA4335" d="M0 11.2c0-4.2 4.8-6.7 8.2-4.2L26 20.5 43.8 7c3.4-2.5 8.2 0 8.2 4.2v39.3H40V25.2L26 35.6 12 25.2v25.3H0Z" transform="scale(.82)"/>
+<path d="m1 10 20 15 20-15" fill="none" stroke="#f7b5b0" stroke-opacity=".55" stroke-width="3.5"/>
+</g>
+<text x="125" y="78" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="600" fill="#f4f6ff">Email</text>
 </svg>
