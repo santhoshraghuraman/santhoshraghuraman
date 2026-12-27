@@ -120,3 +120,4 @@ Status: application published; patent not granted.
 <h2><img src="assets/h-contact.svg" width="420" alt="Contact"></h2>
 
 <p><a href="mailto:santhosh.rv.work@gmail.com"><img src="assets/btn-email.svg" height="40" alt="Email"></a> <a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn"></a> <a href="https://github.com/santhoshraghuraman"><img src="assets/btn-repos.svg" height="40" alt="GitHub"></a> <a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/btn-portfolio.svg" height="40" alt="Portfolio"></a></p>
+</div>
