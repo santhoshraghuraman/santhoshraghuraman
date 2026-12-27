@@ -28,7 +28,7 @@
 
 <a name="flagship-projects"></a>
 
-## 🟣 Flagship Projects
+<p><strong>🟣 Flagship Projects</strong></p>
 
 <table>
 <tr>
@@ -36,7 +36,7 @@
 
 <a href="https://github.com/santhoshraghuraman/AgentSentinel"><img src="assets/agentsentinel-thumbnail.png" width="100%" alt="AgentSentinel project preview"></a>
 
-### [AgentSentinel ↗](https://github.com/santhoshraghuraman/AgentSentinel)
+<p><strong><a href="https://github.com/santhoshraghuraman/AgentSentinel">AgentSentinel ↗</a></strong></p>
 
 Checks an AI agent’s tool call before execution and returns **ALLOW, ALERT or BLOCK**.
 
@@ -51,7 +51,7 @@ Python · FastAPI · scikit-learn
 
 <a href="https://github.com/santhoshraghuraman/SciPilot"><img src="assets/scipilot-thumbnail.png" width="100%" alt="SciPilot project preview"></a>
 
-### [SciPilot ↗](https://github.com/santhoshraghuraman/SciPilot)
+<p><strong><a href="https://github.com/santhoshraghuraman/SciPilot">SciPilot ↗</a></strong></p>
 
 Seven-stage retrieval pipeline that answers scientific PDF questions with source citations and grounding checks.
 
@@ -66,7 +66,7 @@ Python · Streamlit · FAISS
 
 <a href="https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine"><img src="assets/adaptive-layout-thumbnail.png" width="100%" alt="Adaptive Layout Engine project preview"></a>
 
-### [Adaptive Layout Engine ↗](https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine)
+<p><strong><a href="https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine">Adaptive Layout Engine ↗</a></strong></p>
 
 Deterministic TypeScript layout engine with constraint validation and weighted ranking across six display surfaces.
 
@@ -92,7 +92,7 @@ TypeScript · React · Vite
 <table width="100%" border="1" bordercolor="#263452" cellpadding="8" cellspacing="0" bgcolor="#080f20">
 <tr><td valign="top" bgcolor="#080f20">
 
-<h3>🟠 LeetCode &amp; Activity</h3>
+
 
 <picture>
   <source media="(max-width: 768px)" srcset="assets/leetcode-panel-mobile.svg">
@@ -118,7 +118,7 @@ TypeScript · React · Vite
 <table width="100%" border="1" bordercolor="#263452" cellpadding="8" cellspacing="0" bgcolor="#080f20">
 <tr><td valign="top" bgcolor="#080f20">
 
-<h3>⚫ GitHub Contributions</h3>
+<p><strong>⚫ GitHub Contributions</strong></p>
 
 <p align="center">
   <img src="https://ghchart.rshah.org/22c55e/santhoshraghuraman" width="100%" alt="Live GitHub contribution heatmap for santhoshraghuraman">
@@ -139,7 +139,7 @@ TypeScript · React · Vite
 <table width="100%" border="1" bordercolor="#263452" cellpadding="8" cellspacing="0" bgcolor="#080f20">
 <tr><td valign="top" bgcolor="#080f20">
 
-<h3>🔗 Quick Links</h3>
+<p><strong>Quick Links</strong></p>
 
 <details>
 <summary><strong>▰ Other Projects</strong>　↗</summary>
@@ -207,10 +207,10 @@ TypeScript · React · Vite
 </tr>
 </table>
 
-<!-- GET IN TOUCH: single glass panel; the four-button table intentionally remains one row at every width. -->
-<table width="100%" border="1" bordercolor="#25264a" cellpadding="8" cellspacing="0" bgcolor="#080d1d" style="border-radius:22px; border-collapse:separate; border-spacing:0;">
+<!-- GET IN TOUCH: one clean glass panel; contact buttons stay inline without nested tables. -->
+<table width="100%" border="1" bordercolor="#25264a" cellpadding="4" cellspacing="0" bgcolor="#080d1d" style="border-radius:22px; border-collapse:separate; border-spacing:0;">
 <tr>
-<td width="34%" valign="middle" bgcolor="#080d1d">
+<td width="30%" valign="middle" bgcolor="#080d1d">
 <picture>
   <source media="(max-width: 700px)" srcset="assets/contact-intro-mobile.svg">
   <source media="(max-width: 899px)" srcset="assets/contact-intro-tablet.svg">
@@ -219,23 +219,8 @@ TypeScript · React · Vite
   <img src="assets/contact-intro-wide.svg" width="100%" alt="Get in Touch — For engineering, collaboration and project enquiries.">
 </picture>
 </td>
-<td width="66%" valign="middle" bgcolor="#080d1d">
-<table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="1">
-<tr>
-<td width="42%" align="center" valign="middle">
-<a href="mailto:santhosh.rv.work@gmail.com"><picture><source media="(max-width: 700px)" srcset="assets/contact-email-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-email-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-email-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-email-large.svg"><img src="assets/contact-email.svg" width="100%" alt="Email santhosh.rv.work@gmail.com"></picture></a>
-</td>
-<td width="20%" align="center" valign="middle">
-<a href="https://www.linkedin.com/in/santhosh-0407rv/"><picture><source media="(max-width: 700px)" srcset="assets/contact-linkedin-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-linkedin-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-linkedin-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-linkedin-large.svg"><img src="assets/contact-linkedin.svg" width="100%" alt="LinkedIn"></picture></a>
-</td>
-<td width="18%" align="center" valign="middle">
-<a href="https://github.com/santhoshraghuraman"><picture><source media="(max-width: 700px)" srcset="assets/contact-github-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-github-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-github-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-github-large.svg"><img src="assets/contact-github.svg" width="100%" alt="GitHub"></picture></a>
-</td>
-<td width="20%" align="center" valign="middle">
-<a href="https://santhosh-portfolio-gamma.vercel.app/"><picture><source media="(max-width: 700px)" srcset="assets/contact-portfolio-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-portfolio-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-portfolio-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-portfolio-large.svg"><img src="assets/contact-portfolio.svg" width="100%" alt="Portfolio"></picture></a>
-</td>
-</tr>
-</table>
+<td width="70%" valign="middle" align="right" bgcolor="#080d1d">
+<p align="right"><a href="mailto:santhosh.rv.work@gmail.com"><picture><source media="(max-width: 700px)" srcset="assets/contact-email-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-email-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-email-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-email-large.svg"><img src="assets/contact-email.svg" alt="Email santhosh.rv.work@gmail.com"></picture></a><a href="https://www.linkedin.com/in/santhosh-0407rv/"><picture><source media="(max-width: 700px)" srcset="assets/contact-linkedin-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-linkedin-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-linkedin-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-linkedin-large.svg"><img src="assets/contact-linkedin.svg" alt="LinkedIn"></picture></a><a href="https://github.com/santhoshraghuraman"><picture><source media="(max-width: 700px)" srcset="assets/contact-github-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-github-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-github-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-github-large.svg"><img src="assets/contact-github.svg" alt="GitHub"></picture></a><a href="https://santhosh-portfolio-gamma.vercel.app/"><picture><source media="(max-width: 700px)" srcset="assets/contact-portfolio-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-portfolio-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-portfolio-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-portfolio-large.svg"><img src="assets/contact-portfolio.svg" alt="Portfolio"></picture></a></p>
 </td>
 </tr>
 </table>
