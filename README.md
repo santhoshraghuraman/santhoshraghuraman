@@ -1,23 +1,21 @@
 <div align="center">
 
-<img src="assets/hero.gif" width="100%" alt="Santhosh R — Software Engineer, AI and Full-Stack Developer, with a rotating Earth and orbital path">
+<picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/hero-mobile.png">
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile.gif">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero.png">
+  <img src="assets/hero.gif" width="100%" alt="Santhosh R — Software Engineer, AI and Full-Stack Developer, with an animated Earth and orbital path">
+</picture>
 
-<table width="100%" border="1" cellpadding="8" cellspacing="0" bgcolor="#0b1d35">
-<tr>
-<td width="25%" align="center" bgcolor="#102b46">
-<a href="#flagship-projects"><img src="assets/btn-projects.svg" width="100%" height="40" alt="Projects"></a>
-</td>
-<td width="25%" align="center" bgcolor="#102b46">
-<a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/btn-portfolio.svg" width="100%" height="40" alt="Portfolio"></a>
-</td>
-<td width="25%" align="center" bgcolor="#102b46">
-<a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/btn-linkedin.svg" width="100%" height="40" alt="LinkedIn"></a>
-</td>
-<td width="25%" align="center" bgcolor="#102b46">
-<a href="mailto:santhosh.rv.work@gmail.com"><img src="assets/btn-email.svg" width="100%" height="40" alt="Email"></a>
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="#flagship-projects"><img src="assets/btn-projects.svg" height="44" alt="Projects"></a>
+  &nbsp;
+  <a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/btn-portfolio.svg" height="44" alt="Portfolio"></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
+  &nbsp;
+  <a href="mailto:santhosh.rv.work@gmail.com"><img src="assets/btn-email.svg" height="44" alt="Email"></a>
+</p>
 
 </div>
 
