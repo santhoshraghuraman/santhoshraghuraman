@@ -1,28 +1,13 @@
 <div align="center">
 
-<table>
-<tr>
-<td width="56%" valign="middle">
+<img src="assets/hero.gif" width="100%" alt="Santhosh R — Software Engineer, AI and Full-Stack Developer, with an animated Earth and orbital path">
 
-# &gt; Hi, I’m <span>Santhosh R</span> 👋
-
-**Software Engineer | AI & Full-Stack Developer**
-
-Building reliable software systems, AI applications and full-stack products with a focus on performance, scalability and real-world impact.
-
-[<img src="assets/btn-projects.svg" height="38" alt="Projects">](#flagship-projects)
-[<img src="assets/btn-portfolio.svg" height="38" alt="Portfolio">](https://santhosh-portfolio-gamma.vercel.app/)
-[<img src="assets/btn-linkedin.svg" height="38" alt="LinkedIn">](https://www.linkedin.com/in/santhosh-0407rv/)
-[<img src="assets/btn-email.svg" height="38" alt="Email">](mailto:santhosh.rv.work@gmail.com)
-
-AI Product Development&nbsp; · &nbsp;Backend Systems&nbsp; · &nbsp;Full-Stack Engineering&nbsp; · &nbsp;RAG&nbsp; · &nbsp;Software Architecture&nbsp; · &nbsp;Research
-
-</td>
-<td width="44%" align="center" valign="middle">
-<img src="assets/hero-earth-crop.svg" width="100%" alt="Existing animated 3D Earth with glowing orbital path">
-</td>
-</tr>
-</table>
+<p>
+  <a href="#flagship-projects"><img src="assets/btn-projects.svg" height="38" alt="Projects"></a>
+  <a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/btn-portfolio.svg" height="38" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/btn-linkedin.svg" height="38" alt="LinkedIn"></a>
+  <a href="mailto:santhosh.rv.work@gmail.com"><img src="assets/btn-email.svg" height="38" alt="Email"></a>
+</p>
 
 </div>
 
