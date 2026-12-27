@@ -1,283 +1,203 @@
-<!-- ===================================================== -->
-<!--                    HEADER / BANNER                    -->
-<!-- ===================================================== -->
-<!-- ===================== PROFILE HEADER ===================== -->
+<!--
+  Santhosh R | GitHub Profile
+  Keep claims, metrics and project scope aligned with the underlying repositories.
+-->
+
 <div align="center">
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:081B2C,35:075985,70:0891B2,100:06B6D4&text=Santhosh%20R&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20BACKEND%20%7C%20APPLIED%20AI&descSize=15&descAlignY=58&animation=twinkling"
-  width="100%"
-  alt="Santhosh R - Software Engineering, Backend and Applied AI"
-/>
-<img
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&height=65&lines=Hi%2C+I'm+Santhosh+R;Graduate+Software+Engineer+in+the+Making;Backend+%7C+Full-Stack+%7C+Applied+AI;Building+Reliable+Software+That+Solves+Real+Problems"
-  alt="Hi, I'm Santhosh R - Graduate Software Engineer in the Making - Backend, Full-Stack and Applied AI"
-/>
-<p align="center"><strong>Integrated M.Tech Software Engineering Student | VIT Vellore</strong></p>
-<p align="center">
-<a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-203a43?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://leetcode.com/u/Santhosh191204/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-<a href="mailto:santhosh.rv.work@gmail.com"><img src="https://img.shields.io/badge/Email-2c5364?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
-<p align="center">📍 Vellore, Tamil Nadu, India</p>
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1220,45:123B5D,100:087E8B&text=Santhosh%20R&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%E2%80%A2%20BACKEND%20%E2%80%A2%20APPLIED%20AI&descSize=14&descAlignY=59"
+    width="100%"
+    alt="Santhosh R — Software Engineering, Backend and Applied AI"
+  />
+  <h3>Graduate Software Engineer | Backend · Full-Stack · Applied AI</h3>
+  <p>
+    Building dependable software systems, thoughtful developer tools and practical AI applications.
+  </p>
+  <p>
+    <a href="https://santhosh-portfolio-gamma.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/santhosh-0407rv/">LinkedIn</a> &nbsp;·&nbsp;
+    <a href="https://leetcode.com/u/Santhosh191204/">LeetCode</a> &nbsp;·&nbsp;
+    <a href="mailto:santhosh.rv.work@gmail.com">Email</a>
+  </p>
+  <p>Vellore, Tamil Nadu, India</p>
 </div>
-<!-- =================== END PROFILE HEADER =================== -->
-
-
-
-
-## 👨‍💻 About Me
-
-I'm an **Integrated M.Tech Software Engineering student at VIT Vellore**, graduating in 2027, focused on building reliable backend systems, full-stack applications and practical AI-powered solutions.
-
-- 💻 Building applications with **Python, FastAPI, React and TypeScript**
-- 🤖 Exploring **Applied AI/ML, Retrieval-Augmented Generation (RAG) and AI Agent Security**
-- ⚙️ Interested in REST API design, database integration, system reliability and automated testing
-- 🧪 Experienced with **pytest and Vitest** for testing software systems
-- 🚀 Developed individual and client-focused projects across software engineering and applied AI
-- 🤝 Open to Graduate Software Engineer opportunities and meaningful collaborations
-
 
 ---
 
-## 🛠️ Technical Skills
+## About
 
-**Languages**
+I'm an **Integrated M.Tech Software Engineering student at VIT Vellore**, expected to graduate in July 2027. I work across backend engineering, full-stack development and applied AI, with an emphasis on reliable APIs, clear system design, testing and practical problem-solving.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+- Building with **Python, FastAPI, TypeScript, React and SQL**.
+- Exploring **RAG, applied machine learning and runtime governance for AI agents**.
+- Interested in API design, data modelling, system reliability and automated testing.
+- Completed **100 LeetCode problems**, primarily using Python.
+- Open to **Graduate Software Engineer** opportunities and meaningful engineering collaborations.
 
-**Backend & Databases**
+## Technical Skills
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black)
+| Area | Technologies |
+|---|---|
+| Languages | Python, TypeScript, JavaScript, SQL |
+| Backend & APIs | FastAPI, REST APIs, Pydantic, SQLAlchemy |
+| Frontend | React, Next.js, Vite, Tailwind CSS |
+| Databases | PostgreSQL, SQLite, Supabase |
+| AI / ML | RAG, FAISS, scikit-learn, Random Forest, Generative AI, Agentic AI |
+| Testing | pytest, Vitest, automated testing |
+| Tools & Platforms | Git, GitHub, Vercel, Streamlit, PyMuPDF, Cloudinary |
 
-**Frontend**
+## Featured Projects
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+### AgentSentinel — Runtime Governance for AI Agents
+**Individual M.Tech dissertation · VIT Vellore**
 
-**AI / Machine Learning**
+A runtime governance system that inspects AI-agent tool calls before execution and applies policy-based decisions.
 
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square)
-![Scikit Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Random Forest](https://img.shields.io/badge/Random_Forest-228B22?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-7B61FF?style=flat-square)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-
-**Testing & Tools**
-
-![Pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![PyMuPDF](https://img.shields.io/badge/PyMuPDF-3776AB?style=flat-square)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
-
-
----
-
-## 🚀 Featured Projects
-
-### 1. AgentSentinel — Runtime Governance for AI Agents
-
-**Individual M.Tech Dissertation · VIT Vellore**
-
-A runtime governance system designed to inspect AI agent tool calls before execution and enforce policy-based decisions.
-
-- Built a **12-module architecture** with pre-execution interception and fail-closed enforcement.
-- Implemented action normalization, behavioral tracking and 22-feature extraction.
-- Developed a Random Forest risk model with task-context authorization and policy fusion.
-- Built audit persistence using FastAPI, SQLite and SQLAlchemy, alongside a React/TypeScript dashboard.
-- Tests verify that blocked actions are not executed.
+- Designed a **12-module architecture** with pre-execution interception and fail-closed enforcement.
+- Implemented action normalisation, behavioural tracking and 22-feature extraction.
+- Combined Random Forest risk assessment with task-context authorisation and policy enforcement.
+- Built audit persistence with FastAPI, SQLite and SQLAlchemy, plus a React/TypeScript dashboard.
+- Documented **523 pytest tests**; tests verify that blocked actions are not executed.
 
 **Internal evaluation:** 72.40% accuracy · 78.95% precision · 60.48% recall · 68.49% F1 · 0.7782 ROC-AUC.
 
-**Testing:** 523 documented pytest tests.
+<sub>Metrics are from an internal evaluation on 250 held-out samples drawn from 1,000 ATBench trajectories; they are not an independent benchmark.</sub>
 
-> Metrics are from an internal evaluation on 250 held-out samples drawn from 1,000 ATBench trajectories, not an independent benchmark.
+**Stack:** Python · FastAPI · scikit-learn · SQLite · SQLAlchemy · React · TypeScript · pytest
 
-**Tech:** Python · FastAPI · Random Forest · SQLite · SQLAlchemy · React · TypeScript · pytest
-
-[View Repository](https://github.com/santhoshraghuraman/AgentSentinel)
+[Repository](https://github.com/santhoshraghuraman/AgentSentinel)
 
 ---
 
-### 2. SciPilot — Scientific Document Research Assistant
+### SciPilot — Scientific Document Research Assistant
+**AI Intern project · AICTE–Edunet Foundation (IBM SkillsBuild)**
 
-**AI Intern Project · AICTE–Edunet Foundation (IBM SkillsBuild)**
-
-A research assistant that processes scientific PDFs through a seven-stage pipeline.
+A scientific-PDF research assistant built around a seven-stage document-processing and retrieval pipeline.
 
 - Implemented PDF extraction and overlapping text chunking with PyMuPDF.
 - Built FAISS retrieval with Maximum Marginal Relevance (MMR) re-ranking.
 - Added citation coverage, n-gram grounding verification and confidence scoring.
-- Supports APA/IEEE citations and Markdown/PDF report export.
-- Created a five-tab Streamlit interface.
-
-**Testing:** 378 documented pytest tests.
+- Supports APA/IEEE citations and Markdown/PDF report exports.
+- Built a five-tab Streamlit interface and documented **378 pytest tests**.
 
 **Demo status:** Demonstrated in local demo mode. IBM watsonx.ai integration is implemented but has not been live-validated.
 
-**Tech:** Python · Streamlit · PyMuPDF · FAISS · RAG · pytest
+**Stack:** Python · Streamlit · PyMuPDF · FAISS · RAG · pytest
 
-[View Repository](https://github.com/santhoshraghuraman/SciPilot)
+[Repository](https://github.com/santhoshraghuraman/SciPilot)
 
 ---
 
-### 3. Adaptive Layout Engine
-
-A framework-agnostic TypeScript engine that generates optimized layouts across six advertising surfaces.
+### Adaptive Layout Engine
+A framework-agnostic TypeScript engine that generates optimised layouts across six advertising surfaces.
 
 - Built a **10-module TypeScript core** without React or DOM dependencies.
-- Implemented constraint validation and weighted candidate ranking.
-- Used binary-search text fitting to handle layout constraints.
-- Evaluated through automated Vitest tests and benchmark runs.
+- Implemented constraint validation, weighted candidate ranking and binary-search text fitting.
+- Documented **61 Vitest tests** and benchmarked 900 runs.
 
-**Testing:** 61 documented Vitest tests.
+**Benchmark:** 0.110 ms mean · 0.065 ms median computation time across 900 runs.
 
-**Benchmark:** 0.110 ms mean and 0.065 ms median computation time across 900 runs.
+**Stack:** TypeScript · React · Vite · Vitest
 
-**Tech:** TypeScript · React · Vite · Vitest
-
-[View Repository](https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine)
-[Live Demo](https://flamai-adaptive-layout-engine.vercel.app/)
+[Repository](https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine) · [Live demo](https://flamai-adaptive-layout-engine.vercel.app/)
 
 ---
 
-
-### 4. Reliable Vision — Lead Management Platform
-
+### Reliable Vision — Lead Management Platform
 **Client project · Milestone 1**
 
-A CRM-style lead management application that streamlines spreadsheet-based lead intake and record management.
+A CRM-style platform for spreadsheet-based lead intake and record management.
 
 - Supports Excel/CSV upload, preview and row validation.
 - Detects duplicate phone numbers within uploads and against existing Supabase records.
 - Imports valid leads and provides searchable records, lead details and dashboard statistics.
 
-**Current scope:** Milestone 1 (Excel → CRM → Supabase). WhatsApp messaging, n8n workflows, Gemini scoring, webhook processing and campaign management are planned extensions, not claimed as implemented.
+**Scope note:** The described implementation is Milestone 1 (Excel → CRM → Supabase). WhatsApp messaging, n8n workflows, Gemini scoring, webhook processing and campaign management are planned extensions.
 
 **Stack:** Next.js · TypeScript · Tailwind CSS · Supabase
 
-[GitHub Repository](https://github.com/santhoshraghuraman/reliable-vision-automation)
+[Repository](https://github.com/santhoshraghuraman/reliable-vision-automation)
 
 ---
 
-### 5. Nearva — Local Service Discovery Platform
-
+### Nearva — Local Service Discovery Platform
 **Primary developer**
 
 A hyperlocal platform connecting users with nearby service providers.
 
 - Implemented worker registration and admin approval workflows.
 - Built service discovery and filtering.
-- Integrated map-based discovery using Leaflet.js and OpenStreetMap.
+- Integrated map-based discovery with Leaflet.js and OpenStreetMap.
 
 **Stack:** Python · FastAPI · Supabase · Leaflet.js · OpenStreetMap
 
-[GitHub Repository](https://github.com/santhoshraghuraman/nearva) · [Website](https://www.nearva.in/)
+[Repository](https://github.com/santhoshraghuraman/nearva) · [Website](https://www.nearva.in/)
 
+## Experience
 
-
----
-
-## 💼 Experience
-
-**AI Intern — AICTE–Edunet Foundation (IBM SkillsBuild Program)**  
+**AI Intern — AICTE–Edunet Foundation (IBM SkillsBuild Programme)**  
 *June 2026 – July 2026*
 
 - Developed SciPilot, a scientific-document research assistant.
 - Worked on PDF processing, RAG retrieval, grounding verification and report generation.
 
-**Freelance Software Developer**  
+**Freelance Software Developer — Local Rise Web Studio / Independent**  
 *December 2024 – Present*
 
-- Delivered 5+ freelance web projects across e-commerce, business and portfolio domains.
+- Delivered **5+ freelance web projects** across e-commerce, business and portfolio domains.
 - Built and deployed a document-submission platform with an admin dashboard for Al Madina Consultants.
-- Replaced manual WhatsApp document collection with a structured workflow using FastAPI, Supabase and Cloudinary.
+- Created a structured document-collection workflow using FastAPI, Supabase and Cloudinary.
 
----
+## Patent Application
 
-## 📜 Patent Application
+**Co-inventor — Fourth listed**  
+**IN202641067193 A1**
 
-**Co-inventor — Fourth Listed**
+*System and Method for Victim-Side Detection and Attribution of SMS and Call Bombing Attacks*
 
-*IN202641067193 A1*
+Filed on **29 May 2026** at Vellore Institute of Technology.
 
-**System and Method for Victim-Side Detection and Attribution of SMS and Call Bombing Attacks**
+<sub>Published Indian patent application; not yet granted.</sub>
 
-Filed on 29 May 2026 at Vellore Institute of Technology.
+## Certifications
 
-*Published Indian patent application — not yet granted.*
-
----
-
-## 🏅 Certifications
-
-- Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate
-- Supervised Machine Learning — Stanford Online & DeepLearning.AI
+- Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate — Oracle
+- Supervised Machine Learning: Regression and Classification — Stanford Online / DeepLearning.AI
+- Introduction to Model Context Protocol — Anthropic Claude Academy
 - Python for Data Science — IBM
 
----
+## Problem Solving
 
-## 📊 GitHub Statistics
+**100 LeetCode problems solved using Python**
+
+- 41 Easy
+- 55 Medium
+- 4 Hard
+
+[LeetCode profile](https://leetcode.com/u/Santhosh191204/) · [DSA repository](https://github.com/santhoshraghuraman)
+
+## GitHub Activity
 
 <div align="center">
-
   <img
     height="165"
     src="https://github-readme-stats.vercel.app/api?username=santhoshraghuraman&show_icons=true&hide_border=true&theme=transparent&rank_icon=github"
     alt="GitHub statistics"
   />
-
   <img
     height="165"
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=santhoshraghuraman&layout=compact&hide_border=true&theme=transparent"
     alt="Most used languages"
   />
-
   <br/>
-
   <img
     src="https://streak-stats.demolab.com?user=santhoshraghuraman&theme=transparent&hide_border=true"
     alt="GitHub contribution streak"
   />
-
-</div>
-
----
-
-## 🧊 3D Contribution Calendar
-
-<div align="center">
-
-  <img
-    src="./profile-3d-contrib/profile-green-animate.svg"
-    alt="3D GitHub contribution calendar"
-    width="100%"
-  />
-
 </div>
 
 ---
 
 <div align="center">
-
-  **Thanks for visiting my profile!**
-
-  Feel free to explore my repositories or connect with me.
-
-  <a href="https://github.com/santhoshraghuraman">
-    <img src="https://img.shields.io/badge/GitHub-santhoshraghuraman-181717?style=for-the-badge&logo=github" alt="GitHub profile"/>
-  </a>
-
+  <sub>Thanks for visiting. Explore the repositories to see the implementation details.</sub>
 </div>
