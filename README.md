@@ -2,7 +2,7 @@
 
 <table>
 <tr>
-<td width="58%" valign="middle">
+<td width="56%" valign="middle">
 
 # &gt; Hi, I’m <span>Santhosh R</span> 👋
 
@@ -18,13 +18,8 @@ Building reliable software systems, AI applications and full-stack products with
 AI Product Development&nbsp; · &nbsp;Backend Systems&nbsp; · &nbsp;Full-Stack Engineering&nbsp; · &nbsp;RAG&nbsp; · &nbsp;Software Architecture&nbsp; · &nbsp;Research
 
 </td>
-<td width="42%" align="center" valign="middle">
-<picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/hero-mobile.png">
-  <source media="(max-width: 600px)" srcset="assets/hero-mobile.gif">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero.png">
-  <img src="assets/hero.gif" width="100%" alt="Earth at night with a glowing orbital path">
-</picture>
+<td width="44%" align="center" valign="middle">
+<img src="assets/hero-earth-crop.svg" width="100%" alt="Existing animated 3D Earth with glowing orbital path">
 </td>
 </tr>
 </table>
