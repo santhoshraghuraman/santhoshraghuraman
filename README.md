@@ -1,203 +1,157 @@
 <!--
-  Santhosh R | GitHub Profile
-  Keep claims, metrics and project scope aligned with the underlying repositories.
+  SANThOSH R | PROFILE README
+  Evidence-led profile. Keep project scope and metrics aligned with repositories.
 -->
 
 <div align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1220,45:123B5D,100:087E8B&text=Santhosh%20R&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%E2%80%A2%20BACKEND%20%E2%80%A2%20APPLIED%20AI&descSize=14&descAlignY=59"
-    width="100%"
-    alt="Santhosh R — Software Engineering, Backend and Applied AI"
-  />
-  <h3>Graduate Software Engineer | Backend · Full-Stack · Applied AI</h3>
+  <img src="https://raw.githubusercontent.com/santhoshraghuraman/santhoshraghuraman/main/assets/profile-header.svg" width="100%" alt="Santhosh R — Software Engineering, Backend Systems, Full-Stack and Applied AI" />
   <p>
-    Building dependable software systems, thoughtful developer tools and practical AI applications.
+    <a href="https://santhosh-portfolio-gamma.vercel.app/">PORTFOLIO</a> &nbsp; / &nbsp;
+    <a href="https://www.linkedin.com/in/santhosh-0407rv/">LINKEDIN</a> &nbsp; / &nbsp;
+    <a href="https://leetcode.com/u/Santhosh191204/">LEETCODE</a> &nbsp; / &nbsp;
+    <a href="mailto:santhosh.rv.work@gmail.com">CONTACT</a>
   </p>
-  <p>
-    <a href="https://santhosh-portfolio-gamma.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
-    <a href="https://www.linkedin.com/in/santhosh-0407rv/">LinkedIn</a> &nbsp;·&nbsp;
-    <a href="https://leetcode.com/u/Santhosh191204/">LeetCode</a> &nbsp;·&nbsp;
-    <a href="mailto:santhosh.rv.work@gmail.com">Email</a>
-  </p>
-  <p>Vellore, Tamil Nadu, India</p>
 </div>
 
 ---
 
-## About
+### PROFILE
 
-I'm an **Integrated M.Tech Software Engineering student at VIT Vellore**, expected to graduate in July 2027. I work across backend engineering, full-stack development and applied AI, with an emphasis on reliable APIs, clear system design, testing and practical problem-solving.
+I build backend services, full-stack products and applied AI systems, with a focus on **clear architecture, reliable execution and testable behaviour**.
 
-- Building with **Python, FastAPI, TypeScript, React and SQL**.
-- Exploring **RAG, applied machine learning and runtime governance for AI agents**.
-- Interested in API design, data modelling, system reliability and automated testing.
-- Completed **100 LeetCode problems**, primarily using Python.
-- Open to **Graduate Software Engineer** opportunities and meaningful engineering collaborations.
+Currently completing an **Integrated M.Tech in Software Engineering at VIT Vellore** (expected July 2027). My work spans AI-agent runtime governance, retrieval-based research workflows, TypeScript engineering and client-facing software.
 
-## Technical Skills
+- **Engineering focus:** backend systems, API design, data integration, testing and applied AI.
+- **Core stack:** Python, FastAPI, TypeScript, React and SQL.
+- **Problem solving:** 100 LeetCode problems completed using Python.
+- **Collaboration:** open to graduate software engineering roles and engineering projects.
 
-| Area | Technologies |
-|---|---|
-| Languages | Python, TypeScript, JavaScript, SQL |
-| Backend & APIs | FastAPI, REST APIs, Pydantic, SQLAlchemy |
-| Frontend | React, Next.js, Vite, Tailwind CSS |
-| Databases | PostgreSQL, SQLite, Supabase |
-| AI / ML | RAG, FAISS, scikit-learn, Random Forest, Generative AI, Agentic AI |
-| Testing | pytest, Vitest, automated testing |
-| Tools & Platforms | Git, GitHub, Vercel, Streamlit, PyMuPDF, Cloudinary |
+### ENGINEERING TOOLKIT
 
-## Featured Projects
-
-### AgentSentinel — Runtime Governance for AI Agents
-**Individual M.Tech dissertation · VIT Vellore**
-
-A runtime governance system that inspects AI-agent tool calls before execution and applies policy-based decisions.
-
-- Designed a **12-module architecture** with pre-execution interception and fail-closed enforcement.
-- Implemented action normalisation, behavioural tracking and 22-feature extraction.
-- Combined Random Forest risk assessment with task-context authorisation and policy enforcement.
-- Built audit persistence with FastAPI, SQLite and SQLAlchemy, plus a React/TypeScript dashboard.
-- Documented **523 pytest tests**; tests verify that blocked actions are not executed.
-
-**Internal evaluation:** 72.40% accuracy · 78.95% precision · 60.48% recall · 68.49% F1 · 0.7782 ROC-AUC.
-
-<sub>Metrics are from an internal evaluation on 250 held-out samples drawn from 1,000 ATBench trajectories; they are not an independent benchmark.</sub>
-
-**Stack:** Python · FastAPI · scikit-learn · SQLite · SQLAlchemy · React · TypeScript · pytest
-
-[Repository](https://github.com/santhoshraghuraman/AgentSentinel)
+| Backend & data | Product engineering | AI & quality |
+|---|---|---|
+| Python · FastAPI · REST | TypeScript · JavaScript | RAG · FAISS |
+| SQL · PostgreSQL · SQLite | React · Next.js · Vite | scikit-learn · Random Forest |
+| Pydantic · SQLAlchemy · Supabase | Tailwind CSS · Cloudinary | pytest · Vitest · Streamlit · PyMuPDF |
 
 ---
 
-### SciPilot — Scientific Document Research Assistant
-**AI Intern project · AICTE–Edunet Foundation (IBM SkillsBuild)**
+### SELECTED ENGINEERING WORK
 
-A scientific-PDF research assistant built around a seven-stage document-processing and retrieval pipeline.
+#### 01 / AgentSentinel
+**Runtime governance for AI agents** · Individual M.Tech dissertation
 
-- Implemented PDF extraction and overlapping text chunking with PyMuPDF.
-- Built FAISS retrieval with Maximum Marginal Relevance (MMR) re-ranking.
-- Added citation coverage, n-gram grounding verification and confidence scoring.
-- Supports APA/IEEE citations and Markdown/PDF report exports.
-- Built a five-tab Streamlit interface and documented **378 pytest tests**.
+A runtime control layer that inspects agent tool calls before execution and applies task-aware policy decisions.
 
-**Demo status:** Demonstrated in local demo mode. IBM watsonx.ai integration is implemented but has not been live-validated.
+- Structured as a **12-module architecture** with pre-execution interception and fail-closed enforcement.
+- Implements action normalisation, behavioural tracking and 22-feature extraction.
+- Combines Random Forest risk assessment with task-context authorisation and policy enforcement.
+- Includes FastAPI audit persistence, SQLite / SQLAlchemy storage and a React / TypeScript dashboard.
+- **523 documented pytest tests.**
 
-**Stack:** Python · Streamlit · PyMuPDF · FAISS · RAG · pytest
+**Internal evaluation** · 72.40% accuracy · 78.95% precision · 60.48% recall · 68.49% F1 · 0.7782 ROC-AUC.
 
-[Repository](https://github.com/santhoshraghuraman/SciPilot)
+<sub>Evaluation used 250 held-out samples drawn from 1,000 ATBench trajectories. These are internal results, not an independent benchmark.</sub>
+
+[Source repository](https://github.com/santhoshraghuraman/AgentSentinel)
+
+#### 02 / SciPilot
+**Scientific document research assistant** · AICTE–Edunet Foundation / IBM SkillsBuild
+
+A seven-stage PDF research workflow for extracting, retrieving and grounding evidence from scientific documents.
+
+- PDF extraction and overlapping chunking with PyMuPDF.
+- FAISS retrieval with Maximum Marginal Relevance re-ranking.
+- Citation coverage, n-gram grounding checks and confidence scoring.
+- APA / IEEE citations and Markdown / PDF report exports.
+- **378 documented pytest tests.**
+
+<sub>Demonstrated in local demo mode. IBM watsonx.ai integration is implemented but has not been live-validated.</sub>
+
+[Source repository](https://github.com/santhoshraghuraman/SciPilot)
+
+#### 03 / Adaptive Layout Engine
+**Framework-agnostic TypeScript layout engine**
+
+Generates and ranks layouts across six advertising surfaces using constraint validation and text fitting.
+
+- **10-module** TypeScript core without React or DOM dependencies.
+- Weighted candidate ranking and binary-search text fitting.
+- **61 documented Vitest tests.**
+- Benchmark across 900 runs: **0.110 ms mean / 0.065 ms median**.
+
+[Source repository](https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine) · [Live demo](https://flamai-adaptive-layout-engine.vercel.app/)
+
+#### 04 / Reliable Vision
+**Lead management platform** · Client project, Milestone 1
+
+- Excel / CSV intake, preview and row validation.
+- Duplicate phone detection within uploads and against Supabase records.
+- Valid lead import, searchable records, lead details and dashboard statistics.
+
+<sub>Current implemented scope is Excel → CRM → Supabase. WhatsApp messaging, n8n workflows, Gemini scoring, webhook processing and campaign management are planned extensions.</sub>
+
+[Source repository](https://github.com/santhoshraghuraman/reliable-vision-automation)
+
+#### 05 / Nearva
+**Local service discovery platform** · Primary developer
+
+- Worker registration and admin approval workflows.
+- Service discovery and filtering.
+- Map-based discovery using Leaflet.js and OpenStreetMap.
+
+[Source repository](https://github.com/santhoshraghuraman/nearva) · [Product website](https://www.nearva.in/)
 
 ---
 
-### Adaptive Layout Engine
-A framework-agnostic TypeScript engine that generates optimised layouts across six advertising surfaces.
+### PROFESSIONAL EXPERIENCE
 
-- Built a **10-module TypeScript core** without React or DOM dependencies.
-- Implemented constraint validation, weighted candidate ranking and binary-search text fitting.
-- Documented **61 Vitest tests** and benchmarked 900 runs.
+**AI Intern** · AICTE–Edunet Foundation, IBM SkillsBuild Programme  
+*June 2026 — July 2026*
 
-**Benchmark:** 0.110 ms mean · 0.065 ms median computation time across 900 runs.
+Developed SciPilot, working on scientific PDF processing, RAG retrieval, grounding verification and report generation.
 
-**Stack:** TypeScript · React · Vite · Vitest
+**Freelance Software Developer** · Local Rise Web Studio / Independent  
+*December 2024 — Present*
 
-[Repository](https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine) · [Live demo](https://flamai-adaptive-layout-engine.vercel.app/)
+- Delivered 5+ web projects across e-commerce, business and portfolio domains.
+- Built and deployed a document-submission platform with an administration dashboard for Al Madina Consultants.
+- Implemented a structured document workflow using FastAPI, Supabase and Cloudinary.
 
----
+### RESEARCH & RECOGNITION
 
-### Reliable Vision — Lead Management Platform
-**Client project · Milestone 1**
+**Published Indian patent application** · Co-inventor, fourth listed  
+**IN202641067193 A1** — *System and Method for Victim-Side Detection and Attribution of SMS and Call Bombing Attacks.*
 
-A CRM-style platform for spreadsheet-based lead intake and record management.
+Filed at Vellore Institute of Technology on 29 May 2026.  
+<sub>Published application; patent not yet granted.</sub>
 
-- Supports Excel/CSV upload, preview and row validation.
-- Detects duplicate phone numbers within uploads and against existing Supabase records.
-- Imports valid leads and provides searchable records, lead details and dashboard statistics.
-
-**Scope note:** The described implementation is Milestone 1 (Excel → CRM → Supabase). WhatsApp messaging, n8n workflows, Gemini scoring, webhook processing and campaign management are planned extensions.
-
-**Stack:** Next.js · TypeScript · Tailwind CSS · Supabase
-
-[Repository](https://github.com/santhoshraghuraman/reliable-vision-automation)
-
----
-
-### Nearva — Local Service Discovery Platform
-**Primary developer**
-
-A hyperlocal platform connecting users with nearby service providers.
-
-- Implemented worker registration and admin approval workflows.
-- Built service discovery and filtering.
-- Integrated map-based discovery with Leaflet.js and OpenStreetMap.
-
-**Stack:** Python · FastAPI · Supabase · Leaflet.js · OpenStreetMap
-
-[Repository](https://github.com/santhoshraghuraman/nearva) · [Website](https://www.nearva.in/)
-
-## Experience
-
-**AI Intern — AICTE–Edunet Foundation (IBM SkillsBuild Programme)**  
-*June 2026 – July 2026*
-
-- Developed SciPilot, a scientific-document research assistant.
-- Worked on PDF processing, RAG retrieval, grounding verification and report generation.
-
-**Freelance Software Developer — Local Rise Web Studio / Independent**  
-*December 2024 – Present*
-
-- Delivered **5+ freelance web projects** across e-commerce, business and portfolio domains.
-- Built and deployed a document-submission platform with an admin dashboard for Al Madina Consultants.
-- Created a structured document-collection workflow using FastAPI, Supabase and Cloudinary.
-
-## Patent Application
-
-**Co-inventor — Fourth listed**  
-**IN202641067193 A1**
-
-*System and Method for Victim-Side Detection and Attribution of SMS and Call Bombing Attacks*
-
-Filed on **29 May 2026** at Vellore Institute of Technology.
-
-<sub>Published Indian patent application; not yet granted.</sub>
-
-## Certifications
+### CERTIFICATIONS
 
 - Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate — Oracle
 - Supervised Machine Learning: Regression and Classification — Stanford Online / DeepLearning.AI
 - Introduction to Model Context Protocol — Anthropic Claude Academy
 - Python for Data Science — IBM
 
-## Problem Solving
+### PROBLEM SOLVING
 
-**100 LeetCode problems solved using Python**
+**100 LeetCode problems** · Python
 
-- 41 Easy
-- 55 Medium
-- 4 Hard
+| Easy | Medium | Hard |
+|:---:|:---:|:---:|
+| 41 | 55 | 4 |
 
-[LeetCode profile](https://leetcode.com/u/Santhosh191204/) · [DSA repository](https://github.com/santhoshraghuraman)
-
-## GitHub Activity
-
-<div align="center">
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=santhoshraghuraman&show_icons=true&hide_border=true&theme=transparent&rank_icon=github"
-    alt="GitHub statistics"
-  />
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=santhoshraghuraman&layout=compact&hide_border=true&theme=transparent"
-    alt="Most used languages"
-  />
-  <br/>
-  <img
-    src="https://streak-stats.demolab.com?user=santhoshraghuraman&theme=transparent&hide_border=true"
-    alt="GitHub contribution streak"
-  />
-</div>
+[LeetCode profile](https://leetcode.com/u/Santhosh191204/)
 
 ---
 
+### GITHUB ACTIVITY
+
 <div align="center">
-  <sub>Thanks for visiting. Explore the repositories to see the implementation details.</sub>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=santhoshraghuraman&show_icons=true&hide_border=true&bg_color=0A1018&title_color=5EEAD4&text_color=C5D1DC&icon_color=38BDF8&rank_icon=github" alt="GitHub contribution and repository statistics" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=santhoshraghuraman&layout=compact&hide_border=true&bg_color=0A1018&title_color=5EEAD4&text_color=C5D1DC" alt="Most used programming languages" />
+</div>
+
+<div align="center">
+  <sub>Vellore, Tamil Nadu, India · Building with intent and validating with evidence.</sub>
 </div>
