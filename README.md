@@ -200,37 +200,23 @@ TypeScript · React · Vite
 </table>
 
 <!-- GET IN TOUCH: single reference-matched glass panel. -->
-<table width="100%" border="1" bordercolor="#25264a" cellpadding="22" cellspacing="0" bgcolor="#080d1d">
+<table role="presentation" width="100%" border="1" bordercolor="#25264a" cellpadding="12" cellspacing="0" bgcolor="#080d1d" style="border:1px solid #25264a; border-radius:22px; border-collapse:separate; border-spacing:0;">
 <tr>
-<td valign="middle" bgcolor="#080d1d">
-<table width="100%" cellpadding="0" cellspacing="0" border="0">
-<tr>
-<td width="38%" valign="middle">
-<table width="100%" cellpadding="0" cellspacing="0" border="0">
-<tr>
-<td width="48" valign="middle">
-<img src="assets/contact-envelope-icon.svg" width="46" height="46" alt="Email">
+<td width="38%" valign="middle" bgcolor="#080d1d">
+<picture>
+  <source media="(max-width: 700px)" srcset="assets/contact-intro-mobile.svg">
+  <source media="(max-width: 899px)" srcset="assets/contact-intro-tablet.svg">
+  <source media="(max-width: 1399px)" srcset="assets/contact-intro-medium.svg">
+  <img src="assets/contact-intro-wide.svg" width="100%" alt="Get in Touch — For engineering, collaboration and project enquiries.">
+</picture>
 </td>
-<td valign="middle">
-<h2>Get in Touch</h2>
-<p>For engineering, collaboration and project enquiries.</p>
-</td>
-</tr>
-</table>
-</td>
-<td width="62%" valign="middle">
+<td width="62%" valign="middle" align="right" bgcolor="#080d1d">
 <p align="right">
-<a href="mailto:santhosh.rv.work@gmail.com"><picture><source media="(max-width: 700px)" srcset="assets/contact-email-mobile.svg"><img src="assets/contact-email.svg" alt="Email Santhosh at santhosh.rv.work@gmail.com"></picture></a>
- 
-<a href="https://www.linkedin.com/in/santhosh-0407rv/"><picture><source media="(max-width: 700px)" srcset="assets/contact-linkedin-mobile.svg"><img src="assets/contact-linkedin.svg" alt="LinkedIn profile"></picture></a>
- 
-<a href="https://github.com/santhoshraghuraman"><picture><source media="(max-width: 700px)" srcset="assets/contact-github-mobile.svg"><img src="assets/contact-github.svg" alt="GitHub profile"></picture></a>
- 
-<a href="https://santhosh-portfolio-gamma.vercel.app/"><picture><source media="(max-width: 700px)" srcset="assets/contact-portfolio-mobile.svg"><img src="assets/contact-portfolio.svg" alt="Portfolio website"></picture></a>
+<a href="mailto:santhosh.rv.work@gmail.com"><picture><source media="(max-width: 700px)" srcset="assets/contact-email-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-email-tablet.svg"><source media="(min-width: 1400px)" srcset="assets/contact-email.svg"><img src="assets/contact-email-medium.svg" alt="Email Santhosh at santhosh.rv.work@gmail.com"></picture></a>
+ <a href="https://www.linkedin.com/in/santhosh-0407rv/"><picture><source media="(max-width: 700px)" srcset="assets/contact-linkedin-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-linkedin-tablet.svg"><source media="(min-width: 1400px)" srcset="assets/contact-linkedin.svg"><img src="assets/contact-linkedin-medium.svg" alt="LinkedIn profile"></picture></a>
+ <a href="https://github.com/santhoshraghuraman"><picture><source media="(max-width: 700px)" srcset="assets/contact-github-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-github-tablet.svg"><source media="(min-width: 1400px)" srcset="assets/contact-github.svg"><img src="assets/contact-github-medium.svg" alt="GitHub profile"></picture></a>
+ <a href="https://santhosh-portfolio-gamma.vercel.app/"><picture><source media="(max-width: 700px)" srcset="assets/contact-portfolio-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-portfolio-tablet.svg"><source media="(min-width: 1400px)" srcset="assets/contact-portfolio.svg"><img src="assets/contact-portfolio-medium.svg" alt="Portfolio website"></picture></a>
 </p>
-</td>
-</tr>
-</table>
 </td>
 </tr>
 </table>
