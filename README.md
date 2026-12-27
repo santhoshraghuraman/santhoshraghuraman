@@ -136,6 +136,15 @@ Local service discovery with worker registration, admin approval and map-based d
 
 </details>
 
+<a name="stack"></a>
+
+<h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/title-stack-light.svg"><img src="assets/title-stack-dark.svg" width="340" alt="Technology stack"></picture></h2>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/stack-compact-mobile.svg">
+  <img src="assets/stack-compact.svg" width="100%" alt="Technology stack: programming languages, backend and data technologies, frontend frameworks, applied AI and machine learning, testing and developer tools.">
+</picture>
+
 <a name="experience"></a>
 <details>
 <summary><strong>💼 Experience</strong></summary>
