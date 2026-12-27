@@ -221,11 +221,11 @@ TypeScript · React · Vite
 <td width="62%" valign="middle">
 <p align="right">
 <a href="mailto:santhosh.rv.work@gmail.com"><picture><source media="(max-width: 700px)" srcset="assets/contact-email-mobile.svg"><img src="assets/contact-email.svg" alt="Email Santhosh at santhosh.rv.work@gmail.com"></picture></a>
-&nbsp;
+ 
 <a href="https://www.linkedin.com/in/santhosh-0407rv/"><picture><source media="(max-width: 700px)" srcset="assets/contact-linkedin-mobile.svg"><img src="assets/contact-linkedin.svg" alt="LinkedIn profile"></picture></a>
-&nbsp;
+ 
 <a href="https://github.com/santhoshraghuraman"><picture><source media="(max-width: 700px)" srcset="assets/contact-github-mobile.svg"><img src="assets/contact-github.svg" alt="GitHub profile"></picture></a>
-&nbsp;
+ 
 <a href="https://santhosh-portfolio-gamma.vercel.app/"><picture><source media="(max-width: 700px)" srcset="assets/contact-portfolio-mobile.svg"><img src="assets/contact-portfolio.svg" alt="Portfolio website"></picture></a>
 </p>
 </td>
