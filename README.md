@@ -8,13 +8,10 @@
 </picture>
 
 <p align="center">
-  <a href="#flagship-projects"><img src="assets/btn-projects.svg" height="44" alt="Projects"></a>
-  &nbsp;
-  <a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/btn-portfolio.svg" height="44" alt="Portfolio"></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
-  &nbsp;
-  <a href="mailto:santhosh.rv.work@gmail.com"><img src="assets/btn-email.svg" height="44" alt="Email"></a>
+  <a href="#flagship-projects"><img src="assets/btn-projects.svg" width="140" height="38" alt="Projects"></a>&nbsp;
+  <a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/btn-portfolio.svg" width="140" height="38" alt="Portfolio"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/btn-linkedin.svg" width="140" height="38" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:santhosh.rv.work@gmail.com"><img src="assets/btn-email.svg" width="140" height="38" alt="Email"></a>
 </p>
 
 </div>
