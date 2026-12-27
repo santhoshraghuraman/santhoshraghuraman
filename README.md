@@ -1,15 +1,19 @@
-<div align="center">
+<table width="100%">
+<tr>
+<td align="center" bgcolor="#050d1b">
 
 <img src="assets/hero.gif" width="100%" alt="Santhosh R — Software Engineer, AI and Full-Stack Developer, with an animated Earth and orbital path">
 
 <p>
-  <a href="#flagship-projects"><img src="assets/btn-projects.svg" height="38" alt="Projects"></a>
-  <a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/btn-portfolio.svg" height="38" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/btn-linkedin.svg" height="38" alt="LinkedIn"></a>
-  <a href="mailto:santhosh.rv.work@gmail.com"><img src="assets/btn-email.svg" height="38" alt="Email"></a>
+<a href="#flagship-projects"><img src="assets/btn-projects.svg" height="38" alt="Projects"></a>&nbsp;
+<a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/btn-portfolio.svg" height="38" alt="Portfolio"></a>&nbsp;
+<a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/btn-linkedin.svg" height="38" alt="LinkedIn"></a>&nbsp;
+<a href="mailto:santhosh.rv.work@gmail.com"><img src="assets/btn-email.svg" height="38" alt="Email"></a>
 </p>
 
-</div>
+</td>
+</tr>
+</table>
 
 <a name="flagship-projects"></a>
 
