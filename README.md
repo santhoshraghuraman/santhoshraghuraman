@@ -63,7 +63,7 @@ I am completing an **Integrated M.Tech in Software Engineering at Vellore Instit
 
 <p><strong>LANGUAGES</strong></p>
 <p>
-  <img src="https://skillicons.dev/icons?i=python,ts,js&theme=dark" alt="Python, TypeScript and JavaScript" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js&theme=dark" alt="Python, TypeScript and JavaScript" />
 </p>
 <p><sub>Python · TypeScript · JavaScript · SQL</sub></p>
 
@@ -81,7 +81,8 @@ I am completing an **Integrated M.Tech in Software Engineering at Vellore Instit
 
 <p><strong>APPLIED AI, RETRIEVAL & MACHINE LEARNING</strong></p>
 <p>
-  <img src="https://skillicons.dev/icons?i=sklearn,streamlit&theme=dark" alt="scikit-learn and Streamlit" />
+  <img src="https://skillicons.dev/icons?i=sklearn&theme=dark" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/FAISS-233F8E?style=for-the-badge" alt="FAISS" />
