@@ -6,7 +6,7 @@
   <img src="assets/hero.gif" width="100%" alt="Santhosh R, Software Engineer: Backend Systems, Full-Stack Engineering and Applied AI. Building reliable software systems, AI applications and full-stack products. A night-time view of Earth with an orbit.">
 </picture>
 
-<table align="center" border="0" cellpadding="9" cellspacing="0" bgcolor="#101F31">
+<table align="center" border="0" cellpadding="5" cellspacing="0" bgcolor="#101F31">
   <tr>
     <td><a href="#projects"><img src="assets/icon-projects.svg" width="18" alt="Projects"> <strong>Projects</strong></a></td>
     <td><a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/icon-portfolio.svg" width="18" alt="Portfolio"> <strong>Portfolio</strong></a></td>
