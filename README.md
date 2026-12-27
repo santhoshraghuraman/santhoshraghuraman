@@ -1,6 +1,6 @@
 <!--
-  SANTHOSH R | ENGINEERING PROFILE
-  Professional, evidence-led profile. Project scope and metrics are intentionally qualified.
+  Santhosh R | GitHub Profile
+  Profile README: professional overview, selected work and verified engineering details.
 -->
 
 <div align="center">
@@ -9,67 +9,92 @@
     width="100%"
     alt="Santhosh R — Software Engineering, Backend Systems and Applied AI"
   />
-
   <p>
-    <a href="https://santhosh-portfolio-gamma.vercel.app/">PORTFOLIO</a>
-    &nbsp;·&nbsp;
-    <a href="https://www.linkedin.com/in/santhosh-0407rv/">LINKEDIN</a>
-    &nbsp;·&nbsp;
-    <a href="https://leetcode.com/u/Santhosh191204/">LEETCODE</a>
-    &nbsp;·&nbsp;
-    <a href="mailto:santhosh.rv.work@gmail.com">EMAIL</a>
+    <a href="https://santhosh-portfolio-gamma.vercel.app/">
+      <img src="https://img.shields.io/badge/PORTFOLIO-14212B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+    </a>
+    <a href="https://www.linkedin.com/in/santhosh-0407rv/">
+      <img src="https://img.shields.io/badge/LINKEDIN-14212B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    </a>
+    <a href="https://leetcode.com/u/Santhosh191204/">
+      <img src="https://img.shields.io/badge/LEETCODE-14212B?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/>
+    </a>
+    <a href="mailto:santhosh.rv.work@gmail.com">
+      <img src="https://img.shields.io/badge/CONTACT-14212B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    </a>
   </p>
 </div>
 
 ---
 
-## PROFILE
+## PROFESSIONAL PROFILE
 
-I build **backend services, full-stack applications and applied AI systems**, with an emphasis on clear architecture, dependable data flows and verifiable behaviour.
+I design and build **backend services, full-stack applications and applied AI systems**. My engineering approach centres on explicit system boundaries, reliable data flows, measurable behaviour and automated verification.
 
-I am completing an **Integrated M.Tech in Software Engineering at Vellore Institute of Technology**, expected July 2027. My engineering work includes runtime governance for AI agents, retrieval-based scientific research, TypeScript systems and client-facing software.
+I am completing an **Integrated M.Tech in Software Engineering at Vellore Institute of Technology**, with graduation expected in July 2027. My work includes an AI-agent runtime governance framework, a scientific-document research assistant, a framework-agnostic TypeScript engine and client-facing software.
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <strong>ENGINEERING</strong><br/>
-      Backend systems<br/>API design<br/>Data modelling
+      <p><strong>01 · BACKEND ENGINEERING</strong></p>
+      API design<br/>
+      Data modelling<br/>
+      Runtime controls<br/>
+      System reliability
     </td>
     <td width="33%" valign="top">
-      <strong>APPLIED AI</strong><br/>
-      RAG & retrieval<br/>ML risk assessment<br/>Agent governance
+      <p><strong>02 · APPLIED AI</strong></p>
+      Retrieval-augmented generation<br/>
+      Machine learning<br/>
+      Agent governance<br/>
+      Evidence grounding
     </td>
     <td width="33%" valign="top">
-      <strong>QUALITY</strong><br/>
-      Automated testing<br/>Runtime verification<br/>System reliability
+      <p><strong>03 · SOFTWARE QUALITY</strong></p>
+      Automated testing<br/>
+      Policy verification<br/>
+      Performance measurement<br/>
+      Maintainable architecture
     </td>
   </tr>
 </table>
 
-## TECHNOLOGY
+## TECHNOLOGY STACK
 
-**Languages**
+<p><strong>LANGUAGES</strong></p>
 <p>
-  <img src="https://skillicons.dev/icons?i=python,ts,js&theme=dark" alt="Python, TypeScript and JavaScript icons"/>
+  <img src="https://skillicons.dev/icons?i=python,ts,js&theme=dark" alt="Python, TypeScript and JavaScript" />
 </p>
+<p><sub>Python · TypeScript · JavaScript · SQL</sub></p>
 
-**Backend, APIs & data**
+<p><strong>BACKEND, APIs & DATA</strong></p>
 <p>
-  <img src="https://skillicons.dev/icons?i=fastapi,postgres,sqlite,supabase&theme=dark" alt="FastAPI, PostgreSQL, SQLite and Supabase icons"/>
+  <img src="https://skillicons.dev/icons?i=fastapi,postgres,sqlite,supabase&theme=dark" alt="FastAPI, PostgreSQL, SQLite and Supabase" />
 </p>
 <p><sub>FastAPI · REST APIs · Pydantic · SQLAlchemy · PostgreSQL · SQLite · Supabase</sub></p>
 
-**Frontend & application development**
+<p><strong>FRONTEND & APPLICATION DEVELOPMENT</strong></p>
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind&theme=dark" alt="React, Next.js, Vite and Tailwind CSS icons"/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind&theme=dark" alt="React, Next.js, Vite and Tailwind CSS" />
 </p>
-<p><sub>React · Next.js · TypeScript · JavaScript · Vite · Tailwind CSS</sub></p>
+<p><sub>React · Next.js · Vite · Tailwind CSS</sub></p>
 
-**Applied AI, retrieval & quality**
+<p><strong>APPLIED AI, RETRIEVAL & MACHINE LEARNING</strong></p>
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vercel&theme=dark" alt="Git, GitHub and Vercel icons"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/FAISS-233F8E?style=for-the-badge&logo=meta&logoColor=white" alt="FAISS" />
+  <img src="https://img.shields.io/badge/RAG-5B5BD6?style=for-the-badge" alt="Retrieval augmented generation" />
 </p>
-<p><sub>RAG · FAISS · scikit-learn · Random Forest · Streamlit · PyMuPDF · pytest · Vitest · Cloudinary</sub></p>
+<p><sub>FAISS · RAG · Random Forest · scikit-learn · PyMuPDF</sub></p>
+
+<p><strong>TESTING, VERSION CONTROL & DELIVERY</strong></p>
+<p>
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest" />
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" />
+  <img src="https://skillicons.dev/icons?i=git,github,vercel&theme=dark" alt="Git, GitHub and Vercel" />
+</p>
+<p><sub>pytest · Vitest · Git · GitHub · Vercel · Cloudinary</sub></p>
 
 ---
 
@@ -79,72 +104,76 @@ I am completing an **Integrated M.Tech in Software Engineering at Vellore Instit
   <tr>
     <td width="50%" valign="top">
       <h3>01 / AgentSentinel</h3>
-      <strong>AI agent runtime governance</strong><br/>
-      <sub>Individual M.Tech dissertation</sub>
-      <p>A pre-execution control layer that inspects agent tool calls and applies task-aware policy decisions.</p>
+      <strong>AI-Agent Runtime Governance</strong><br/>
+      <sub>Individual M.Tech dissertation · VIT Vellore</sub>
+      <p>A pre-execution reference-monitor architecture that evaluates AI-agent tool calls before they reach protected operations.</p>
       <ul>
         <li>12-module architecture with fail-closed enforcement.</li>
         <li>22-feature behavioural extraction and Random Forest risk assessment.</li>
+        <li>Task-context authorisation and policy fusion.</li>
         <li>FastAPI audit persistence and React / TypeScript dashboard.</li>
         <li>523 documented pytest tests.</li>
       </ul>
       <p><strong>Internal evaluation</strong><br/>72.40% accuracy · 0.7782 ROC-AUC</p>
-      <a href="https://github.com/santhoshraghuraman/AgentSentinel">VIEW REPOSITORY ↗</a>
+      <a href="https://github.com/santhoshraghuraman/AgentSentinel">SOURCE REPOSITORY ↗</a>
     </td>
     <td width="50%" valign="top">
       <h3>02 / SciPilot</h3>
-      <strong>Scientific document research</strong><br/>
-      <sub>AICTE–Edunet Foundation / IBM SkillsBuild</sub>
-      <p>A seven-stage scientific PDF workflow for document processing, retrieval and evidence-grounded responses.</p>
+      <strong>Scientific Document Research</strong><br/>
+      <sub>AICTE–Edunet Foundation · IBM SkillsBuild</sub>
+      <p>A seven-stage research workflow for scientific PDF processing, evidence retrieval and grounded responses.</p>
       <ul>
         <li>PDF extraction and overlapping chunking with PyMuPDF.</li>
-        <li>FAISS retrieval with MMR re-ranking.</li>
+        <li>FAISS retrieval with Maximum Marginal Relevance re-ranking.</li>
         <li>Citation coverage, grounding checks and confidence scoring.</li>
         <li>APA / IEEE citations and Markdown / PDF exports.</li>
         <li>378 documented pytest tests.</li>
       </ul>
-      <a href="https://github.com/santhoshraghuraman/SciPilot">VIEW REPOSITORY ↗</a>
+      <a href="https://github.com/santhoshraghuraman/SciPilot">SOURCE REPOSITORY ↗</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>03 / Adaptive Layout Engine</h3>
-      <strong>TypeScript layout optimisation</strong>
-      <p>A framework-agnostic engine that generates and ranks layouts across six advertising surfaces.</p>
+      <strong>Framework-Agnostic TypeScript Systems</strong>
+      <p>A deterministic layout engine that generates and ranks ad layouts across six display surfaces.</p>
       <ul>
         <li>10-module TypeScript core without React or DOM dependencies.</li>
         <li>Constraint validation and binary-search text fitting.</li>
         <li>61 documented Vitest tests.</li>
-        <li>0.110 ms mean / 0.065 ms median across 900 runs.</li>
+        <li>900-run benchmark: 0.110 ms mean / 0.065 ms median.</li>
       </ul>
-      <a href="https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine">REPOSITORY ↗</a>
-      &nbsp;·&nbsp;
-      <a href="https://flamai-adaptive-layout-engine.vercel.app/">LIVE DEMO ↗</a>
+      <a href="https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine">SOURCE REPOSITORY ↗</a><br/>
+      <a href="https://flamai-adaptive-layout-engine.vercel.app/">LIVE DEMONSTRATION ↗</a>
     </td>
     <td width="50%" valign="top">
       <h3>04 / Reliable Vision</h3>
-      <strong>Lead management platform</strong><br/>
+      <strong>Lead Management Platform</strong><br/>
       <sub>Client project · Milestone 1</sub>
       <p>A CRM workflow for structured spreadsheet-based lead intake and record management.</p>
       <ul>
         <li>Excel / CSV upload, preview and row validation.</li>
-        <li>Duplicate phone detection across uploads and Supabase records.</li>
-        <li>Lead import, searchable records and dashboard statistics.</li>
+        <li>Duplicate phone detection within uploads and existing Supabase records.</li>
+        <li>Valid lead import, searchable records and dashboard statistics.</li>
       </ul>
-      <a href="https://github.com/santhoshraghuraman/reliable-vision-automation">VIEW REPOSITORY ↗</a>
+      <a href="https://github.com/santhoshraghuraman/reliable-vision-automation">SOURCE REPOSITORY ↗</a>
     </td>
   </tr>
 </table>
 
-**05 / Nearva — Local service discovery**  
-Primary developer. Implemented worker registration, admin approval, service discovery and map-based browsing using FastAPI, Supabase, Leaflet.js and OpenStreetMap.  
-[Repository](https://github.com/santhoshraghuraman/nearva) · [Website](https://www.nearva.in/)
+### 05 / Nearva — Local Service Discovery
 
-<sub>Project integrity: AgentSentinel metrics are from an internal evaluation on 250 held-out samples drawn from 1,000 ATBench trajectories, not an independent benchmark. SciPilot was demonstrated in local demo mode; its IBM watsonx.ai integration has not been live-validated. Reliable Vision's WhatsApp, n8n, Gemini scoring, webhook and campaign features are planned extensions, not part of the current Milestone 1 implementation.</sub>
+**Primary developer** · A hyperlocal service discovery platform.
+
+Implemented worker registration, admin approval, service discovery and map-based browsing using FastAPI, Supabase, Leaflet.js and OpenStreetMap.
+
+[Source repository](https://github.com/santhoshraghuraman/nearva) · [Product website](https://www.nearva.in/)
+
+<sub><strong>Evaluation context:</strong> AgentSentinel metrics are from an internal evaluation on 250 held-out samples drawn from 1,000 ATBench trajectories, not an independent benchmark. SciPilot was demonstrated in local demo mode; its IBM watsonx.ai integration has not been live-validated. Reliable Vision's WhatsApp, n8n, Gemini scoring, webhook and campaign features are planned extensions, not part of the current Milestone 1 implementation.</sub>
 
 ---
 
-## EXPERIENCE
+## PROFESSIONAL EXPERIENCE
 
 **AI Intern**  
 AICTE–Edunet Foundation · IBM SkillsBuild Programme  
@@ -179,7 +208,7 @@ Filed at Vellore Institute of Technology on 29 May 2026.
 
 ## PROBLEM SOLVING
 
-**100 LeetCode problems solved using Python**
+**100 LeetCode problems completed using Python**
 
 <table>
   <tr>
@@ -189,24 +218,9 @@ Filed at Vellore Institute of Technology on 29 May 2026.
   </tr>
 </table>
 
-[LeetCode profile](https://leetcode.com/u/Santhosh191204/)
+[LeetCode profile](https://leetcode.com/u/Santhosh191204/) · [DSA repository](https://github.com/santhoshraghuraman/leetcode-dsa-journey)
 
 ---
-
-## GITHUB ACTIVITY
-
-<div align="center">
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=santhoshraghuraman&show_icons=true&hide_border=true&bg_color=0A1018&title_color=70E0C6&text_color=C8D3DC&icon_color=56A9D5&rank_icon=github"
-    alt="GitHub account statistics"
-  />
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=santhoshraghuraman&layout=compact&hide_border=true&bg_color=0A1018&title_color=70E0C6&text_color=C8D3DC"
-    alt="Most used programming languages"
-  />
-</div>
 
 <div align="center">
   <sub>Vellore, Tamil Nadu, India &nbsp;·&nbsp; Software Engineering / Backend Systems / Applied AI</sub>
