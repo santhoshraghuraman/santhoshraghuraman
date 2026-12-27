@@ -72,23 +72,33 @@ TypeScript · React · Vite
 </tr>
 </table>
 
-<!-- ACTIVITY DASHBOARD: three equal cards, aligned directly under the flagship projects. -->
-<table width="100%" cellpadding="0" cellspacing="10" border="0">
-<colgroup><col width="33.33%"><col width="33.33%"><col width="33.33%"></colgroup>
+<!-- ACTIVITY DASHBOARD: three equal cards directly below flagship projects. -->
+<table width="100%" border="0" cellpadding="8" cellspacing="8">
+<colgroup>
+  <col width="33.33%">
+  <col width="33.33%">
+  <col width="33.33%">
+</colgroup>
 <tr>
-<td width="33.33%" valign="top">
-<table width="100%" height="100%" border="1" bordercolor="#263452" cellpadding="10" cellspacing="0" bgcolor="#080f20">
+<td width="33.33%" valign="top" bgcolor="#080f20">
+<table width="100%" border="1" bordercolor="#263452" cellpadding="8" cellspacing="0" bgcolor="#080f20">
 <tr><td valign="top" bgcolor="#080f20">
+
+<h3>🟠 LeetCode &amp; Activity</h3>
 
 <picture>
   <source media="(max-width: 768px)" srcset="assets/leetcode-panel-mobile.svg">
-  <img src="assets/leetcode-panel-desktop.svg" width="100%" alt="LeetCode progress: 100 problems solved — 41 Easy, 55 Medium, 4 Hard">
+  <img src="assets/leetcode-panel-desktop.svg" width="100%" alt="100 LeetCode problems solved: 41 Easy, 55 Medium, 4 Hard">
 </picture>
 
-<table width="100%" cellpadding="2" cellspacing="4">
+<table width="100%" cellpadding="3" cellspacing="3">
 <tr>
-<td width="50%" align="center"><a href="https://leetcode.com/u/Santhosh191204/"><picture><source media="(max-width: 768px)" srcset="assets/btn-leetcode-panel-mobile.svg"><img src="assets/btn-leetcode-panel-wide.svg" width="100%" alt="LeetCode Profile"></picture></a></td>
-<td width="50%" align="center"><a href="https://github.com/santhoshraghuraman/leetcode-dsa-journey"><picture><source media="(max-width: 768px)" srcset="assets/btn-dsa-panel-mobile.svg"><img src="assets/btn-dsa-panel-wide.svg" width="100%" alt="DSA Repository"></picture></a></td>
+<td width="50%" align="center">
+<a href="https://leetcode.com/u/Santhosh191204/"><picture><source media="(max-width: 768px)" srcset="assets/btn-leetcode-panel-mobile.svg"><img src="assets/btn-leetcode-panel-wide.svg" width="100%" alt="Open LeetCode profile"></picture></a>
+</td>
+<td width="50%" align="center">
+<a href="https://github.com/santhoshraghuraman/leetcode-dsa-journey"><picture><source media="(max-width: 768px)" srcset="assets/btn-dsa-panel-mobile.svg"><img src="assets/btn-dsa-panel-wide.svg" width="100%" alt="Open DSA repository"></picture></a>
+</td>
 </tr>
 </table>
 
@@ -96,16 +106,18 @@ TypeScript · React · Vite
 </table>
 </td>
 
-<td width="33.33%" valign="top">
-<table width="100%" height="100%" border="1" bordercolor="#263452" cellpadding="10" cellspacing="0" bgcolor="#080f20">
+<td width="33.33%" valign="top" bgcolor="#080f20">
+<table width="100%" border="1" bordercolor="#263452" cellpadding="8" cellspacing="0" bgcolor="#080f20">
 <tr><td valign="top" bgcolor="#080f20">
 
-<h2>⚫ GitHub Contributions</h2>
+<h3>⚫ GitHub Contributions</h3>
+
 <p align="center">
-  <img src="https://ghchart.rshah.org/22c55e/santhoshraghuraman" width="100%" alt="GitHub contribution activity chart">
+  <img src="https://ghchart.rshah.org/22c55e/santhoshraghuraman" width="100%" alt="Live GitHub contribution heatmap for santhoshraghuraman">
 </p>
-<p align="center"><strong>▥ Contribution activity</strong></p>
-<p align="center"><a href="https://github.com/santhoshraghuraman?tab=overview">View GitHub activity ↗</a></p>
+<p align="center"><strong>Contribution activity</strong></p>
+<p align="center"><a href="https://github.com/santhoshraghuraman?tab=overview">View all GitHub activity ↗</a></p>
+
 <details>
 <summary><strong>Open 3D contribution view</strong></summary>
 <p align="center"><img src="profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D GitHub contribution visualisation"></p>
@@ -115,19 +127,25 @@ TypeScript · React · Vite
 </table>
 </td>
 
-<td width="33.33%" valign="top">
-<table width="100%" height="100%" border="1" bordercolor="#263452" cellpadding="10" cellspacing="0" bgcolor="#080f20">
+<td width="33.33%" valign="top" bgcolor="#080f20">
+<table width="100%" border="1" bordercolor="#263452" cellpadding="8" cellspacing="0" bgcolor="#080f20">
 <tr><td valign="top" bgcolor="#080f20">
 
-<h2>🔗 Quick Links</h2>
+<h3>🔗 Quick Links</h3>
 
 <details>
 <summary><strong>▰ Other Projects</strong>　↗</summary>
-<p>Open the existing <a href="#other-projects">Other Projects section</a> below to view its current entries.</p>
+<a name="other-projects"></a>
+<p><strong><a href="https://github.com/santhoshraghuraman/reliable-vision-automation">Reliable Vision ↗</a></strong></p>
+<p>Excel and CSV lead intake with preview, row validation, duplicate phone detection, Supabase storage, searchable records and dashboard statistics. Built with Next.js, TypeScript and Supabase.</p>
+<p><strong><a href="https://github.com/santhoshraghuraman/nearva">Nearva ↗</a></strong></p>
+<p>Local service discovery with worker registration, admin approval and map-based discovery. Built with FastAPI, Supabase, Leaflet and OpenStreetMap. <a href="https://www.nearva.in/">Product website ↗</a></p>
 </details>
 <hr>
+
 <details>
 <summary><strong>💼 Experience</strong>　↗</summary>
+<a name="experience"></a>
 <p><strong>Artificial Intelligence Intern — Edunet Foundation, AICTE–IBM SkillsBuild Programme</strong><br>Remote · June 2026 – July 2026</p>
 <p>Developed SciPilot, a seven-stage RAG research assistant for scientific PDFs with source-based citations.</p>
 <p><strong>Freelance Software Developer — Local Rise Web Studio</strong><br>Independent · December 2024 – Present</p>
@@ -137,13 +155,17 @@ TypeScript · React · Vite
 </ul>
 </details>
 <hr>
+
 <details>
 <summary><strong>🎓 Education</strong>　↗</summary>
+<a name="education"></a>
 <p><strong>Integrated M.Tech in Software Engineering</strong><br>Vellore Institute of Technology (VIT), Vellore · 2022 – July 2027 (expected)</p>
 </details>
 <hr>
+
 <details>
 <summary><strong>⚙ Certifications</strong>　↗</summary>
+<a name="certifications"></a>
 <ul>
 <li>Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate — Oracle</li>
 <li>Supervised Machine Learning: Regression and Classification — DeepLearning.AI and Stanford Online</li>
@@ -152,18 +174,22 @@ TypeScript · React · Vite
 </ul>
 </details>
 <hr>
+
 <details>
 <summary><strong>🏆 Research &amp; Patent</strong>　↗</summary>
+<a name="research"></a>
 <p><strong>Indian patent application IN202641067193 A1 (2026)</strong> · Fourth-listed co-inventor</p>
 <p><em>System and Method for Victim-Side Detection and Attribution of SMS and Call Bombing Attacks</em></p>
 <p>Status: application published; patent not granted.</p>
 </details>
 <hr>
+
 <details>
 <summary><strong>🧩 Technology Stack</strong>　↗</summary>
+<a name="stack"></a>
 <picture>
   <source media="(max-width: 600px)" srcset="assets/stack-compact-mobile.svg">
-  <img src="assets/stack-compact.svg" width="100%" alt="Technology stack: programming languages, backend and data technologies, frontend frameworks, applied AI and machine learning, testing and developer tools.">
+  <img src="assets/stack-compact.svg" width="100%" alt="Existing technology stack covering languages, backend and data, frontend, applied AI and ML, testing and delivery tools.">
 </picture>
 </details>
 
@@ -173,46 +199,29 @@ TypeScript · React · Vite
 </tr>
 </table>
 
----
-
-<a name="other-projects"></a>
-<details>
-<summary><strong>▰ Other Projects — current entries</strong></summary>
-
-### [Reliable Vision ↗](https://github.com/santhoshraghuraman/reliable-vision-automation)
-
-Excel and CSV lead intake with preview, row validation, duplicate phone detection, Supabase storage, searchable records and dashboard statistics. Built with Next.js, TypeScript and Supabase.
-
-### [Nearva ↗](https://github.com/santhoshraghuraman/nearva)
-
-Local service discovery with worker registration, admin approval and map-based discovery. Built with FastAPI, Supabase, Leaflet and OpenStreetMap. [Product website ↗](https://www.nearva.in/)
-
-</details>
-
-<!-- FULL-WIDTH CONTACT PANEL -->
+<!-- FULL-WIDTH CONTACT PANEL: directly below the three dashboard cards. -->
 <table width="100%" border="1" bordercolor="#263452" cellpadding="12" cellspacing="0" bgcolor="#080f20">
-<tr>
-<td valign="middle" bgcolor="#080f20">
+<tr><td valign="middle" bgcolor="#080f20">
 <table width="100%" cellpadding="4" cellspacing="0">
 <tr>
-<td width="36%" valign="middle">
-<h2>✉️ Get in Touch</h2>
-<strong>For engineering, collaboration and project enquiries.</strong>
+<td width="34%" valign="middle">
+<h3>✉️ Get in Touch</h3>
+<p>For engineering, collaboration and project enquiries.</p>
 </td>
-<td width="64%" valign="middle">
-<table width="100%" cellpadding="4" cellspacing="4">
-<tr>
-<td align="center" bgcolor="#101a31"><a href="mailto:santhosh.rv.work@gmail.com"><img src="assets/icon-gmail.svg" width="22" alt="Gmail"><br><strong>santhosh.rv.work@gmail.com</strong></a></td>
-<td align="center" bgcolor="#101a31"><a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/icon-linkedin.svg" width="22" alt="LinkedIn"><br><strong>LinkedIn</strong></a></td>
-<td align="center" bgcolor="#101a31"><a href="https://github.com/santhoshraghuraman"><img src="assets/icon-github.svg" width="22" alt="GitHub"><br><strong>GitHub</strong></a></td>
-<td align="center" bgcolor="#101a31"><a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/icon-portfolio.svg" width="22" alt="Portfolio"><br><strong>Portfolio ↗</strong></a></td>
+<td width="66%" valign="middle">
+<p align="center">
+<a href="mailto:santhosh.rv.work@gmail.com"><img src="assets/icon-gmail.svg" width="22" alt="Gmail"> <strong>santhosh.rv.work@gmail.com</strong></a>
+&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/icon-linkedin.svg" width="22" alt="LinkedIn"> <strong>LinkedIn</strong></a>
+&nbsp;&nbsp;
+<a href="https://github.com/santhoshraghuraman"><img src="assets/icon-github.svg" width="22" alt="GitHub"> <strong>GitHub</strong></a>
+&nbsp;&nbsp;
+<a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/icon-portfolio.svg" width="22" alt="Portfolio"> <strong>Portfolio ↗</strong></a>
+</p>
+</td>
 </tr>
 </table>
-</td>
-</tr>
-</table>
-</td>
-</tr>
+</td></tr>
 </table>
 
 <p align="center"><sub><a href="./CONFIGURATION.md">Project documentation</a></sub></p>
