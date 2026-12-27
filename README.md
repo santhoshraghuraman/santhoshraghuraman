@@ -150,6 +150,7 @@ Status: application published; patent not granted.
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/profile-dashboard-mobile.svg">
+  <source media="(max-width: 1024px)" srcset="assets/profile-dashboard-tablet.svg">
   <img src="assets/profile-dashboard-desktop.svg" width="100%" alt="Profile dashboard showing LeetCode progress, GitHub contributions, quick links and contact information.">
 </picture>
 
