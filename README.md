@@ -65,6 +65,14 @@
 <p><a href="https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine"><img src="assets/btn-source.svg" height="36" alt="Adaptive Layout Engine source code"></a> <a href="https://flamai-adaptive-layout-engine.vercel.app/"><img src="assets/btn-demo.svg" height="36" alt="Adaptive Layout Engine live demo"></a></p>
 </td></tr></table>
 
+<a name="other-projects"></a>
+<h2><img src="assets/h-other.svg" width="420" alt="Other engineering projects"></h2>
+
+**[Reliable Vision](https://github.com/santhoshraghuraman/reliable-vision-automation)** · lead management platform, client project (Milestone 1)<br>
+Excel and CSV upload with preview and row validation, duplicate phone detection, Supabase lead storage, searchable records and dashboard statistics. Built with Next.js, TypeScript and Supabase.
+
+**[Nearva](https://github.com/santhoshraghuraman/nearva)** · local service discovery, primary developer ([product website](https://www.nearva.in/))<br>
+Worker registration, admin approval and map-based service discovery, built with FastAPI, Supabase, Leaflet and OpenStreetMap.
 
 <a name="experience"></a>
 <h2><img src="assets/h-experience.svg" width="420" alt="Professional experience"></h2>
@@ -97,9 +105,9 @@ Vellore Institute of Technology (VIT), Vellore · 2022 to July 2027 (expected)
 <a name="research"></a>
 <h2><img src="assets/h-research.svg" width="420" alt="Research and recognition"></h2>
 
-**Indian patent application IN202641067193 A1** (2026), co-inventor<br>
+**Indian patent application IN202641067193 A1** (2026), fourth-listed co-inventor<br>
 *System and Method for Victim-Side Detection and Attribution of SMS and Call Bombing Attacks*<br>
-Status: published, not granted.
+Status: application published; patent not granted.
 
 <a name="activity"></a>
 <h2><img src="assets/h-activity.svg" width="420" alt="GitHub and LeetCode activity"></h2>
