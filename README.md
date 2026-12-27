@@ -7,12 +7,12 @@
   <img src="assets/hero.gif" width="100%" alt="Santhosh R — Software Engineer, AI and Full-Stack Developer, with an animated Earth and orbital path">
 </picture>
 
-<table width="100%" cellpadding="4" cellspacing="0">
+<table width="100%" cellpadding="3" cellspacing="0">
 <tr>
-<td width="25%" align="center"><a href="#flagship-projects"><img src="assets/btn-projects.svg" width="100%" alt="Projects"></a></td>
-<td width="25%" align="center"><a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/btn-portfolio.svg" width="100%" alt="Portfolio"></a></td>
-<td width="25%" align="center"><a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/btn-linkedin.svg" width="100%" alt="LinkedIn"></a></td>
-<td width="25%" align="center"><a href="mailto:santhosh.rv.work@gmail.com"><img src="assets/btn-email.svg" width="100%" alt="Email"></a></td>
+<td align="center"><a href="#flagship-projects"><picture><source media="(min-width: 768px)" srcset="assets/btn-projects-wide.svg"><img src="assets/btn-projects.svg" alt="Projects"></picture></a></td>
+<td align="center"><a href="https://santhosh-portfolio-gamma.vercel.app/"><picture><source media="(min-width: 768px)" srcset="assets/btn-portfolio-wide.svg"><img src="assets/btn-portfolio.svg" alt="Portfolio"></picture></a></td>
+<td align="center"><a href="https://www.linkedin.com/in/santhosh-0407rv/"><picture><source media="(min-width: 768px)" srcset="assets/btn-linkedin-wide.svg"><img src="assets/btn-linkedin.svg" alt="LinkedIn"></picture></a></td>
+<td align="center"><a href="mailto:santhosh.rv.work@gmail.com"><picture><source media="(min-width: 768px)" srcset="assets/btn-email-wide.svg"><img src="assets/btn-email.svg" alt="Email"></picture></a></td>
 </tr>
 </table>
 
