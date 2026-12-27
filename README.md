@@ -83,7 +83,7 @@ I am completing an **Integrated M.Tech in Software Engineering at Vellore Instit
 <p>
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/FAISS-233F8E?style=for-the-badge&logo=meta&logoColor=white" alt="FAISS" />
+  <img src="https://img.shields.io/badge/FAISS-233F8E?style=for-the-badge" alt="FAISS" />
   <img src="https://img.shields.io/badge/RAG-5B5BD6?style=for-the-badge" alt="Retrieval augmented generation" />
 </p>
 <p><sub>FAISS · RAG · Random Forest · scikit-learn · PyMuPDF</sub></p>
