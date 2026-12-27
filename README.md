@@ -200,7 +200,7 @@ TypeScript · React · Vite
 </table>
 
 <!-- GET IN TOUCH: single reference-matched glass panel. -->
-<table role="presentation" width="100%" border="1" bordercolor="#25264a" cellpadding="20" cellspacing="0" bgcolor="#080d1d" style="border:1px solid #25264a; border-radius:22px; border-collapse:separate; border-spacing:0;">
+<table width="100%" border="1" bordercolor="#25264a" cellpadding="25" cellspacing="0" bgcolor="#080d1d" style="border-radius:22px; border-collapse:separate; border-spacing:0;">
 <tr>
 <td width="38%" valign="middle" bgcolor="#080d1d">
 <picture>
