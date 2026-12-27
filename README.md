@@ -6,13 +6,15 @@
   <img src="assets/hero.gif" width="100%" alt="Santhosh R, Software Engineer: Backend Systems, Full-Stack Engineering and Applied AI. Building reliable software systems, AI applications and full-stack products. A night-time view of Earth with an orbit.">
 </picture>
 
-<p>
-<a href="#projects"><img src="assets/btn-projects.svg" height="28" alt="Projects"></a>
-<a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/btn-portfolio.svg" height="28" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/btn-linkedin.svg" height="28" alt="LinkedIn"></a>
-<a href="mailto:santhosh.rv.work@gmail.com"><img src="assets/btn-email.svg" height="28" alt="Email"></a>
-</p>
-<p><sub>AI product development · Backend systems · Full-stack engineering · ML applications · RAG · Software architecture · Research</sub></p>
+<table align="center" border="0" cellpadding="9" cellspacing="0" bgcolor="#101F31">
+  <tr>
+    <td><a href="#projects"><img src="assets/btn-projects.svg" height="26" alt="Projects"></a></td>
+    <td><a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/icon-portfolio.svg" width="18" alt="Portfolio"> <strong>Portfolio</strong></a></td>
+    <td><a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/icon-linkedin.svg" width="18" alt="LinkedIn"> <strong>LinkedIn</strong></a></td>
+    <td><a href="mailto:santhosh.rv.work@gmail.com"><img src="assets/icon-gmail.svg" width="18" alt="Gmail"> <strong>Email</strong></a></td>
+  </tr>
+</table>
+<p align="center"><sub>AI product development · Backend systems · Full-stack engineering · ML applications · RAG · Software architecture · Research</sub></p>
 </div>
 
 <a name="projects"></a>
@@ -103,11 +105,15 @@ Status: application published; patent not granted.
 <a name="activity"></a>
 <h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/title-activity-light.svg"><img src="assets/title-activity-dark.svg" width="340" alt="LeetCode and GitHub activity"></picture></h2>
 
-<p align="center"><img src="assets/leetcode.svg" alt="100 LeetCode problems solved in Python: 41 easy, 55 medium, 4 hard" width="400"></p>
-<p align="center"><a href="https://leetcode.com/u/Santhosh191204/">LeetCode profile</a> · <a href="https://github.com/santhoshraghuraman/leetcode-dsa-journey">DSA repository</a></p>
+<p align="center"><img src="assets/leetcode-stats.svg" width="100%" alt="LeetCode: 100 problems solved — 41 Easy, 55 Medium and 4 Hard."></p>
+<p align="center">
+  <a href="https://leetcode.com/u/Santhosh191204/"><img src="assets/icon-leetcode.svg" width="18" alt="LeetCode"> <strong>LeetCode profile</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/santhoshraghuraman/leetcode-dsa-journey"><img src="assets/icon-github.svg" width="18" alt="GitHub"> <strong>DSA solutions</strong></a>
+</p>
 
 <details>
-<summary>3D contribution view</summary>
+<summary>Optional: explore the 3D contribution visualisation</summary>
 
 <img src="profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D view of GitHub contributions">
 
@@ -116,6 +122,14 @@ Status: application published; patent not granted.
 <a name="contact"></a>
 <h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/title-contact-light.svg"><img src="assets/title-contact-dark.svg" width="340" alt="Contact"></picture></h2>
 
-[Email](mailto:santhosh.rv.work@gmail.com) · [LinkedIn](https://www.linkedin.com/in/santhosh-0407rv/) · [All repositories](https://github.com/santhoshraghuraman?tab=repositories) · [Portfolio](https://santhosh-portfolio-gamma.vercel.app/)
-
-<sub><a href="./CONFIGURATION.md">Project documentation</a></sub>
+<p align="center">
+  <a href="mailto:santhosh.rv.work@gmail.com"><img src="assets/icon-gmail.svg" width="22" alt="Gmail"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/icon-linkedin.svg" width="22" alt="LinkedIn"></a>
+  &nbsp;&nbsp;
+  <a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/icon-portfolio.svg" width="22" alt="Portfolio"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/santhoshraghuraman?tab=repositories"><img src="assets/icon-github.svg" width="22" alt="GitHub repositories"></a>
+</p>
+<p align="center"><sub>For engineering, collaboration and project enquiries</sub></p>
+<p align="center"><sub><a href="./CONFIGURATION.md">Project documentation</a></sub></p>
