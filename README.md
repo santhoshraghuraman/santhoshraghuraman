@@ -8,7 +8,7 @@
 
 <table align="center" border="0" cellpadding="9" cellspacing="0" bgcolor="#101F31">
   <tr>
-    <td><a href="#projects"><img src="assets/btn-projects.svg" height="26" alt="Projects"></a></td>
+    <td><a href="#projects"><img src="assets/icon-projects.svg" width="18" alt="Projects"> <strong>Projects</strong></a></td>
     <td><a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/icon-portfolio.svg" width="18" alt="Portfolio"> <strong>Portfolio</strong></a></td>
     <td><a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/icon-linkedin.svg" width="18" alt="LinkedIn"> <strong>LinkedIn</strong></a></td>
     <td><a href="mailto:santhosh.rv.work@gmail.com"><img src="assets/icon-gmail.svg" width="18" alt="Gmail"> <strong>Email</strong></a></td>
