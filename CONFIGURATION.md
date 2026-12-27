@@ -28,7 +28,7 @@ Never commit:
 
 ## Profile Assets
 
-The profile README loads its artwork from `assets/` using relative paths: the hero (`hero*.gif`, `hero*.png`), section headings, focus cards, technology tiles, buttons and the three project thumbnails. The earlier `profile-header.svg` is kept but no longer referenced.
+The profile README loads its artwork from `assets/` using relative paths: the hero (`hero*.gif`, `hero*.png`), section titles (`title-*.svg`), project cards (`card-*.png`), the compact stack (`stack-compact*.svg`), navigation buttons and the LeetCode card. Project cards contain real application screenshots. Earlier artwork, including the original thumbnails, is kept but not referenced.
 
 The hero globe is rendered from NASA night-lights imagery distributed with the `three-globe` package.
 
