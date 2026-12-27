@@ -7,12 +7,20 @@
   <img src="assets/hero.gif" width="100%" alt="Santhosh R — Software Engineer, AI and Full-Stack Developer, with an animated Earth and orbital path">
 </picture>
 
-<table width="100%" cellpadding="3" cellspacing="0">
+<table role="presentation" width="100%" border="1" frame="box" rules="none" bordercolor="#33446f" cellpadding="3" cellspacing="0" bgcolor="#050b1b" style="width:100%; table-layout:fixed; border:1px solid #33446f; border-radius:58px; border-collapse:separate; border-spacing:0; background:#050b1b; box-shadow:0 0 18px rgba(79,70,229,.16); overflow:hidden;">
 <tr>
-<td align="center"><a href="#flagship-projects"><picture><source media="(min-width: 768px)" srcset="assets/btn-projects-wide.svg"><img src="assets/btn-projects.svg" alt="Projects"></picture></a></td>
-<td align="center"><a href="https://santhosh-portfolio-gamma.vercel.app/"><picture><source media="(min-width: 768px)" srcset="assets/btn-portfolio-wide.svg"><img src="assets/btn-portfolio.svg" alt="Portfolio"></picture></a></td>
-<td align="center"><a href="https://www.linkedin.com/in/santhosh-0407rv/"><picture><source media="(min-width: 768px)" srcset="assets/btn-linkedin-wide.svg"><img src="assets/btn-linkedin.svg" alt="LinkedIn"></picture></a></td>
-<td align="center"><a href="mailto:santhosh.rv.work@gmail.com"><picture><source media="(min-width: 768px)" srcset="assets/btn-email-wide.svg"><img src="assets/btn-email.svg" alt="Email"></picture></a></td>
+<td width="25%" align="center" valign="middle">
+<a href="#flagship-projects"><img src="assets/nav-projects-active.svg" width="100%" alt="Projects — go to flagship projects"></a>
+</td>
+<td width="25%" align="center" valign="middle">
+<a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/nav-portfolio.svg" width="100%" alt="Portfolio"></a>
+</td>
+<td width="25%" align="center" valign="middle">
+<a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/nav-linkedin.svg" width="100%" alt="LinkedIn"></a>
+</td>
+<td width="25%" align="center" valign="middle">
+<a href="mailto:santhosh.rv.work@gmail.com"><img src="assets/nav-email.svg" width="100%" alt="Email"></a>
+</td>
 </tr>
 </table>
 
