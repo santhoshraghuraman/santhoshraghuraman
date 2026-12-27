@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="84" viewBox="0 0 300 84">
-<svg x="30" y="26" width="34" height="34" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h18.4M12 2.8c2.5 2.5 3.7 5.6 3.7 9.2s-1.2 6.7-3.7 9.2c-2.5-2.5-3.7-5.6-3.7-9.2S9.5 5.3 12 2.8Z"/></svg>
-<text x="83" y="53" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="600" fill="#f4f7ff">Portfolio</text>
-<path d="M211 31v18m0-18h-18m18 0-18 18" fill="none" stroke="#f4f7ff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="84" viewBox="0 0 300 84"><svg x="58" y="25" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#67D5D0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h18.4M12 2.8c2.5 2.5 3.7 5.6 3.7 9.2s-1.2 6.7-3.7 9.2c-2.5-2.5-3.7-5.6-3.7-9.2S9.5 5.3 12 2.8Z"/></svg><text x="105" y="53" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="600" fill="#f4f7ff">Portfolio</text><path d="M204 45l18 -18m-15 0h15v15" fill="none" stroke="#f4f7ff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
