@@ -76,13 +76,17 @@ TypeScript · React · Vite
 <tr>
 <td width="33.33%" valign="top">
 
+<table width="100%" border="1" bordercolor="#292653" cellpadding="7" cellspacing="0" bgcolor="#080f20">
+<tr><td bgcolor="#080f20">
+
 <img src="assets/leetcode-panel.svg" width="100%" alt="LeetCode progress: 100 problems solved — 41 Easy, 55 Medium, 4 Hard">
 
-<p align="center">
-<a href="https://leetcode.com/u/Santhosh191204/"><img src="assets/btn-leetcode-panel.svg" width="150" height="34" alt="LeetCode Profile"></a>
-&nbsp;
-<a href="https://github.com/santhoshraghuraman/leetcode-dsa-journey"><img src="assets/btn-dsa-panel.svg" width="150" height="34" alt="DSA Repository"></a>
-</p>
+<a href="https://leetcode.com/u/Santhosh191204/"><img src="assets/btn-leetcode-panel.svg" width="100%" height="30" alt="LeetCode Profile"></a>
+
+<a href="https://github.com/santhoshraghuraman/leetcode-dsa-journey"><img src="assets/btn-dsa-panel.svg" width="100%" height="30" alt="DSA Repository"></a>
+
+</td></tr>
+</table>
 
 </td>
 <td width="33.33%" valign="top">
