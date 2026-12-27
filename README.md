@@ -7,16 +7,16 @@
 <table width="100%" bgcolor="#050d1b">
 <tr>
 <td width="25%" align="center" bgcolor="#050d1b">
-<a href="#flagship-projects"><img src="assets/btn-projects.svg" width="100%" alt="Projects"></a>
+<a href="#flagship-projects"><img src="assets/btn-projects.svg" width="88%" alt="Projects"></a>
 </td>
 <td width="25%" align="center" bgcolor="#050d1b">
-<a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/btn-portfolio.svg" width="100%" alt="Portfolio"></a>
+<a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/btn-portfolio.svg" width="88%" alt="Portfolio"></a>
 </td>
 <td width="25%" align="center" bgcolor="#050d1b">
-<a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/btn-linkedin.svg" width="100%" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/btn-linkedin.svg" width="88%" alt="LinkedIn"></a>
 </td>
 <td width="25%" align="center" bgcolor="#050d1b">
-<a href="mailto:santhosh.rv.work@gmail.com"><img src="assets/btn-email.svg" width="100%" alt="Email"></a>
+<a href="mailto:santhosh.rv.work@gmail.com"><img src="assets/btn-email.svg" width="88%" alt="Email"></a>
 </td>
 </tr>
 </table>
