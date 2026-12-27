@@ -123,10 +123,7 @@ TypeScript · React · Vite
 
 <details>
 <summary><strong>▰ Other Projects</strong>　↗</summary>
-<p><strong><a href="https://github.com/santhoshraghuraman/reliable-vision-automation">Reliable Vision ↗</a></strong></p>
-<p>Excel and CSV lead intake with preview, row validation, duplicate phone detection, Supabase storage, searchable records and dashboard statistics. Built with Next.js, TypeScript and Supabase.</p>
-<p><strong><a href="https://github.com/santhoshraghuraman/nearva">Nearva ↗</a></strong></p>
-<p>Local service discovery with worker registration, admin approval and map-based discovery. Built with FastAPI, Supabase, Leaflet and OpenStreetMap. <a href="https://www.nearva.in/">Product website ↗</a></p>
+<p>Open the existing <a href="#other-projects">Other Projects section</a> below to view its current entries.</p>
 </details>
 <hr>
 <details>
@@ -177,6 +174,20 @@ TypeScript · React · Vite
 </table>
 
 ---
+
+<a name="other-projects"></a>
+<details>
+<summary><strong>▰ Other Projects — current entries</strong></summary>
+
+### [Reliable Vision ↗](https://github.com/santhoshraghuraman/reliable-vision-automation)
+
+Excel and CSV lead intake with preview, row validation, duplicate phone detection, Supabase storage, searchable records and dashboard statistics. Built with Next.js, TypeScript and Supabase.
+
+### [Nearva ↗](https://github.com/santhoshraghuraman/nearva)
+
+Local service discovery with worker registration, admin approval and map-based discovery. Built with FastAPI, Supabase, Leaflet and OpenStreetMap. [Product website ↗](https://www.nearva.in/)
+
+</details>
 
 <!-- FULL-WIDTH CONTACT PANEL -->
 <table width="100%" border="1" bordercolor="#263452" cellpadding="12" cellspacing="0" bgcolor="#080f20">
