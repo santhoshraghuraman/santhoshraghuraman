@@ -73,17 +73,25 @@ TypeScript · React · Vite
 </table>
 
 <table width="100%" cellpadding="4" cellspacing="0">
+<colgroup><col width="33.33%"><col width="33.33%"><col width="33.33%"></colgroup>
 <tr>
 <td width="33.33%" valign="top">
 
-<table width="100%" border="1" bordercolor="#292653" cellpadding="7" cellspacing="0" bgcolor="#080f20">
+<table width="100%" border="1" bordercolor="#292653" cellpadding="5" cellspacing="0" bgcolor="#080f20">
 <tr><td bgcolor="#080f20">
 
-<img src="assets/leetcode-panel.svg" width="100%" alt="LeetCode progress: 100 problems solved — 41 Easy, 55 Medium, 4 Hard">
+<picture>
+  <source media="(max-width: 768px)" srcset="assets/leetcode-panel-mobile.svg">
+  <img src="assets/leetcode-panel-desktop.svg" width="100%" alt="LeetCode progress: 100 problems solved — 41 Easy, 55 Medium, 4 Hard">
+</picture>
 
-<a href="https://leetcode.com/u/Santhosh191204/"><img src="assets/btn-leetcode-panel.svg" width="100%" height="30" alt="LeetCode Profile"></a>
+<p align="center">
+<a href="https://leetcode.com/u/Santhosh191204/"><picture><source media="(max-width: 768px)" srcset="assets/btn-leetcode-panel-mobile.svg"><img src="assets/btn-leetcode-panel-wide.svg" width="100%" alt="LeetCode Profile"></picture></a>
+</p>
 
-<a href="https://github.com/santhoshraghuraman/leetcode-dsa-journey"><img src="assets/btn-dsa-panel.svg" width="100%" height="30" alt="DSA Repository"></a>
+<p align="center">
+<a href="https://github.com/santhoshraghuraman/leetcode-dsa-journey"><picture><source media="(max-width: 768px)" srcset="assets/btn-dsa-panel-mobile.svg"><img src="assets/btn-dsa-panel-wide.svg" width="100%" alt="DSA Repository"></picture></a>
+</p>
 
 </td></tr>
 </table>
