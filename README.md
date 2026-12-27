@@ -72,56 +72,6 @@ TypeScript · React · Vite
 </tr>
 </table>
 
-<table>
-<tr>
-<td width="34%" valign="top">
-
-## 🟠 LeetCode & Activity
-
-# 100
-
-**Problems Solved**
-
-| Difficulty | Solved |
-|---|---:|
-| 🟢 Easy | **41** |
-| 🟡 Medium | **55** |
-| 🔴 Hard | **4** |
-
-[LeetCode Profile ↗](https://leetcode.com/u/Santhosh191204/)  
-[DSA Repository ↗](https://github.com/santhoshraghuraman/leetcode-dsa-journey)
-
-</td>
-<td width="42%" valign="top">
-
-## ⚫ GitHub Contributions
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/22c55e/santhoshraghuraman" width="100%" alt="GitHub contribution activity chart">
-</p>
-<p align="center"><a href="https://github.com/santhoshraghuraman?tab=overview">View GitHub activity ↗</a></p>
-<details>
-<summary>Open 3D contribution view</summary>
-<img src="profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D GitHub contribution visualisation">
-</details>
-
-</td>
-<td width="24%" valign="top">
-
-## 🔗 Quick Links
-
-- [▰ Other Projects](#other-projects)
-- [💼 Experience](#experience)
-- [🎓 Education](#education)
-- [⚙ Certifications](#certifications)
-- [🏆 Research & Patent](#research)
-
-</td>
-</tr>
-</table>
-
----
-
 <a name="other-projects"></a>
 <details>
 <summary><strong>▰ Other Projects — Reliable Vision and Nearva</strong></summary>
@@ -196,19 +146,41 @@ Status: application published; patent not granted.
 
 ---
 
-## ✉️ Get in Touch
+## LeetCode, Activity & Contact
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/profile-dashboard-mobile.svg">
+  <img src="assets/profile-dashboard-desktop.svg" width="100%" alt="Profile dashboard showing LeetCode progress, GitHub contributions, quick links and contact information.">
+</picture>
 
 <p align="center">
-<strong>For engineering, collaboration and project enquiries.</strong>
+  <a href="https://leetcode.com/u/Santhosh191204/">LeetCode Profile</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/santhoshraghuraman/leetcode-dsa-journey">DSA Repository</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/santhoshraghuraman?tab=overview">GitHub Activity</a>
 </p>
+
 <p align="center">
-<a href="mailto:santhosh.rv.work@gmail.com"><img src="assets/icon-gmail.svg" width="24" alt="Gmail"> Email</a>
-&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/icon-linkedin.svg" width="24" alt="LinkedIn"> LinkedIn</a>
-&nbsp;&nbsp;
-<a href="https://github.com/santhoshraghuraman"><img src="assets/icon-github.svg" width="24" alt="GitHub"> GitHub</a>
-&nbsp;&nbsp;
-<a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/icon-portfolio.svg" width="24" alt="Portfolio"> Portfolio ↗</a>
+  <a href="#other-projects">Other Projects</a>
+  &nbsp;·&nbsp;
+  <a href="#experience">Experience</a>
+  &nbsp;·&nbsp;
+  <a href="#education">Education</a>
+  &nbsp;·&nbsp;
+  <a href="#certifications">Certifications</a>
+  &nbsp;·&nbsp;
+  <a href="#research">Research &amp; Patent</a>
+</p>
+
+<p align="center">
+  <a href="mailto:santhosh.rv.work@gmail.com">Email</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/santhosh-0407rv/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/santhoshraghuraman">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://santhosh-portfolio-gamma.vercel.app/">Portfolio</a>
 </p>
 
 <p align="center"><sub><a href="./CONFIGURATION.md">Project documentation</a></sub></p>
