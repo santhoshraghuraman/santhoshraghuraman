@@ -1,167 +1,218 @@
 <div align="center">
+
+<table>
+<tr>
+<td width="58%" valign="middle">
+
+# &gt; Hi, I’m <span>Santhosh R</span> 👋
+
+**Software Engineer | AI & Full-Stack Developer**
+
+Building reliable software systems, AI applications and full-stack products with a focus on performance, scalability and real-world impact.
+
+[<img src="assets/btn-projects.svg" height="38" alt="Projects">](#flagship-projects)
+[<img src="assets/btn-portfolio.svg" height="38" alt="Portfolio">](https://santhosh-portfolio-gamma.vercel.app/)
+[<img src="assets/btn-linkedin.svg" height="38" alt="LinkedIn">](https://www.linkedin.com/in/santhosh-0407rv/)
+[<img src="assets/btn-email.svg" height="38" alt="Email">](mailto:santhosh.rv.work@gmail.com)
+
+AI Product Development&nbsp; · &nbsp;Backend Systems&nbsp; · &nbsp;Full-Stack Engineering&nbsp; · &nbsp;RAG&nbsp; · &nbsp;Software Architecture&nbsp; · &nbsp;Research
+
+</td>
+<td width="42%" align="center" valign="middle">
 <picture>
   <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/hero-mobile.png">
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.gif">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero.png">
-  <img src="assets/hero.gif" width="100%" alt="Santhosh R — Software Engineer focused on backend systems, full-stack engineering and applied AI. A night-time view of Earth with an orbit.">
+  <img src="assets/hero.gif" width="100%" alt="Earth at night with a glowing orbital path">
 </picture>
+</td>
+</tr>
+</table>
 
-<p>
-  <a href="#projects"><img src="assets/btn-projects.svg" height="40" alt="Explore projects"></a>
-  <a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/btn-portfolio.svg" height="40" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
-  <a href="mailto:santhosh.rv.work@gmail.com"><img src="assets/btn-email.svg" height="40" alt="Email"></a>
-</p>
-
-<p><strong>Software Engineer · Backend Systems · Full-Stack Engineering · Applied AI</strong></p>
-<p><sub>Building reliable software systems, AI applications and full-stack products with a focus on practical engineering.</sub></p>
 </div>
 
----
+<a name="flagship-projects"></a>
 
-<a name="projects"></a>
-<h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/title-projects-light.svg"><img src="assets/title-projects-dark.svg" width="340" alt="Flagship projects"></picture></h2>
+## 🟣 Flagship Projects
 
-<p><sub>Selected engineering work — each project links to its source repository.</sub></p>
+<table>
+<tr>
+<td width="33.33%" valign="top">
 
-<a href="https://github.com/santhoshraghuraman/AgentSentinel"><img src="assets/agentsentinel-thumbnail.png" width="100%" alt="AgentSentinel — AI agent tool-call governance with pre-execution risk analysis, policy enforcement and allow-or-block decisions."></a>
+<a href="https://github.com/santhoshraghuraman/AgentSentinel"><img src="assets/agentsentinel-thumbnail.png" width="100%" alt="AgentSentinel project preview"></a>
 
-### [AgentSentinel](https://github.com/santhoshraghuraman/AgentSentinel)
+### [AgentSentinel ↗](https://github.com/santhoshraghuraman/AgentSentinel)
 
-Checks an agent’s tool call before it runs, then returns **ALLOW** (run), **ALERT** (run and flag for audit) or **BLOCK** (do not run).
+Checks an AI agent’s tool call before execution and returns **ALLOW, ALERT or BLOCK**.
 
-- **Model evaluation:** 72.40% accuracy · 0.7782 ROC-AUC on 250 held-out samples
-- **Testing:** 523 documented pytest tests
+**🛡 72.40%** Accuracy  
+**📈 0.7782** ROC-AUC  
+**🧪 523** Tests
 
-<code>Python</code> <code>FastAPI</code> <code>scikit-learn</code> <code>React</code> <code>SQLite</code> · <a href="https://github.com/santhoshraghuraman/AgentSentinel">Source code ↗</a>
+Python · FastAPI · scikit-learn
 
----
+</td>
+<td width="33.33%" valign="top">
 
-<a href="https://github.com/santhoshraghuraman/SciPilot"><img src="assets/scipilot-thumbnail.png" width="100%" alt="SciPilot — AI research assistant for scientific PDFs, with retrieval, source citations and document export."></a>
+<a href="https://github.com/santhoshraghuraman/SciPilot"><img src="assets/scipilot-thumbnail.png" width="100%" alt="SciPilot project preview"></a>
 
-### [SciPilot](https://github.com/santhoshraghuraman/SciPilot)
+### [SciPilot ↗](https://github.com/santhoshraghuraman/SciPilot)
 
-A seven-stage retrieval pipeline that answers questions about scientific PDFs with source citations, grounding checks and confidence scoring.
+Seven-stage retrieval pipeline that answers scientific PDF questions with source citations and grounding checks.
 
-- **Testing:** 378 documented pytest tests
-- **Integration note:** IBM watsonx.ai path (Granite 13B and Slate embeddings) is implemented but not live-validated.
+**📚 7-Stage** Pipeline  
+**🧪 378** Tests  
+**🤖 Granite 13B** Integration implemented; not live-validated
 
-<code>Python</code> <code>Streamlit</code> <code>FAISS</code> <code>PyMuPDF</code> · <a href="https://github.com/santhoshraghuraman/SciPilot">Source code ↗</a>
+Python · Streamlit · FAISS
 
----
+</td>
+<td width="33.33%" valign="top">
 
-<a href="https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine"><img src="assets/adaptive-layout-thumbnail.png" width="100%" alt="Adaptive Layout Engine — deterministic TypeScript ad creative layouts adapted across multiple display formats."></a>
+<a href="https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine"><img src="assets/adaptive-layout-thumbnail.png" width="100%" alt="Adaptive Layout Engine project preview"></a>
 
-### [Adaptive Layout Engine](https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine)
+### [Adaptive Layout Engine ↗](https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine)
 
-A framework-agnostic TypeScript engine for deterministic layout generation across six display surfaces, using constraint validation, weighted ranking and binary-search text fitting.
+Deterministic TypeScript layout engine with constraint validation and weighted ranking across six display surfaces.
 
-- **Testing:** 61 Vitest tests
-- **Benchmark:** 0.110 ms mean across 900 local benchmark runs
+**🧪 61** Tests  
+**⚡ 0.110 ms** Mean time  
+**▰ 6** Surfaces
 
-<code>TypeScript</code> <code>React</code> <code>Vite</code> <code>Vitest</code> · <a href="https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine">Source code ↗</a> · <a href="https://flamai-adaptive-layout-engine.vercel.app/">Live demo ↗</a>
+TypeScript · React · Vite
 
----
+</td>
+</tr>
+</table>
 
-<a name="stack"></a>
-<h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/title-stack-light.svg"><img src="assets/title-stack-dark.svg" width="340" alt="Technology stack"></picture></h2>
+<table>
+<tr>
+<td width="34%" valign="top">
 
-<picture><source media="(max-width: 600px)" srcset="assets/stack-compact-mobile.svg"><img src="assets/stack-compact.svg" width="100%" alt="Languages: Python, TypeScript, JavaScript, SQL. Backend and data: FastAPI, Pydantic, SQLAlchemy, REST APIs, PostgreSQL, SQLite, Supabase. Frontend: React, Next.js, Vite, Tailwind CSS, Three.js. Applied AI and ML: scikit-learn, FAISS, RAG, Agentic AI, Streamlit. Testing and delivery: pytest, Vitest, Playwright, Git, GitHub, Vercel, Cloudinary"></picture>
+## 🟠 LeetCode & Activity
 
----
+# 100
 
-<a name="activity"></a>
-<h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/title-activity-light.svg"><img src="assets/title-activity-dark.svg" width="340" alt="LeetCode and GitHub activity"></picture></h2>
+**Problems Solved**
 
-<p align="center"><img src="assets/leetcode-stats.svg" width="100%" alt="LeetCode progress: 100 problems solved — 41 Easy, 55 Medium and 4 Hard."></p>
+| Difficulty | Solved |
+|---|---:|
+| 🟢 Easy | **41** |
+| 🟡 Medium | **55** |
+| 🔴 Hard | **4** |
+
+[LeetCode Profile ↗](https://leetcode.com/u/Santhosh191204/)  
+[DSA Repository ↗](https://github.com/santhoshraghuraman/leetcode-dsa-journey)
+
+</td>
+<td width="42%" valign="top">
+
+## ⚫ GitHub Contributions
 
 <p align="center">
-  <a href="https://leetcode.com/u/Santhosh191204/"><img src="assets/icon-leetcode.svg" width="20" alt="LeetCode"> <strong>LeetCode profile ↗</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/santhoshraghuraman/leetcode-dsa-journey"><img src="assets/icon-github.svg" width="20" alt="GitHub"> <strong>DSA solutions ↗</strong></a>
+  <img src="https://ghchart.rshah.org/22c55e/santhoshraghuraman" width="100%" alt="GitHub contribution activity chart">
 </p>
-
+<p align="center"><a href="https://github.com/santhoshraghuraman?tab=overview">View GitHub activity ↗</a></p>
 <details>
-  <summary><strong>Explore GitHub contribution visualisation</strong></summary>
-  <br>
-  <img src="profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D visualisation of GitHub contributions">
+<summary>Open 3D contribution view</summary>
+<img src="profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D GitHub contribution visualisation">
+</details>
+
+</td>
+<td width="24%" valign="top">
+
+## 🔗 Quick Links
+
+- [▰ Other Projects](#other-projects)
+- [💼 Experience](#experience)
+- [🎓 Education](#education)
+- [⚙ Certifications](#certifications)
+- [🏆 Research & Patent](#research)
+
+</td>
+</tr>
+</table>
+
+---
+
+<a name="other-projects"></a>
+<details>
+<summary><strong>▰ Other Projects — Reliable Vision and Nearva</strong></summary>
+
+### [Reliable Vision ↗](https://github.com/santhoshraghuraman/reliable-vision-automation)
+
+Excel and CSV lead intake with preview, row validation, duplicate phone detection, Supabase storage, searchable records and dashboard statistics. Built with Next.js, TypeScript and Supabase.
+
+### [Nearva ↗](https://github.com/santhoshraghuraman/nearva)
+
+Local service discovery with worker registration, admin approval and map-based discovery. Built with FastAPI, Supabase, Leaflet and OpenStreetMap. [Product website ↗](https://www.nearva.in/)
+
+</details>
+
+<a name="experience"></a>
+<details>
+<summary><strong>💼 Experience</strong></summary>
+
+**Artificial Intelligence Intern — Edunet Foundation, AICTE–IBM SkillsBuild Programme**  
+Remote · June 2026 – July 2026
+
+Developed SciPilot, a seven-stage RAG research assistant for scientific PDFs with source-based citations.
+
+**Freelance Software Developer — Local Rise Web Studio**  
+Independent · December 2024 – Present
+
+- Delivered 5+ web projects across e-commerce, business and portfolio domains.
+- Built a document submission and administration platform for Al Madina Consultants using FastAPI, Supabase and Cloudinary.
+
+</details>
+
+<a name="education"></a>
+<details>
+<summary><strong>🎓 Education</strong></summary>
+
+**Integrated M.Tech in Software Engineering**  
+Vellore Institute of Technology (VIT), Vellore · 2022 – July 2027 (expected)
+
+</details>
+
+<a name="certifications"></a>
+<details>
+<summary><strong>⚙ Certifications</strong></summary>
+
+- Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate — Oracle
+- Supervised Machine Learning: Regression and Classification — DeepLearning.AI and Stanford Online
+- Introduction to Model Context Protocol — Anthropic Claude Academy
+- Python for Data Science — IBM
+
+</details>
+
+<a name="research"></a>
+<details>
+<summary><strong>🏆 Research & Patent</strong></summary>
+
+**Indian patent application IN202641067193 A1 (2026)** · Fourth-listed co-inventor
+
+*System and Method for Victim-Side Detection and Attribution of SMS and Call Bombing Attacks*
+
+Status: application published; patent not granted.
+
 </details>
 
 ---
 
-<a name="explore-more"></a>
-<h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/title-other-light.svg"><img src="assets/title-other-dark.svg" width="340" alt="More about me"></picture></h2>
-
-<details>
-  <summary><strong>⌄ Explore experience, education, certifications, research and other projects</strong></summary>
-
-  <br>
-  <a name="other-projects"></a>
-  <h3>Other engineering projects</h3>
-
-  **[Reliable Vision](https://github.com/santhoshraghuraman/reliable-vision-automation)** · Client project, Milestone 1
-
-  Excel and CSV lead intake with preview and row validation, duplicate phone detection, Supabase storage, searchable records and dashboard statistics. Built with Next.js, TypeScript and Supabase.
-
-  **[Nearva](https://github.com/santhoshraghuraman/nearva)** · Primary developer · [Product website ↗](https://www.nearva.in/)
-
-  Local service discovery with worker registration, admin approval and map-based discovery. Built with FastAPI, Supabase, Leaflet and OpenStreetMap.
-
-  <hr>
-  <a name="experience"></a>
-  <h3>Professional experience</h3>
-
-  <p><img src="https://cdn.simpleicons.org/ibm/5B9BD5" width="24" alt="IBM logo"> <strong>Artificial Intelligence Intern</strong> · Edunet Foundation, AICTE–IBM SkillsBuild Programme (remote)<br><em>June 2026 – July 2026</em></p>
-
-  Developed SciPilot, a seven-stage RAG research assistant for scientific PDFs with source-based citations.
-
-  <p>💼 <strong>Freelance Software Developer</strong> · Local Rise Web Studio, independent<br><em>December 2024 – present</em></p>
-
-  - Delivered 5+ web projects across e-commerce, business and portfolio domains.
-  - Built a document submission and administration platform for Al Madina Consultants using FastAPI, Supabase and Cloudinary.
-
-  <hr>
-  <a name="education"></a>
-  <h3>Education</h3>
-
-  <p><img src="https://vit.ac.in/favicon.ico" width="26" alt="VIT official site icon"> <strong>Integrated M.Tech in Software Engineering</strong><br>Vellore Institute of Technology (VIT), Vellore · 2022 – July 2027 (expected)</p>
-
-  <hr>
-  <a name="certifications"></a>
-  <h3>Certifications</h3>
-
-  - <img src="https://cdn.simpleicons.org/oracle/F80000" width="18" alt="Oracle"> Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate — Oracle
-  - <img src="https://cdn.simpleicons.org/stanford/8C1515" width="18" alt="Stanford"> Supervised Machine Learning: Regression and Classification — DeepLearning.AI and Stanford Online
-  - <img src="https://cdn.simpleicons.org/anthropic/D97757" width="18" alt="Anthropic"> Introduction to Model Context Protocol — Anthropic Claude Academy
-  - <img src="https://cdn.simpleicons.org/ibm/5B9BD5" width="18" alt="IBM"> Python for Data Science — IBM
-
-  <hr>
-  <a name="research"></a>
-  <h3>Research and recognition</h3>
-
-  📄 **Indian patent application IN202641067193 A1** (2026) · Fourth-listed co-inventor
-
-  *System and Method for Victim-Side Detection and Attribution of SMS and Call Bombing Attacks*
-
-  Status: application published; patent not granted.
-
-</details>
-
----
-
-<a name="contact"></a>
-<h2><picture><source media="(prefers-color-scheme: light)" srcset="assets/title-contact-light.svg"><img src="assets/title-contact-dark.svg" width="340" alt="Contact"></picture></h2>
-
-<p align="center"><strong>Open to engineering collaboration and project enquiries.</strong></p>
+## ✉️ Get in Touch
 
 <p align="center">
-  <a href="mailto:santhosh.rv.work@gmail.com"><img src="assets/icon-gmail.svg" width="26" alt="Gmail"></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/icon-linkedin.svg" width="26" alt="LinkedIn"></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/icon-portfolio.svg" width="26" alt="Portfolio"></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/santhoshraghuraman?tab=repositories"><img src="assets/icon-github.svg" width="26" alt="GitHub repositories"></a>
+<strong>For engineering, collaboration and project enquiries.</strong>
+</p>
+<p align="center">
+<a href="mailto:santhosh.rv.work@gmail.com"><img src="assets/icon-gmail.svg" width="24" alt="Gmail"> Email</a>
+&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/icon-linkedin.svg" width="24" alt="LinkedIn"> LinkedIn</a>
+&nbsp;&nbsp;
+<a href="https://github.com/santhoshraghuraman"><img src="assets/icon-github.svg" width="24" alt="GitHub"> GitHub</a>
+&nbsp;&nbsp;
+<a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/icon-portfolio.svg" width="24" alt="Portfolio"> Portfolio ↗</a>
 </p>
 
 <p align="center"><sub><a href="./CONFIGURATION.md">Project documentation</a></sub></p>
