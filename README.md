@@ -200,23 +200,23 @@ TypeScript · React · Vite
 </table>
 
 <!-- FULL-WIDTH CONTACT PANEL: directly below the three dashboard cards. -->
-<table width="100%" border="1" bordercolor="#263452" cellpadding="12" cellspacing="0" bgcolor="#080f20">
+<table width="100%" border="1" bordercolor="#263452" cellpadding="10" cellspacing="0" bgcolor="#080f20">
 <tr><td valign="middle" bgcolor="#080f20">
-<table width="100%" cellpadding="4" cellspacing="0">
+<table width="100%" cellpadding="3" cellspacing="0">
 <tr>
-<td width="34%" valign="middle">
+<td width="32%" valign="middle">
 <h3>✉️ Get in Touch</h3>
 <p>For engineering, collaboration and project enquiries.</p>
 </td>
-<td width="66%" valign="middle">
+<td width="68%" valign="middle">
 <p align="center">
-<a href="mailto:santhosh.rv.work@gmail.com"><img src="assets/icon-gmail.svg" width="22" alt="Gmail"> <strong>santhosh.rv.work@gmail.com</strong></a>
-&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/icon-linkedin.svg" width="22" alt="LinkedIn"> <strong>LinkedIn</strong></a>
-&nbsp;&nbsp;
-<a href="https://github.com/santhoshraghuraman"><img src="assets/icon-github.svg" width="22" alt="GitHub"> <strong>GitHub</strong></a>
-&nbsp;&nbsp;
-<a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/icon-portfolio.svg" width="22" alt="Portfolio"> <strong>Portfolio ↗</strong></a>
+<a href="mailto:santhosh.rv.work@gmail.com"><picture><source media="(max-width: 600px)" srcset="assets/contact-email-mobile.svg"><img src="assets/contact-email.svg" alt="Email Santhosh"></picture></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/santhosh-0407rv/"><picture><source media="(max-width: 600px)" srcset="assets/contact-linkedin-mobile.svg"><img src="assets/contact-linkedin.svg" alt="LinkedIn profile"></picture></a>
+&nbsp;
+<a href="https://github.com/santhoshraghuraman"><picture><source media="(max-width: 600px)" srcset="assets/contact-github-mobile.svg"><img src="assets/contact-github.svg" alt="GitHub profile"></picture></a>
+&nbsp;
+<a href="https://santhosh-portfolio-gamma.vercel.app/"><picture><source media="(max-width: 600px)" srcset="assets/contact-portfolio-mobile.svg"><img src="assets/contact-portfolio.svg" alt="Portfolio website"></picture></a>
 </p>
 </td>
 </tr>
