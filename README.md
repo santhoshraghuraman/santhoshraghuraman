@@ -4,22 +4,12 @@
 
 <img src="assets/hero.gif" width="100%" alt="Santhosh R — Software Engineer, AI and Full-Stack Developer, with an animated Earth and orbital path">
 
-<table width="100%" bgcolor="#0b1730" cellpadding="10">
-<tr>
-<td width="25%" align="center" bgcolor="#0b1730">
-<a href="#flagship-projects"><img src="assets/btn-projects.svg" height="38" alt="Projects"></a>
-</td>
-<td width="25%" align="center" bgcolor="#0b1730">
-<a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/btn-portfolio.svg" height="38" alt="Portfolio"></a>
-</td>
-<td width="25%" align="center" bgcolor="#0b1730">
-<a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/btn-linkedin.svg" height="38" alt="LinkedIn"></a>
-</td>
-<td width="25%" align="center" bgcolor="#0b1730">
+<p align="center">
+<a href="#flagship-projects"><img src="assets/btn-projects.svg" height="38" alt="Projects"></a>&nbsp;&nbsp;
+<a href="https://santhosh-portfolio-gamma.vercel.app/"><img src="assets/btn-portfolio.svg" height="38" alt="Portfolio"></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/santhosh-0407rv/"><img src="assets/btn-linkedin.svg" height="38" alt="LinkedIn"></a>&nbsp;&nbsp;
 <a href="mailto:santhosh.rv.work@gmail.com"><img src="assets/btn-email.svg" height="38" alt="Email"></a>
-</td>
-</tr>
-</table>
+</p>
 
 </td>
 </tr>
