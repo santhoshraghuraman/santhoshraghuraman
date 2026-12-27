@@ -76,9 +76,11 @@ TypeScript · React · Vite
 <tr>
 <td width="34%" valign="top">
 
-<img src="assets/leetcode-panel.svg" width="100%" alt="LeetCode progress: 100 problems solved — 41 Easy, 55 Medium, 4 Hard">
+<p align="center">
+  <img src="assets/leetcode-panel.svg" width="94%" alt="LeetCode progress: 100 problems solved — 41 Easy, 55 Medium, 4 Hard">
+</p>
 
-<table width="100%" cellpadding="3" cellspacing="0">
+<table width="94%" align="center" cellpadding="2" cellspacing="0">
 <tr>
 <td width="50%" align="center">
 <a href="https://leetcode.com/u/Santhosh191204/"><img src="assets/btn-leetcode-panel.svg" width="100%" alt="LeetCode Profile"></a>
