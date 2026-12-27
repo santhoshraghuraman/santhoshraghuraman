@@ -81,8 +81,9 @@ I am completing an **Integrated M.Tech in Software Engineering at Vellore Instit
 
 <p><strong>APPLIED AI, RETRIEVAL & MACHINE LEARNING</strong></p>
 <p>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://skillicons.dev/icons?i=sklearn,streamlit&theme=dark" alt="scikit-learn and Streamlit" />
+</p>
+<p>
   <img src="https://img.shields.io/badge/FAISS-233F8E?style=for-the-badge" alt="FAISS" />
   <img src="https://img.shields.io/badge/RAG-5B5BD6?style=for-the-badge" alt="Retrieval augmented generation" />
 </p>
@@ -91,8 +92,7 @@ I am completing an **Integrated M.Tech in Software Engineering at Vellore Instit
 <p><strong>TESTING, VERSION CONTROL & DELIVERY</strong></p>
 <p>
   <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest" />
-  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" />
-  <img src="https://skillicons.dev/icons?i=git,github,vercel&theme=dark" alt="Git, GitHub and Vercel" />
+  <img src="https://skillicons.dev/icons?i=vitest,git,github,vercel&theme=dark" alt="Vitest, Git, GitHub and Vercel" />
 </p>
 <p><sub>pytest · Vitest · Git · GitHub · Vercel · Cloudinary</sub></p>
 
