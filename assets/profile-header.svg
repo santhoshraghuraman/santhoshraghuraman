@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
+  <title id="title">Santhosh R — Software Engineer</title>
+  <desc id="desc">A refined dark engineering-themed banner with a typographic identity and abstract system architecture motif.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1018"/>
+      <stop offset=".55" stop-color="#111D29"/>
+      <stop offset="1" stop-color="#0B2630"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5EEAD4"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#9FB3C8" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1600" height="520" rx="24" fill="url(#bg)"/>
+  <rect width="1600" height="520" rx="24" fill="url(#grid)"/>
+  <path d="M0 420 C350 330 540 560 900 410 S1320 300 1600 390" fill="none" stroke="#38BDF8" stroke-opacity=".12" stroke-width="2"/>
+  <path d="M0 450 C350 360 540 590 900 440 S1320 330 1600 420" fill="none" stroke="#5EEAD4" stroke-opacity=".08" stroke-width="2"/>
+  <rect x="76" y="72" width="5" height="350" rx="3" fill="url(#accent)"/>
+  <text x="112" y="118" fill="#8EA5B8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" letter-spacing="5">ENGINEERING / PROFILE 2027</text>
+  <text x="108" y="238" fill="#F3F7FA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="88" font-weight="650" letter-spacing="-3">SANTHOSH R</text>
+  <rect x="112" y="270" width="92" height="4" rx="2" fill="url(#accent)"/>
+  <text x="112" y="328" fill="#D4E1EA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="27" letter-spacing="1.2">SOFTWARE ENGINEERING</text>
+  <text x="112" y="374" fill="#8FA8B9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21" letter-spacing="2">BACKEND SYSTEMS  /  FULL-STACK  /  APPLIED AI</text>
+  <text x="112" y="448" fill="#5EEAD4" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="17">DESIGN WITH INTENT. BUILD WITH EVIDENCE.</text>
+  <g transform="translate(1120 92)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="340" height="300" rx="18" stroke="#7893A8" stroke-opacity=".25"/>
+    <path d="M40 68H120M220 68H300M170 68V125M80 190H170H260" stroke="#5EEAD4" stroke-opacity=".65" stroke-width="2"/>
+    <path d="M170 125V190" stroke="#38BDF8" stroke-opacity=".7" stroke-width="2"/>
+    <rect x="34" y="36" width="92" height="64" rx="10" fill="#152A35" stroke="#5EEAD4" stroke-opacity=".8"/>
+    <rect x="214" y="36" width="92" height="64" rx="10" fill="#152A35" stroke="#38BDF8" stroke-opacity=".8"/>
+    <rect x="120" y="125" width="100" height="66" rx="10" fill="#17323B" stroke="#5EEAD4" stroke-width="1.5"/>
+    <rect x="34" y="190" width="92" height="64" rx="10" fill="#152A35" stroke="#7893A8" stroke-opacity=".7"/>
+    <rect x="214" y="190" width="92" height="64" rx="10" fill="#152A35" stroke="#7893A8" stroke-opacity=".7"/>
+    <g fill="#D9E8EF" stroke="none" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" text-anchor="middle">
+      <text x="80" y="74">API</text><text x="260" y="74">AI / ML</text>
+      <text x="170" y="164">POLICY</text><text x="80" y="228">DATA</text><text x="260" y="228">SYSTEMS</text>
+    </g>
+    <circle cx="170" cy="68" r="5" fill="#5EEAD4" stroke="none" filter="url(#glow)"/>
+  </g>
+  <text x="1450" y="468" fill="#7893A8" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14" text-anchor="end">VIT VELLORE · INDIA</text>
+</svg>
