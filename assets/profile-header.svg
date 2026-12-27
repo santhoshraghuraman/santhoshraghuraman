@@ -1,55 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="430" viewBox="0 0 1600 430" role="img" aria-labelledby="title desc">
-  <title id="title">Santhosh R — Software Engineering</title>
-  <desc id="desc">A restrained dark graphite and teal profile banner with a precise architectural grid and system diagram.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="470" viewBox="0 0 1600 470" role="img" aria-labelledby="title desc">
+  <title id="title">Santhosh R — Software Engineer</title>
+  <desc id="desc">A minimal editorial engineering banner in graphite, midnight blue and restrained teal, with a custom systems diagram.</desc>
   <defs>
-    <linearGradient id="canvas" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#080D14"/>
-      <stop offset=".52" stop-color="#111B26"/>
-      <stop offset="1" stop-color="#0B2027"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080D13"/>
+      <stop offset=".58" stop-color="#101B26"/>
+      <stop offset="1" stop-color="#0B252A"/>
     </linearGradient>
-    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#70E0C6"/>
-      <stop offset="1" stop-color="#56A9D5"/>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7ADBC7"/>
+      <stop offset="1" stop-color="#5CAFCB"/>
     </linearGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#A9BBC9" stroke-opacity=".055" stroke-width="1"/>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#B4C4D0" stroke-opacity=".055" stroke-width="1"/>
     </pattern>
-    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
-      <feGaussianBlur stdDeviation="8" result="b"/>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
-  <rect width="1600" height="430" rx="20" fill="url(#canvas)"/>
-  <rect width="1600" height="430" rx="20" fill="url(#grid)"/>
-  <path d="M0 354H1600" stroke="#8FA5B6" stroke-opacity=".13"/>
-  <path d="M1010 0V430" stroke="#8FA5B6" stroke-opacity=".12"/>
-  <path d="M1050 0V430M1090 0V430M1130 0V430M1170 0V430M1210 0V430M1250 0V430M1290 0V430M1330 0V430M1370 0V430M1410 0V430M1450 0V430M1490 0V430M1530 0V430" stroke="#A9BBC9" stroke-opacity=".045"/>
-  <rect x="76" y="72" width="4" height="280" rx="2" fill="url(#line)"/>
+  <rect width="1600" height="470" rx="22" fill="url(#bg)"/>
+  <rect width="1600" height="470" rx="22" fill="url(#grid)"/>
+  <path d="M0 390H1600" stroke="#A5BAC9" stroke-opacity=".13"/>
+  <path d="M1040 0V470" stroke="#A5BAC9" stroke-opacity=".14"/>
+  <path d="M1080 0V470M1120 0V470M1160 0V470M1200 0V470M1240 0V470M1280 0V470M1320 0V470M1360 0V470M1400 0V470M1440 0V470M1480 0V470M1520 0V470" stroke="#A5BAC9" stroke-opacity=".045"/>
+  <rect x="82" y="76" width="4" height="304" rx="2" fill="url(#accent)"/>
   <g font-family="Inter,Segoe UI,Arial,sans-serif">
-    <text x="108" y="88" fill="#8EA2B2" font-size="15" letter-spacing="4">ENGINEERING PORTFOLIO  /  2027</text>
-    <text x="104" y="190" fill="#F1F5F8" font-size="76" font-weight="650" letter-spacing="-2.5">SANTHOSH R</text>
-    <rect x="108" y="220" width="76" height="3" rx="1.5" fill="url(#line)"/>
-    <text x="108" y="274" fill="#D9E3EA" font-size="25" letter-spacing=".5">Software Engineering · Backend Systems · Applied AI</text>
-    <text x="108" y="316" fill="#91A5B5" font-size="17" letter-spacing="1">DESIGN CLEAR SYSTEMS. BUILD RELIABLE SOFTWARE. VERIFY THE RESULT.</text>
-    <text x="108" y="390" fill="#8296A6" font-size="13" letter-spacing="2.2">VIT VELLORE  /  TAMIL NADU, INDIA</text>
-    <text x="1515" y="390" fill="#8296A6" font-size="13" letter-spacing="2" text-anchor="end">PYTHON · TYPESCRIPT · FASTAPI</text>
+    <text x="116" y="98" fill="#8FA5B6" font-size="14" letter-spacing="4">SOFTWARE ENGINEERING  /  PORTFOLIO</text>
+    <text x="110" y="210" fill="#F2F6F8" font-size="82" font-weight="650" letter-spacing="-3">SANTHOSH R</text>
+    <rect x="116" y="239" width="76" height="3" rx="1.5" fill="url(#accent)"/>
+    <text x="116" y="294" fill="#D8E2E9" font-size="25" letter-spacing=".4">Backend Systems  ·  Full-Stack  ·  Applied AI</text>
+    <text x="116" y="339" fill="#91A7B6" font-size="16" letter-spacing="1">ARCHITECTURE, IMPLEMENTATION &amp; ENGINEERING VALIDATION</text>
+    <text x="116" y="425" fill="#8197A7" font-size="13" letter-spacing="2.2">VIT VELLORE  /  TAMIL NADU, INDIA</text>
+    <text x="1510" y="425" fill="#8197A7" font-size="13" letter-spacing="2" text-anchor="end">PYTHON · TYPESCRIPT · FASTAPI</text>
   </g>
-  <g transform="translate(1110 90)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="0" y="0" width="330" height="245" rx="15" stroke="#7891A3" stroke-opacity=".28"/>
-    <path d="M38 60H142M188 60H292M165 60V104M165 144V185M38 185H118M212 185H292" stroke="url(#line)" stroke-opacity=".8" stroke-width="2"/>
-    <path d="M165 104L145 124L165 144L185 124Z" fill="#16333A" stroke="#70E0C6" stroke-width="1.5"/>
-    <rect x="24" y="32" width="118" height="56" rx="8" fill="#142531" stroke="#70E0C6" stroke-opacity=".75"/>
-    <rect x="188" y="32" width="118" height="56" rx="8" fill="#142531" stroke="#56A9D5" stroke-opacity=".75"/>
-    <rect x="24" y="158" width="94" height="54" rx="8" fill="#142531" stroke="#7891A3" stroke-opacity=".65"/>
-    <rect x="212" y="158" width="94" height="54" rx="8" fill="#142531" stroke="#7891A3" stroke-opacity=".65"/>
-    <g fill="#DCE7ED" stroke="none" font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="middle">
-      <text x="83" y="65">SERVICES</text>
-      <text x="247" y="65">INTELLIGENCE</text>
-      <text x="71" y="190">DATA</text>
-      <text x="259" y="190">QUALITY</text>
+  <g transform="translate(1130 112)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="330" height="248" rx="16" stroke="#8199AA" stroke-opacity=".28"/>
+    <path d="M34 67H130M200 67H296M165 67V111M165 151V190M34 190H118M212 190H296" stroke="url(#accent)" stroke-opacity=".8" stroke-width="2"/>
+    <path d="M165 111L145 131L165 151L185 131Z" fill="#18363B" stroke="#7ADBC7" stroke-width="1.5"/>
+    <rect x="22" y="37" width="108" height="60" rx="8" fill="#142531" stroke="#7ADBC7" stroke-opacity=".7"/>
+    <rect x="200" y="37" width="108" height="60" rx="8" fill="#142531" stroke="#5CAFCB" stroke-opacity=".7"/>
+    <rect x="22" y="164" width="96" height="54" rx="8" fill="#142531" stroke="#8199AA" stroke-opacity=".6"/>
+    <rect x="212" y="164" width="96" height="54" rx="8" fill="#142531" stroke="#8199AA" stroke-opacity=".6"/>
+    <g fill="#E0EAF0" stroke="none" font-family="ui-monospace,Consolas,monospace" font-size="12" text-anchor="middle">
+      <text x="76" y="73">SERVICES</text>
+      <text x="254" y="73">AI / ML</text>
+      <text x="70" y="196">DATA</text>
+      <text x="260" y="196">QUALITY</text>
     </g>
-    <circle cx="165" cy="124" r="4" fill="#70E0C6" stroke="none" filter="url(#softGlow)"/>
-    <circle cx="38" cy="60" r="3" fill="#70E0C6" stroke="none"/>
-    <circle cx="292" cy="60" r="3" fill="#56A9D5" stroke="none"/>
+    <circle cx="165" cy="131" r="4.5" fill="#7ADBC7" stroke="none" filter="url(#glow)"/>
   </g>
 </svg>
