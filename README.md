@@ -145,20 +145,24 @@
 <table width="100%" border="1" bordercolor="#262626" cellpadding="12" cellspacing="8" bgcolor="#000000">
 <tr>
 <td width="50%" valign="top" align="left" bgcolor="#000000">
-<p align="center"><img src="assets/experience-edunet-frame.svg" width="100%" alt="Edunet Foundation and IBM SkillsBuild — full image in a consistent 16:9 thumbnail frame"></p>
+<p align="center"><img src="assets/experience-edunet-frame.svg" width="100%" alt="Edunet Foundation and IBM SkillsBuild logo"></p>
 <p><strong>Edunet Foundation</strong></p>
-<p><small>AICTE–IBM SkillsBuild Programme</small></p>
-<p><small>AI Intern · Remote · June 2026 – July 2026</small></p>
-<p>Developed SciPilot, a seven-agent research assistant for scientific PDFs with source-grounded citations.</p>
-<p><a href="https://drive.google.com/file/d/1-hWZi2o6ox5LnrxSGFpcaZoA2xtHzJRJ/view?usp=drive_link">View Certificate ↗</a></p>
+<ul>
+<li><strong>AICTE–IBM SkillsBuild Programme</strong></li>
+<li>AI Intern · Remote · June 2026 – July 2026</li>
+<li>Developed SciPilot, a seven-agent research assistant for scientific PDFs with source-grounded citations.</li>
+</ul>
+<p><a href="https://drive.google.com/file/d/1-hWZi2o6ox5LnrxSGFpcaZoA2xtHzJRJ/view?usp=drive_link">View Internship Certificate ↗</a></p>
 </td>
 <td width="50%" valign="top" align="left" bgcolor="#000000">
-<p align="center"><img src="assets/local-rise-web-studio-frame.svg" width="100%" alt="Local Rise Web Studio original logo — full image in a consistent 16:9 thumbnail frame"></p>
+<p align="center"><img src="assets/local-rise-web-studio-frame.svg" width="100%" alt="Local Rise Web Studio original logo"></p>
 <p><strong>Local Rise Web Studio</strong></p>
-<p><small>Freelance Software Developer</small></p>
-<p><small>December 2024 – Present</small></p>
-<p>Building and delivering web experiences for local businesses through design and development.</p>
-<p><a href="https://local-rise-web-studio-two.vercel.app/">Visit Website ↗</a></p>
+<ul>
+<li><strong>Freelance Software Developer</strong></li>
+<li>December 2024 – Present</li>
+<li>Building and delivering web experiences for local businesses through design and development.</li>
+</ul>
+<p><a href="https://local-rise-web-studio-two.vercel.app/">Visit Live Website ↗</a></p>
 </td>
 </tr>
 </table>
