@@ -108,49 +108,94 @@
 <a name="certifications-section"></a>
 <p><img src="assets/quick-link-certifications.svg" width="30" height="30" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Certifications</strong></p>
 <p><small>Verified learning milestones with direct links to the original certificate records.</small></p>
-<table width="100%" border="1" bordercolor="#263452" cellpadding="14" cellspacing="8" bgcolor="#080f20">
+
+<table width="100%" border="1" bordercolor="#294b91" cellpadding="12" cellspacing="8">
 <tr>
-<td width="50%" valign="top" bgcolor="#080f20">
-<p align="center"><img src="assets/cert-coursera-original.png" height="76" alt="Coursera logo"></p>
-<p align="center"><strong>Supervised Machine Learning</strong><br><small>Coursera</small></p>
-<p align="center"><a href="https://www.coursera.org/account/accomplishments/verify/O12PW8DP5XY3">View Certificate ↗</a></p>
+<td width="50%" valign="middle">
+<table width="100%" border="0" cellpadding="6" cellspacing="0">
+<tr>
+<td width="39%" align="center" valign="middle"><img src="assets/cert-coursera-original.png" width="100%" alt="Original Coursera rectangular logo"></td>
+<td width="1%" bgcolor="#35456c"></td>
+<td width="60%" valign="middle">
+<p><strong>Supervised Machine Learning</strong><br><small>Coursera</small></p>
+<p><a href="https://www.coursera.org/account/accomplishments/verify/O12PW8DP5XY3"><strong>View Certificate ↗</strong></a></p>
 </td>
-<td width="50%" valign="top" bgcolor="#080f20">
-<p align="center"><img src="assets/cert-oracle.webp" height="76" alt="Oracle logo"></p>
-<p align="center"><strong>Oracle AI Foundations</strong><br><small>Oracle</small></p>
-<p align="center"><a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=C7DFBE3AA925D7235A04773B97BF7562987021A4953D1ED62F14ED4636D055AD">View Certificate ↗</a></p>
+</tr>
+</table>
+</td>
+<td width="50%" valign="middle">
+<table width="100%" border="0" cellpadding="6" cellspacing="0">
+<tr>
+<td width="39%" align="center" valign="middle"><img src="assets/cert-oracle.webp" width="100%" alt="Original Oracle red rectangular logo"></td>
+<td width="1%" bgcolor="#35456c"></td>
+<td width="60%" valign="middle">
+<p><strong>Oracle AI Foundations</strong><br><small>Oracle</small></p>
+<p><a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=C7DFBE3AA925D7235A04773B97BF7562987021A4953D1ED62F14ED4636D055AD"><strong>View Certificate ↗</strong></a></p>
+</td>
+</tr>
+</table>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top" bgcolor="#080f20">
-<p align="center"><img src="assets/cert-claude.webp" height="76" alt="Claude logo"></p>
-<p align="center"><strong>Introduction to Model Context Protocol</strong><br><small>Claude Academy</small></p>
-<p align="center"><a href="https://academy.claude.com/verify/33e50e516cd57c1ad0d39355f52e7155">View Certificate ↗</a></p>
+<td width="50%" valign="middle">
+<table width="100%" border="0" cellpadding="6" cellspacing="0">
+<tr>
+<td width="39%" align="center" valign="middle"><img src="assets/cert-claude.webp" width="100%" alt="Original Claude orange-and-black wordmark"></td>
+<td width="1%" bgcolor="#35456c"></td>
+<td width="60%" valign="middle">
+<p><strong>Introduction to Model Context Protocol</strong><br><small>Claude Academy</small></p>
+<p><a href="https://academy.claude.com/verify/33e50e516cd57c1ad0d39355f52e7155"><strong>View Certificate ↗</strong></a></p>
 </td>
-<td width="50%" valign="top" bgcolor="#080f20">
-<p align="center"><img src="assets/cert-coursera-original.png" height="76" alt="Coursera logo"></p>
-<p align="center"><strong>Python for Data Science &amp; AI</strong><br><small>Coursera</small></p>
-<p align="center"><a href="https://www.coursera.org/account/accomplishments/verify/TWMJQV9C6C4D">View Certificate ↗</a></p>
+</tr>
+</table>
+</td>
+<td width="50%" valign="middle">
+<table width="100%" border="0" cellpadding="6" cellspacing="0">
+<tr>
+<td width="39%" align="center" valign="middle"><img src="assets/cert-coursera-original.png" width="100%" alt="Original Coursera rectangular logo"></td>
+<td width="1%" bgcolor="#35456c"></td>
+<td width="60%" valign="middle">
+<p><strong>Python for Data Science &amp; AI</strong><br><small>Coursera</small></p>
+<p><a href="https://www.coursera.org/account/accomplishments/verify/TWMJQV9C6C4D"><strong>View Certificate ↗</strong></a></p>
+</td>
+</tr>
+</table>
 </td>
 </tr>
 </table>
 
 <a name="experience-section"></a>
 <p><img src="assets/quick-link-experience.svg" width="30" height="30" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Experience &amp; Live Work</strong></p>
-<table width="100%" border="1" bordercolor="#263452" cellpadding="12" cellspacing="8" bgcolor="#080f20">
+<table width="100%" border="1" bordercolor="#294b91" cellpadding="14" cellspacing="8">
 <tr>
-<td width="50%" valign="top" bgcolor="#080f20">
-<p align="center"><img src="assets/experience-edunet-ibm.webp" height="112" alt="Edunet Foundation and IBM SkillsBuild logos"></p>
+<td width="50%" valign="middle">
+<table width="100%" border="0" cellpadding="8" cellspacing="0">
+<tr>
+<td width="45%" align="center" valign="middle"><img src="assets/experience-edunet-ibm.webp" width="100%" alt="Original combined Edunet Foundation and IBM logo"></td>
+<td width="1%" bgcolor="#35456c"></td>
+<td width="54%" valign="middle">
 <p><strong>Edunet Foundation</strong></p>
-<p><strong>AICTE–IBM SkillsBuild Programme</strong><br><small>AI Intern · Remote · June 2026 – July 2026</small></p>
+<p><strong>AICTE–IBM SkillsBuild Programme</strong></p>
+<p><small>AI Intern · Remote · June 2026 – July 2026</small></p>
 <p>Developed SciPilot, a seven-agent research assistant for scientific PDFs with source-grounded citations.</p>
-<p><a href="https://drive.google.com/file/d/1-hWZi2o6ox5LnrxSGFpcaZoA2xtHzJRJ/view?usp=drive_link">View Internship Certificate ↗</a></p>
+<p><a href="https://drive.google.com/file/d/1-hWZi2o6ox5LnrxSGFpcaZoA2xtHzJRJ/view?usp=drive_link"><strong>View Internship Certificate ↗</strong></a></p>
 </td>
-<td width="50%" valign="top" bgcolor="#080f20">
-<p align="center"><a href="https://local-rise-web-studio-two.vercel.app/"><img src="assets/local-rise-web-studio-original.webp" height="112" alt="Original Local Rise Web Studio logo with orange sunrise, navy upward-road symbol and full wordmark"></a></p>
+</tr>
+</table>
+</td>
+<td width="50%" valign="middle">
+<table width="100%" border="0" cellpadding="8" cellspacing="0">
+<tr>
+<td width="45%" align="center" valign="middle"><a href="https://local-rise-web-studio-two.vercel.app/"><img src="assets/local-rise-web-studio-original.webp" width="100%" alt="Original Local Rise Web Studio logo with sunrise, upward-arrow road symbol and complete wordmark"></a></td>
+<td width="1%" bgcolor="#35456c"></td>
+<td width="54%" valign="middle">
 <p><strong>Local Rise Web Studio</strong></p>
-<p><strong>Freelance Software Developer</strong><br><small>December 2024 – Present</small></p>
-<p><a href="https://local-rise-web-studio-two.vercel.app/">Visit Live Website ↗</a></p>
+<p>Freelance Software Developer</p>
+<p><small>December 2024 – Present</small></p>
+<p><a href="https://local-rise-web-studio-two.vercel.app/"><strong>Visit Live Website ↗</strong></a></p>
+</td>
+</tr>
+</table>
 </td>
 </tr>
 </table>
