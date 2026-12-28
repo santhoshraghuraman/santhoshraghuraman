@@ -145,7 +145,7 @@
 <table width="100%" border="1" bordercolor="#262626" cellpadding="12" cellspacing="8" bgcolor="#000000">
 <tr>
 <td width="50%" valign="top" align="left" bgcolor="#000000">
-<p align="center"><img src="assets/experience-edunet-ibm.webp" width="440" height="248" alt="Edunet Foundation and IBM SkillsBuild" style="border-radius:16px;object-fit:cover;"></p>
+<p align="center"><img src="assets/experience-edunet-frame.svg" width="100%" alt="Edunet Foundation and IBM SkillsBuild — full image in a consistent 16:9 thumbnail frame"></p>
 <p><strong>Edunet Foundation</strong></p>
 <p><small>AICTE–IBM SkillsBuild Programme</small></p>
 <p><small>AI Intern · Remote · June 2026 – July 2026</small></p>
@@ -153,7 +153,7 @@
 <p><a href="https://drive.google.com/file/d/1-hWZi2o6ox5LnrxSGFpcaZoA2xtHzJRJ/view?usp=drive_link">View Certificate ↗</a></p>
 </td>
 <td width="50%" valign="top" align="left" bgcolor="#000000">
-<p align="center"><img src="assets/local-rise-web-studio-original.webp" width="440" height="248" alt="Local Rise Web Studio original logo" style="border-radius:16px;object-fit:contain;"></p>
+<p align="center"><img src="assets/local-rise-web-studio-frame.svg" width="100%" alt="Local Rise Web Studio original logo — full image in a consistent 16:9 thumbnail frame"></p>
 <p><strong>Local Rise Web Studio</strong></p>
 <p><small>Freelance Software Developer</small></p>
 <p><small>December 2024 – Present</small></p>
