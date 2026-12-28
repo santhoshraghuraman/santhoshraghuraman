@@ -26,49 +26,6 @@
 
 </div>
 
-<a name="flagship-projects"></a>
-<a name="featured-projects"></a>
-<p><img src="assets/flagship-projects-layers.svg" width="28" height="28" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Featured Projects</strong></p>
-
-<table width="100%" border="1" bordercolor="#263452" cellpadding="10" cellspacing="8" bgcolor="#080f20">
-<tr>
-<td width="50%" valign="top" bgcolor="#080f20">
-<p align="center"><a href="https://github.com/santhoshraghuraman/AgentSentinel"><img src="assets/agentsentinel-thumbnail.png" width="100%" alt="AgentSentinel project preview"></a></p>
-<p><img src="assets/featured-agentsentinel.svg" width="28" height="28" align="absmiddle" alt="">&nbsp;&nbsp;<strong><a href="https://github.com/santhoshraghuraman/AgentSentinel">AgentSentinel ↗</a></strong></p>
-<p>Model-agnostic runtime behavioral governance for autonomous AI agents, with pre-execution risk assessment and <strong>ALLOW, ALERT or BLOCK</strong> decisions.</p>
-<p><small>72.40% accuracy · 0.7782 ROC-AUC · 523 tests</small></p>
-<p><img src="assets/tag-python.svg" alt="Python"> <img src="assets/tag-fastapi.svg" alt="FastAPI"> <img src="assets/tag-scikitlearn.svg" alt="scikit-learn"></p>
-<p><a href="https://github.com/santhoshraghuraman/AgentSentinel">View Repository ↗</a></p>
-</td>
-<td width="50%" valign="top" bgcolor="#080f20">
-<p align="center"><a href="https://github.com/santhoshraghuraman/SciPilot"><img src="assets/scipilot-thumbnail.png" width="100%" alt="SciPilot project preview"></a></p>
-<p><img src="assets/featured-scipilot.svg" width="28" height="28" align="absmiddle" alt="">&nbsp;&nbsp;<strong><a href="https://github.com/santhoshraghuraman/SciPilot">SciPilot ↗</a></strong></p>
-<p>Seven-agent research assistant for scientific PDFs, with retrieval, source citations and grounding checks. Includes live IBM watsonx.ai and offline demo modes.</p>
-<p><small>7-agent workflow · 378 tests · Granite 13B integration (not live-validated here)</small></p>
-<p><img src="assets/tag-python.svg" alt="Python"> <img src="assets/tag-streamlit.svg" alt="Streamlit"> <img src="assets/tag-faiss.svg" alt="FAISS"></p>
-<p><a href="https://github.com/santhoshraghuraman/SciPilot">View Repository ↗</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" bgcolor="#080f20">
-<p align="center"><a href="https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine"><img src="assets/adaptive-layout-thumbnail.png" width="100%" alt="Adaptive Layout Engine project preview"></a></p>
-<p><img src="assets/flagship-projects-layers.svg" width="28" height="28" align="absmiddle" alt="">&nbsp;&nbsp;<strong><a href="https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine">Adaptive Layout Engine ↗</a></strong></p>
-<p>Framework-agnostic deterministic TypeScript engine for six ad surfaces, using hard and soft constraints, weighted ranking and text fitting.</p>
-<p><small>61 tests · 0.110 ms mean time · 6 surfaces</small></p>
-<p><img src="assets/tag-typescript.svg" alt="TypeScript"> <img src="assets/tag-react.svg" alt="React"> <img src="assets/tag-vite.svg" alt="Vite"> <img src="assets/tag-vitest.svg" alt="Vitest"></p>
-<p><a href="https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine">View Repository ↗</a></p>
-</td>
-<td width="50%" valign="top" bgcolor="#080f20">
-<p align="center"><img src="assets/icon-projects.svg" width="48" height="48" alt="Code and algorithms icon"></p>
-<p><strong><a href="https://github.com/santhoshraghuraman/leetcode-dsa-journey">DSA Repository ↗</a></strong></p>
-<p>Python solutions to LeetCode problems, organised by topic to document structured problem-solving and interview preparation.</p>
-<p><small>Language: Python · Topic-based solution collection</small></p>
-<p><img src="assets/tag-python.svg" alt="Python"></p>
-<p><a href="https://github.com/santhoshraghuraman/leetcode-dsa-journey">View Repository ↗</a></p>
-</td>
-</tr>
-</table>
-
 <!-- ACTIVITY DASHBOARD: three equal-width cards; one table level only. -->
 <table width="100%" border="1" bordercolor="#263452" cellpadding="4" cellspacing="4" bgcolor="#080f20">
 <tr>
@@ -198,6 +155,51 @@
 </tr>
 </table>
 <!-- END VISIBLE PROFILE SECTIONS -->
+
+<a name="flagship-projects"></a>
+<a name="featured-projects"></a>
+<p><img src="assets/flagship-projects-layers.svg" width="28" height="28" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Featured Projects</strong></p>
+
+<table width="100%" border="1" bordercolor="#263452" cellpadding="10" cellspacing="8" bgcolor="#080f20">
+<tr>
+<td width="50%" valign="top" bgcolor="#080f20">
+<p align="center"><a href="https://github.com/santhoshraghuraman/AgentSentinel"><img src="assets/agentsentinel-thumbnail.png" width="100%" alt="AgentSentinel project preview"></a></p>
+<p><img src="assets/featured-agentsentinel.svg" width="28" height="28" align="absmiddle" alt="">&nbsp;&nbsp;<strong><a href="https://github.com/santhoshraghuraman/AgentSentinel">AgentSentinel ↗</a></strong></p>
+<p>Model-agnostic runtime behavioral governance for autonomous AI agents, with pre-execution risk assessment and <strong>ALLOW, ALERT or BLOCK</strong> decisions.</p>
+<p><small>72.40% accuracy · 0.7782 ROC-AUC · 523 tests</small></p>
+<p><img src="assets/tag-python.svg" alt="Python"> <img src="assets/tag-fastapi.svg" alt="FastAPI"> <img src="assets/tag-scikitlearn.svg" alt="scikit-learn"></p>
+<p><a href="https://github.com/santhoshraghuraman/AgentSentinel">View Repository ↗</a></p>
+</td>
+<td width="50%" valign="top" bgcolor="#080f20">
+<p align="center"><a href="https://github.com/santhoshraghuraman/SciPilot"><img src="assets/scipilot-thumbnail.png" width="100%" alt="SciPilot project preview"></a></p>
+<p><img src="assets/featured-scipilot.svg" width="28" height="28" align="absmiddle" alt="">&nbsp;&nbsp;<strong><a href="https://github.com/santhoshraghuraman/SciPilot">SciPilot ↗</a></strong></p>
+<p>Seven-agent research assistant for scientific PDFs, with retrieval, source citations and grounding checks. Includes live IBM watsonx.ai and offline demo modes.</p>
+<p><small>7-agent workflow · 378 tests · Granite 13B integration (not live-validated here)</small></p>
+<p><img src="assets/tag-python.svg" alt="Python"> <img src="assets/tag-streamlit.svg" alt="Streamlit"> <img src="assets/tag-faiss.svg" alt="FAISS"></p>
+<p><a href="https://github.com/santhoshraghuraman/SciPilot">View Repository ↗</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" bgcolor="#080f20">
+<p align="center"><a href="https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine"><img src="assets/adaptive-layout-thumbnail.png" width="100%" alt="Adaptive Layout Engine project preview"></a></p>
+<p><img src="assets/flagship-projects-layers.svg" width="28" height="28" align="absmiddle" alt="">&nbsp;&nbsp;<strong><a href="https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine">Adaptive Layout Engine ↗</a></strong></p>
+<p>Framework-agnostic deterministic TypeScript engine for six ad surfaces, using hard and soft constraints, weighted ranking and text fitting.</p>
+<p><small>61 tests · 0.110 ms mean time · 6 surfaces</small></p>
+<p><img src="assets/tag-typescript.svg" alt="TypeScript"> <img src="assets/tag-react.svg" alt="React"> <img src="assets/tag-vite.svg" alt="Vite"> <img src="assets/tag-vitest.svg" alt="Vitest"></p>
+<p><a href="https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine">View Repository ↗</a></p>
+</td>
+<td width="50%" valign="top" bgcolor="#080f20">
+<p align="center"><img src="assets/icon-projects.svg" width="48" height="48" alt="Code and algorithms icon"></p>
+<p><strong><a href="https://github.com/santhoshraghuraman/leetcode-dsa-journey">DSA Repository ↗</a></strong></p>
+<p>Python solutions to LeetCode problems, organised by topic to document structured problem-solving and interview preparation.</p>
+<p><small>Language: Python · Topic-based solution collection</small></p>
+<p><img src="assets/tag-python.svg" alt="Python"></p>
+<p><a href="https://github.com/santhoshraghuraman/leetcode-dsa-journey">View Repository ↗</a></p>
+</td>
+</tr>
+</table>
+
+
 
 <!-- GET IN TOUCH: two-section 35/65 panel; contact links share one controlled row. -->
 <table width="100%" border="1" bordercolor="#34315f" cellpadding="5" cellspacing="0" bgcolor="#070d20">
