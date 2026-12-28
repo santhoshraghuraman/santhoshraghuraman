@@ -111,13 +111,13 @@
 <table width="100%" border="1" bordercolor="#262626" cellpadding="12" cellspacing="8" bgcolor="#000000">
 <tr>
 <td width="50%" valign="top" align="center" bgcolor="#000000">
-<p align="center"><img src="assets/cert-coursera-wordmark-uploaded.webp" width="140" height="70" alt="Coursera logo" style="border-radius:16px;object-fit:contain;"></p>
+<p align="center"><img src="assets/cert-coursera-wordmark-uploaded.webp" width="100%" height="82" alt="Coursera logo" style="display:block;width:100%;height:82px;object-fit:contain;background:#ffffff;border-radius:14px;padding:8px;box-sizing:border-box;"></p>
 <p align="center"><strong>Supervised Machine Learning</strong></p>
 <p align="center"><small>Coursera</small></p>
 <p align="center"><a href="https://www.coursera.org/account/accomplishments/verify/O12PW8DP5XY3">View Certificate ↗</a></p>
 </td>
 <td width="50%" valign="top" align="center" bgcolor="#000000">
-<p align="center"><img src="assets/cert-oracle.webp" width="140" height="70" alt="Oracle logo" style="border-radius:16px;object-fit:contain;"></p>
+<p align="center"><img src="assets/cert-oracle.webp" width="100%" height="82" alt="Oracle logo" style="display:block;width:100%;height:82px;object-fit:contain;background:#ffffff;border-radius:14px;padding:8px;box-sizing:border-box;"></p>
 <p align="center"><strong>Oracle AI Foundations</strong></p>
 <p align="center"><small>Oracle</small></p>
 <p align="center"><a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=C7DFBE3AA925D7235A04773B97BF7562987021A4953D1ED62F14ED4636D055AD">View Certificate ↗</a></p>
@@ -125,13 +125,13 @@
 </tr>
 <tr>
 <td width="50%" valign="top" align="center" bgcolor="#000000">
-<p align="center"><img src="assets/cert-claude.webp" width="140" height="70" alt="Claude logo" style="border-radius:16px;object-fit:contain;"></p>
+<p align="center"><img src="assets/cert-claude.webp" width="100%" height="82" alt="Claude logo" style="display:block;width:100%;height:82px;object-fit:contain;background:#ffffff;border-radius:14px;padding:8px;box-sizing:border-box;"></p>
 <p align="center"><strong>Introduction to MCP</strong></p>
 <p align="center"><small>Claude</small></p>
 <p align="center"><a href="https://academy.claude.com/verify/33e50e516cd57c1ad0d39355f52e7155">View Certificate ↗</a></p>
 </td>
 <td width="50%" valign="top" align="center" bgcolor="#000000">
-<p align="center"><img src="assets/cert-coursera-wordmark-uploaded.webp" width="140" height="70" alt="Coursera logo" style="border-radius:16px;object-fit:contain;"></p>
+<p align="center"><img src="assets/cert-coursera-wordmark-uploaded.webp" width="100%" height="82" alt="Coursera logo" style="display:block;width:100%;height:82px;object-fit:contain;background:#ffffff;border-radius:14px;padding:8px;box-sizing:border-box;"></p>
 <p align="center"><strong>Python for Data Science &amp; AI</strong></p>
 <p align="center"><small>Coursera</small></p>
 <p align="center"><a href="https://www.coursera.org/account/accomplishments/verify/TWMJQV9C6C4D">View Certificate ↗</a></p>
