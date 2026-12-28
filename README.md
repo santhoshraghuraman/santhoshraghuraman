@@ -191,8 +191,8 @@
 <td width="50%" valign="top" bgcolor="#080f20">
 <p align="center"><a href="https://local-rise-web-studio-two.vercel.app/"><img src="assets/local-rise-web-studio.webp" width="118" alt="Original Local Rise Web Studio logo"></a></p>
 <p><strong>Local Rise Web Studio</strong></p>
-<p><small>Freelance software and web development · Independent</small></p>
-<p>Client-facing web work and project delivery through Local Rise Web Studio.</p>
+<p><small>Freelance Software Developer · December 2024–Present</small></p>
+<p>Delivered 5+ web projects across e-commerce, business and portfolio domains, including a document submission and administration platform for Al Madina Consultants using FastAPI, Supabase and Cloudinary.</p>
 <p><a href="https://local-rise-web-studio-two.vercel.app/">Visit Live Website ↗</a></p>
 </td>
 </tr>
