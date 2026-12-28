@@ -11,10 +11,10 @@
 
 <p align="center">
   <a href="#project-overview">Project Overview</a> &nbsp;•&nbsp;
-  <a href="#setup--configuration">Setup</a> &nbsp;•&nbsp;
+  <a href="#setup-configuration">Setup</a> &nbsp;•&nbsp;
   <a href="#technology-stack">Technology Stack</a> &nbsp;•&nbsp;
   <a href="#environment-configuration">Environment</a> &nbsp;•&nbsp;
-  <a href="#installation--development">Development</a> &nbsp;•&nbsp;
+  <a href="#installation-development">Development</a> &nbsp;•&nbsp;
   <a href="#profile-assets">Profile Assets</a> &nbsp;•&nbsp;
   <a href="#maintenance-guidelines">Maintenance</a>
 </p>
