@@ -30,24 +30,22 @@
 
 <p><strong>🟣 Flagship Projects</strong></p>
 
-<table>
+<table width="100%" border="1" bordercolor="#263452" cellpadding="10" cellspacing="8" bgcolor="#080f20">
 <tr>
-<td width="33.33%" valign="top">
+<td width="33.33%" valign="top" bgcolor="#080f20">
 
 <a href="https://github.com/santhoshraghuraman/AgentSentinel"><img src="assets/agentsentinel-thumbnail.png" width="100%" alt="AgentSentinel project preview"></a>
 
 <p><strong><a href="https://github.com/santhoshraghuraman/AgentSentinel">AgentSentinel ↗</a></strong></p>
 
-Checks an AI agent’s tool call before execution and returns **ALLOW, ALERT or BLOCK**.
+Checks an AI agent’s tool call before execution and returns <strong>ALLOW, ALERT or BLOCK</strong>.
 
-**🛡 72.40%** Accuracy  
-**📈 0.7782** ROC-AUC  
-**🧪 523** Tests
+<p><span><img src="assets/metric-accuracy.svg" width="22" height="22" align="absmiddle" alt=""> <strong>72.40%</strong><br><small>Accuracy</small></span> &nbsp; <span><img src="assets/metric-auc.svg" width="22" height="22" align="absmiddle" alt=""> <strong>0.7782</strong><br><small>ROC-AUC</small></span> &nbsp; <span><img src="assets/metric-tests.svg" width="22" height="22" align="absmiddle" alt=""> <strong>523</strong><br><small>Tests</small></span></p>
 
-Python · FastAPI · scikit-learn
+<p><img src="assets/tag-python.svg" alt="Python"> <img src="assets/tag-fastapi.svg" alt="FastAPI"> <img src="assets/tag-scikitlearn.svg" alt="scikit-learn"></p>
 
 </td>
-<td width="33.33%" valign="top">
+<td width="33.33%" valign="top" bgcolor="#080f20">
 
 <a href="https://github.com/santhoshraghuraman/SciPilot"><img src="assets/scipilot-thumbnail.png" width="100%" alt="SciPilot project preview"></a>
 
@@ -55,14 +53,12 @@ Python · FastAPI · scikit-learn
 
 Seven-stage retrieval pipeline that answers scientific PDF questions with source citations and grounding checks.
 
-**📚 7-Stage** Pipeline  
-**🧪 378** Tests  
-**🤖 Granite 13B** Integration implemented; not live-validated
+<p><span><img src="assets/metric-pipeline.svg" width="22" height="22" align="absmiddle" alt=""> <strong>7-Stage</strong><br><small>Pipeline</small></span> &nbsp; <span><img src="assets/metric-tests.svg" width="22" height="22" align="absmiddle" alt=""> <strong>378</strong><br><small>Tests</small></span> &nbsp; <span><img src="assets/metric-integration.svg" width="22" height="22" align="absmiddle" alt=""> <strong>Granite 13B</strong><br><small>Integration, not live-validated</small></span></p>
 
-Python · Streamlit · FAISS
+<p><img src="assets/tag-python.svg" alt="Python"> <img src="assets/tag-streamlit.svg" alt="Streamlit"> <img src="assets/tag-faiss.svg" alt="FAISS"></p>
 
 </td>
-<td width="33.33%" valign="top">
+<td width="33.33%" valign="top" bgcolor="#080f20">
 
 <a href="https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine"><img src="assets/adaptive-layout-thumbnail.png" width="100%" alt="Adaptive Layout Engine project preview"></a>
 
@@ -70,11 +66,9 @@ Python · Streamlit · FAISS
 
 Deterministic TypeScript layout engine with constraint validation and weighted ranking across six display surfaces.
 
-**🧪 61** Tests  
-**⚡ 0.110 ms** Mean time  
-**▰ 6** Surfaces
+<p><span><img src="assets/metric-check.svg" width="22" height="22" align="absmiddle" alt=""> <strong>61</strong><br><small>Tests</small></span> &nbsp; <span><img src="assets/metric-speed.svg" width="22" height="22" align="absmiddle" alt=""> <strong>0.110 ms</strong><br><small>Mean time</small></span> &nbsp; <span><img src="assets/metric-surfaces.svg" width="22" height="22" align="absmiddle" alt=""> <strong>6</strong><br><small>Surfaces</small></span></p>
 
-TypeScript · React · Vite
+<p><img src="assets/tag-typescript.svg" alt="TypeScript"> <img src="assets/tag-react.svg" alt="React"> <img src="assets/tag-vite.svg" alt="Vite"></p>
 
 </td>
 </tr>
