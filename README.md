@@ -166,23 +166,21 @@ TypeScript · React · Vite
 </tr>
 </table>
 
-<!-- GET IN TOUCH: compact two-part panel; buttons wrap naturally when space is limited. -->
-<table width="100%" border="1" bordercolor="#25264a" cellpadding="3" cellspacing="0" bgcolor="#080d1d">
+<!-- GET IN TOUCH: compact responsive footer; inline links wrap naturally without fixed-width containers. -->
+<table width="100%" border="1" bordercolor="#25264a" cellpadding="6" cellspacing="0" bgcolor="#080d1d">
 <tr>
-<td width="32%" valign="middle" bgcolor="#080d1d">
-<picture>
-  <source media="(max-width: 700px)" srcset="assets/contact-intro-mobile.svg">
-  <source media="(max-width: 899px)" srcset="assets/contact-intro-tablet.svg">
-  <source media="(max-width: 1199px)" srcset="assets/contact-intro-medium.svg">
-  <source media="(max-width: 1499px)" srcset="assets/contact-intro-large.svg">
-  <img src="assets/contact-intro-wide.svg" width="100%" alt="Get in Touch — For engineering, collaboration and project enquiries.">
-</picture>
+<td width="34%" valign="middle" bgcolor="#080d1d">
+<p><img src="assets/contact-mail-icon.svg" width="30" height="30" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Get in Touch</strong></p>
+<p><small>For engineering, collaboration and project enquiries.</small></p>
 </td>
-<td width="68%" valign="middle" align="right" bgcolor="#080d1d">
-<a href="mailto:santhosh.rv.work@gmail.com"><picture><source media="(max-width: 700px)" srcset="assets/contact-email-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-email-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-email-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-email-large.svg"><img src="assets/contact-email.svg" alt="Email santhosh.rv.work@gmail.com"></picture></a><a href="https://www.linkedin.com/in/santhosh-0407rv/"><picture><source media="(max-width: 700px)" srcset="assets/contact-linkedin-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-linkedin-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-linkedin-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-linkedin-large.svg"><img src="assets/contact-linkedin.svg" alt="LinkedIn"></picture></a><a href="https://github.com/santhoshraghuraman"><picture><source media="(max-width: 700px)" srcset="assets/contact-github-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-github-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-github-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-github-large.svg"><img src="assets/contact-github.svg" alt="GitHub"></picture></a><a href="https://santhosh-portfolio-gamma.vercel.app/"><picture><source media="(max-width: 700px)" srcset="assets/contact-portfolio-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-portfolio-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-portfolio-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-portfolio-large.svg"><img src="assets/contact-portfolio.svg" alt="Portfolio"></picture></a>
+<td width="66%" valign="middle" align="right" bgcolor="#080d1d">
+<a href="mailto:santhosh.rv.work@gmail.com"><picture><source media="(max-width: 700px)" srcset="assets/contact-email-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-email-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-email-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-email-large.svg"><img src="assets/contact-email.svg" align="absmiddle" alt="Email santhosh.rv.work@gmail.com"></picture></a>
+<a href="https://www.linkedin.com/in/santhosh-0407rv/"><picture><source media="(max-width: 700px)" srcset="assets/contact-linkedin-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-linkedin-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-linkedin-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-linkedin-large.svg"><img src="assets/contact-linkedin.svg" align="absmiddle" alt="LinkedIn"></picture></a>
+<a href="https://github.com/santhoshraghuraman"><picture><source media="(max-width: 700px)" srcset="assets/contact-github-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-github-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-github-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-github-large.svg"><img src="assets/contact-github.svg" align="absmiddle" alt="GitHub"></picture></a>
+<a href="https://santhosh-portfolio-gamma.vercel.app/"><picture><source media="(max-width: 700px)" srcset="assets/contact-portfolio-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-portfolio-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-portfolio-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-portfolio-large.svg"><img src="assets/contact-portfolio.svg" align="absmiddle" alt="Portfolio"></picture></a>
 </td>
 </tr>
 </table>
 
-<p align="center"><sub><a href="./CONFIGURATION.md">Project documentation</a></sub></p>
+<p align="center"><a href="./CONFIGURATION.md"><img src="assets/project-documentation-pill.svg" width="230" height="42" alt="Open Project Documentation"></a></p>
 
