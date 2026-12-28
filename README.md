@@ -118,7 +118,8 @@ TypeScript · React · Vite
 <table width="100%" border="1" bordercolor="#263452" cellpadding="8" cellspacing="0" bgcolor="#080f20">
 <tr><td valign="top" bgcolor="#080f20">
 
-<p><strong>⚫ GitHub Contributions</strong></p>
+<p><img src="assets/icon-github.svg" width="30" height="30" align="absmiddle" alt="GitHub">&nbsp;&nbsp;<strong>GitHub Contributions</strong></p>
+<img src="assets/quick-links-divider.svg" width="100%" height="1" alt="">
 
 <p align="center">
   <img src="https://ghchart.rshah.org/22c55e/santhoshraghuraman" width="100%" alt="Live GitHub contribution heatmap for santhoshraghuraman">
@@ -136,23 +137,24 @@ TypeScript · React · Vite
 </td>
 
 <td width="33.33%" valign="top" bgcolor="#080f20">
-<table width="100%" border="1" bordercolor="#263452" cellpadding="8" cellspacing="0" bgcolor="#080f20">
+<table width="100%" border="1" bordercolor="#403a77" cellpadding="10" cellspacing="0" bgcolor="#080f20" style="border:1px solid #403a77; border-radius:18px; border-collapse:separate; border-spacing:0; background:#080f20;">
 <tr><td valign="top" bgcolor="#080f20">
 
-<p><strong>Quick Links</strong></p>
+<p><img src="assets/quick-links-heading.svg" width="30" height="30" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Quick Links</strong></p>
+
+<img src="assets/quick-links-divider.svg" width="100%" height="1" alt="">
 
 <details>
-<summary><strong>▰ Other Projects</strong>　↗</summary>
+<summary style="list-style:none; cursor:pointer; padding:13px 3px;"><img src="assets/quick-link-projects.svg" width="27" height="27" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Other Projects</strong><img src="assets/quick-link-arrow.svg" width="22" height="22" align="right" alt=""></summary>
 <a name="other-projects"></a>
 <p><strong><a href="https://github.com/santhoshraghuraman/reliable-vision-automation">Reliable Vision ↗</a></strong></p>
 <p>Excel and CSV lead intake with preview, row validation, duplicate phone detection, Supabase storage, searchable records and dashboard statistics. Built with Next.js, TypeScript and Supabase.</p>
 <p><strong><a href="https://github.com/santhoshraghuraman/nearva">Nearva ↗</a></strong></p>
 <p>Local service discovery with worker registration, admin approval and map-based discovery. Built with FastAPI, Supabase, Leaflet and OpenStreetMap. <a href="https://www.nearva.in/">Product website ↗</a></p>
 </details>
-<hr>
-
+<img src="assets/quick-links-divider.svg" width="100%" height="1" alt="">
 <details>
-<summary><strong>💼 Experience</strong>　↗</summary>
+<summary style="list-style:none; cursor:pointer; padding:13px 3px;"><img src="assets/quick-link-experience.svg" width="27" height="27" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Experience</strong><img src="assets/quick-link-arrow.svg" width="22" height="22" align="right" alt=""></summary>
 <a name="experience"></a>
 <p><strong>Artificial Intelligence Intern — Edunet Foundation, AICTE–IBM SkillsBuild Programme</strong><br>Remote · June 2026 – July 2026</p>
 <p>Developed SciPilot, a seven-stage RAG research assistant for scientific PDFs with source-based citations.</p>
@@ -162,17 +164,23 @@ TypeScript · React · Vite
 <li>Built a document submission and administration platform for Al Madina Consultants using FastAPI, Supabase and Cloudinary.</li>
 </ul>
 </details>
-<hr>
-
+<img src="assets/quick-links-divider.svg" width="100%" height="1" alt="">
 <details>
-<summary><strong>🎓 Education</strong>　↗</summary>
+<summary style="list-style:none; cursor:pointer; padding:13px 3px;"><img src="assets/quick-link-education.svg" width="27" height="27" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Education</strong><img src="assets/quick-link-arrow.svg" width="22" height="22" align="right" alt=""></summary>
 <a name="education"></a>
 <p><strong>Integrated M.Tech in Software Engineering</strong><br>Vellore Institute of Technology (VIT), Vellore · 2022 – July 2027 (expected)</p>
 </details>
-<hr>
-
+<img src="assets/quick-links-divider.svg" width="100%" height="1" alt="">
 <details>
-<summary><strong>⚙ Certifications</strong>　↗</summary>
+<summary style="list-style:none; cursor:pointer; padding:13px 3px;"><img src="assets/quick-link-research.svg" width="27" height="27" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Research &amp; Patent</strong><img src="assets/quick-link-arrow.svg" width="22" height="22" align="right" alt=""></summary>
+<a name="research"></a>
+<p><strong>Indian patent application IN202641067193 A1 (2026)</strong> · Fourth-listed co-inventor</p>
+<p><em>System and Method for Victim-Side Detection and Attribution of SMS and Call Bombing Attacks</em></p>
+<p>Status: application published; patent not granted.</p>
+</details>
+<img src="assets/quick-links-divider.svg" width="100%" height="1" alt="">
+<details>
+<summary style="list-style:none; cursor:pointer; padding:13px 3px;"><img src="assets/quick-link-certifications.svg" width="27" height="27" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Certifications</strong><img src="assets/quick-link-arrow.svg" width="22" height="22" align="right" alt=""></summary>
 <a name="certifications"></a>
 <ul>
 <li>Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate — Oracle</li>
@@ -181,19 +189,9 @@ TypeScript · React · Vite
 <li>Python for Data Science — IBM</li>
 </ul>
 </details>
-<hr>
-
+<img src="assets/quick-links-divider.svg" width="100%" height="1" alt="">
 <details>
-<summary><strong>🏆 Research &amp; Patent</strong>　↗</summary>
-<a name="research"></a>
-<p><strong>Indian patent application IN202641067193 A1 (2026)</strong> · Fourth-listed co-inventor</p>
-<p><em>System and Method for Victim-Side Detection and Attribution of SMS and Call Bombing Attacks</em></p>
-<p>Status: application published; patent not granted.</p>
-</details>
-<hr>
-
-<details>
-<summary><strong>🧩 Technology Stack</strong>　↗</summary>
+<summary style="list-style:none; cursor:pointer; padding:13px 3px;"><img src="assets/quick-link-stack.svg" width="27" height="27" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Technology Stack</strong><img src="assets/quick-link-arrow.svg" width="22" height="22" align="right" alt=""></summary>
 <a name="stack"></a>
 <picture>
   <source media="(max-width: 600px)" srcset="assets/stack-compact-mobile.svg">
