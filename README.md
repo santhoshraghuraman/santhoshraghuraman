@@ -1,10 +1,10 @@
 <div align="center">
 
-<picture style="display:block; overflow:hidden; border-radius:28px; line-height:0;">
+<picture>
   <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/hero-mobile.png">
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.gif">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero.png">
-  <img src="assets/hero.gif" width="100%" style="display:block; width:100%; height:auto; border:0; outline:0; border-radius:28px;" alt="Santhosh R — Software Engineer, AI and Full-Stack Developer, with an animated Earth and orbital path">
+  <img src="assets/hero.gif" width="100%" alt="Santhosh R — Software Engineer, AI and Full-Stack Developer, with an animated Earth and orbital path">
 </picture>
 
 <table role="presentation" width="100%" border="1" frame="box" rules="none" bordercolor="#33446f" cellpadding="3" cellspacing="0" bgcolor="#050b1b" style="width:100%; table-layout:fixed; border:1px solid #33446f; border-radius:58px; border-collapse:separate; border-spacing:0; background:#050b1b; box-shadow:0 0 18px rgba(79,70,229,.16); overflow:hidden;">
