@@ -184,7 +184,9 @@ Deterministic TypeScript layout engine with constraint validation and weighted r
   <a href="https://santhoshraghuraman.github.io/santhoshraghuraman/">
     <picture>
       <source media="(max-width: 480px)" srcset="assets/project-documentation-pill-mobile.svg">
-      <img src="assets/project-documentation-pill.svg" width="420" height="76" alt="Project Documentation — Setup, Configuration, Guides and References">
+      <source media="(max-width: 1024px)" srcset="assets/project-documentation-pill-tablet.svg">
+      <source media="(max-width: 1366px)" srcset="assets/project-documentation-pill-laptop.svg">
+      <img src="assets/project-documentation-pill.svg" alt="Project Documentation — Setup, Configuration, Guides and References">
     </picture>
   </a>
 </p>
