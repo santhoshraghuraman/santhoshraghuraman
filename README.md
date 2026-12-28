@@ -153,7 +153,7 @@
 <p><a href="https://drive.google.com/file/d/1-hWZi2o6ox5LnrxSGFpcaZoA2xtHzJRJ/view?usp=drive_link">View Certificate ↗</a></p>
 </td>
 <td width="50%" valign="top" align="left" bgcolor="#000000">
-<p align="center"><img src="assets/local-rise-web-studio-uploaded.webp" width="440" height="248" alt="Local Rise Web Studio original logo" style="border-radius:16px;object-fit:contain;"></p>
+<p align="center"><img src="assets/local-rise-web-studio-original.webp" width="440" height="248" alt="Local Rise Web Studio original logo" style="border-radius:16px;object-fit:contain;"></p>
 <p><strong>Local Rise Web Studio</strong></p>
 <p><small>Freelance Software Developer</small></p>
 <p><small>December 2024 – Present</small></p>
