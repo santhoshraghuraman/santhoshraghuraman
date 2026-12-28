@@ -48,7 +48,7 @@
 </details>
 </td>
 <td width="33.33%" valign="top" bgcolor="#080f20">
-<p><img src="assets/quick-links-chain.webp" width="30" height="30" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Quick Links</strong></p>
+<p><img src="assets/quick-links-chain.svg" width="30" height="30" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Quick Links</strong></p>
 
 <img src="assets/quick-links-divider.svg" width="100%" height="1" alt="">
 
