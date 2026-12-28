@@ -5,3 +5,17 @@
 @media(max-width:480px){.shell{padding:14px 12px 42px}.hero{padding:29px 20px 19px;border-radius:18px}.hero h1{font-size:35px}.hero-lede{font-size:12px}.hero-actions{gap:8px}.button{font-size:10px;min-height:40px;padding:0 11px}.hero-meta{gap:9px;font-size:8px}.hero-art{height:145px;width:95%;margin-top:9px}.section-block{padding-top:39px}.section-heading{margin-bottom:17px}.section-heading h2{font-size:23px}.section-count{display:none}.project-card{padding:18px}.info-card,.stack-panel,.maintenance-panel{padding:18px}.file-list li{align-items:flex-start;flex-direction:column;gap:4px}.file-list span{text-align:left}.dev-steps{grid-template-columns:1fr 1fr}.step{padding:11px 9px;gap:8px}.stack-chip{padding:7px 9px}.stack-items{gap:7px}.environment-body{padding:5px 15px}.env-row{gap:12px}.footer-links{gap:12px}.topbar{padding:0 13px}.brand{font-size:10px}.github-link{font-size:10px;padding:7px 9px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 :where(a,button):focus-visible{outline:2px solid #a98aff;outline-offset:3px;border-radius:7px}.menu-toggle:focus-visible{outline-offset:4px}
+
+
+/* Mobile hero layout refinement: stack copy and artwork instead of squeezing them side by side. */
+@media(max-width:780px){
+  .hero{display:flex;flex-direction:column;align-items:stretch}
+  .hero-copy{width:100%;max-width:none;flex:none}
+  .hero-art{position:relative;top:auto;right:auto;flex:none;width:min(88%,420px);height:180px;margin:8px auto -4px;opacity:.96}
+}
+@media(max-width:480px){
+  .hero{display:flex;flex-direction:column;align-items:stretch}
+  .hero h1{font-size:clamp(29px,8vw,34px);letter-spacing:-.045em}
+  .hero-actions{display:flex;flex-direction:row;align-items:center;flex-wrap:wrap}
+  .hero-art{width:94%;height:150px;margin:7px auto -3px}
+}
