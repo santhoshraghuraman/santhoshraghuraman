@@ -40,9 +40,7 @@
 
 Checks an AI agent’s tool call before execution and returns <strong>ALLOW, ALERT or BLOCK</strong>.
 
-<p><img src="assets/metric-accuracy.svg" width="22" height="22" align="absmiddle" alt=""> <strong>72.40%</strong> <small>Accuracy</small><br>
-<img src="assets/metric-auc.svg" width="22" height="22" align="absmiddle" alt=""> <strong>0.7782</strong> <small>ROC-AUC</small><br>
-<img src="assets/metric-tests.svg" width="22" height="22" align="absmiddle" alt=""> <strong>523</strong> <small>Tests</small></p>
+<p><span><img src="assets/metric-accuracy.svg" width="22" height="22" align="absmiddle" alt=""> <strong>72.40%</strong><br><small>Accuracy</small></span> &nbsp; <span><img src="assets/metric-auc.svg" width="22" height="22" align="absmiddle" alt=""> <strong>0.7782</strong><br><small>ROC-AUC</small></span> &nbsp; <span><img src="assets/metric-tests.svg" width="22" height="22" align="absmiddle" alt=""> <strong>523</strong><br><small>Tests</small></span></p>
 
 <p><img src="assets/tag-python.svg" alt="Python"> <img src="assets/tag-fastapi.svg" alt="FastAPI"> <img src="assets/tag-scikitlearn.svg" alt="scikit-learn"></p>
 
@@ -55,9 +53,7 @@ Checks an AI agent’s tool call before execution and returns <strong>ALLOW, ALE
 
 Seven-stage retrieval pipeline that answers scientific PDF questions with source citations and grounding checks.
 
-<p><img src="assets/metric-pipeline.svg" width="22" height="22" align="absmiddle" alt=""> <strong>7-Stage</strong> <small>Pipeline</small><br>
-<img src="assets/metric-tests.svg" width="22" height="22" align="absmiddle" alt=""> <strong>378</strong> <small>Tests</small><br>
-<img src="assets/metric-integration.svg" width="22" height="22" align="absmiddle" alt=""> <strong>Granite 13B</strong> <small>Integration implemented; not live-validated</small></p>
+<p><span><img src="assets/metric-pipeline.svg" width="22" height="22" align="absmiddle" alt=""> <strong>7-Stage</strong><br><small>Pipeline</small></span> &nbsp; <span><img src="assets/metric-tests.svg" width="22" height="22" align="absmiddle" alt=""> <strong>378</strong><br><small>Tests</small></span> &nbsp; <span><img src="assets/metric-integration.svg" width="22" height="22" align="absmiddle" alt=""> <strong>Granite 13B</strong><br><small>Integration, not live-validated</small></span></p>
 
 <p><img src="assets/tag-python.svg" alt="Python"> <img src="assets/tag-streamlit.svg" alt="Streamlit"> <img src="assets/tag-faiss.svg" alt="FAISS"></p>
 
@@ -70,9 +66,7 @@ Seven-stage retrieval pipeline that answers scientific PDF questions with source
 
 Deterministic TypeScript layout engine with constraint validation and weighted ranking across six display surfaces.
 
-<p><img src="assets/metric-check.svg" width="22" height="22" align="absmiddle" alt=""> <strong>61</strong> <small>Tests</small><br>
-<img src="assets/metric-speed.svg" width="22" height="22" align="absmiddle" alt=""> <strong>0.110 ms</strong> <small>Mean time</small><br>
-<img src="assets/metric-surfaces.svg" width="22" height="22" align="absmiddle" alt=""> <strong>6</strong> <small>Surfaces</small></p>
+<p><span><img src="assets/metric-check.svg" width="22" height="22" align="absmiddle" alt=""> <strong>61</strong><br><small>Tests</small></span> &nbsp; <span><img src="assets/metric-speed.svg" width="22" height="22" align="absmiddle" alt=""> <strong>0.110 ms</strong><br><small>Mean time</small></span> &nbsp; <span><img src="assets/metric-surfaces.svg" width="22" height="22" align="absmiddle" alt=""> <strong>6</strong><br><small>Surfaces</small></span></p>
 
 <p><img src="assets/tag-typescript.svg" alt="TypeScript"> <img src="assets/tag-react.svg" alt="React"> <img src="assets/tag-vite.svg" alt="Vite"></p>
 
