@@ -131,7 +131,7 @@
 <p align="center"><a href="https://academy.claude.com/verify/33e50e516cd57c1ad0d39355f52e7155">View Certificate ↗</a></p>
 </td>
 <td width="50%" valign="top" align="center" bgcolor="#000000">
-<p align="center"><img src="assets/cert-logo-coursera-ml.svg" width="240" height="82" alt="Coursera logo"></p>
+<p align="center"><img src="assets/cert-logo-coursera-python.svg" width="240" height="82" alt="Coursera logo"></p>
 <p align="center"><strong>Python for Data Science &amp; AI</strong></p>
 <p align="center"><small>Coursera</small></p>
 <p align="center"><a href="https://www.coursera.org/account/accomplishments/verify/TWMJQV9C6C4D">View Certificate ↗</a></p>
