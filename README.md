@@ -101,6 +101,52 @@ Deterministic TypeScript layout engine with constraint validation and weighted r
 <img src="assets/quick-links-divider.svg" width="100%" height="1" alt="">
 
 <details>
+<summary><img src="assets/quick-link-projects.svg" width="25" height="25" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Other Projects</strong><img src="assets/quick-link-arrow.svg" width="20" height="20" align="right" alt=""></summary>
+<a name="other-projects"></a>
+<p><strong><a href="https://github.com/santhoshraghuraman/reliable-vision-automation">Reliable Vision ↗</a></strong></p>
+<p>Excel and CSV lead intake with preview, row validation, duplicate phone detection, Supabase storage, searchable records and dashboard statistics. Built with Next.js, TypeScript and Supabase.</p>
+<p><strong><a href="https://github.com/santhoshraghuraman/nearva">Nearva ↗</a></strong></p>
+<p>Local service discovery with worker registration, admin approval and map-based discovery. Built with FastAPI, Supabase, Leaflet and OpenStreetMap. <a href="https://www.nearva.in/">Product website ↗</a></p>
+</details>
+<img src="assets/quick-links-divider.svg" width="100%" height="1" alt="">
+<details>
+<summary><img src="assets/quick-link-experience.svg" width="25" height="25" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Experience</strong><img src="assets/quick-link-arrow.svg" width="20" height="20" align="right" alt=""></summary>
+<a name="experience"></a>
+<p><strong>Artificial Intelligence Intern — Edunet Foundation, AICTE–IBM SkillsBuild Programme</strong><br>Remote · June 2026 – July 2026</p>
+<p>Developed SciPilot, a seven-stage RAG research assistant for scientific PDFs with source-based citations.</p>
+<p><strong>Freelance Software Developer — Local Rise Web Studio</strong><br>Independent · December 2024 – Present</p>
+<ul>
+<li>Delivered 5+ web projects across e-commerce, business and portfolio domains.</li>
+<li>Built a document submission and administration platform for Al Madina Consultants using FastAPI, Supabase and Cloudinary.</li>
+</ul>
+</details>
+<img src="assets/quick-links-divider.svg" width="100%" height="1" alt="">
+<details>
+<summary><img src="assets/quick-link-education.svg" width="25" height="25" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Education</strong><img src="assets/quick-link-arrow.svg" width="20" height="20" align="right" alt=""></summary>
+<a name="education"></a>
+<p><strong>Integrated M.Tech in Software Engineering</strong><br>Vellore Institute of Technology (VIT), Vellore · 2022 – July 2027 (expected)</p>
+</details>
+<img src="assets/quick-links-divider.svg" width="100%" height="1" alt="">
+<details>
+<summary><img src="assets/quick-link-research.svg" width="25" height="25" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Research &amp; Patent</strong><img src="assets/quick-link-arrow.svg" width="20" height="20" align="right" alt=""></summary>
+<a name="research"></a>
+<p><strong>Indian patent application IN202641067193 A1 (2026)</strong> · Fourth-listed co-inventor</p>
+<p><em>System and Method for Victim-Side Detection and Attribution of SMS and Call Bombing Attacks</em></p>
+<p>Status: application published; patent not granted.</p>
+</details>
+<img src="assets/quick-links-divider.svg" width="100%" height="1" alt="">
+<details>
+<summary><img src="assets/quick-link-certifications.svg" width="25" height="25" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Certifications</strong><img src="assets/quick-link-arrow.svg" width="20" height="20" align="right" alt=""></summary>
+<a name="certifications"></a>
+<ul>
+<li>Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate — Oracle</li>
+<li>Supervised Machine Learning: Regression and Classification — DeepLearning.AI and Stanford Online</li>
+<li>Introduction to Model Context Protocol — Anthropic Claude Academy</li>
+<li>Python for Data Science — IBM</li>
+</ul>
+</details>
+<img src="assets/quick-links-divider.svg" width="100%" height="1" alt="">
+<details>
 <summary><img src="assets/quick-link-stack.svg" width="25" height="25" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Technology Stack</strong><img src="assets/quick-link-arrow.svg" width="20" height="20" align="right" alt=""></summary>
 <a name="stack"></a>
 <picture>
