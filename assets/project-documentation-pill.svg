@@ -1,11 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="60" viewBox="0 0 320 60">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="76" viewBox="0 0 420 76" role="img" aria-labelledby="title desc">
+<title id="title">Project Documentation</title>
+<desc id="desc">Setup, configuration, guides and references</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111b32"/><stop offset="1" stop-color="#0a1227"/></linearGradient>
-  <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9b78ff"/><stop offset=".5" stop-color="#4269bd"/><stop offset="1" stop-color="#8058db"/></linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1730"/><stop offset="1" stop-color="#100d2b"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#438cff"/><stop offset=".52" stop-color="#8a5cf6"/><stop offset="1" stop-color="#d34ce8"/></linearGradient>
+  <linearGradient id="icon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#72c9ff"/><stop offset="1" stop-color="#ad68ff"/></linearGradient>
+  <filter id="glow" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<rect x="1.5" y="1.5" width="317" height="57" rx="28" fill="url(#bg)" stroke="url(#rim)" stroke-width="1.8"/>
-<path d="M27 17h17l7 7v21H27z" fill="none" stroke="#a78bfa" stroke-width="2.5" stroke-linejoin="round"/>
-<path d="M44 17v8h7M33 32h12M33 38h12" fill="none" stroke="#8dd8ff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="68" y="37" fill="#eef3ff" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700">Project Documentation</text>
-<path d="M277 30h20m-8-8 8 8-8 8" fill="none" stroke="#a78bfa" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="2" y="2" width="416" height="72" rx="36" fill="url(#panel)" stroke="url(#edge)" stroke-width="2.5" filter="url(#glow)"/>
+<path d="M34 20h17l8 8v29H34z" fill="none" stroke="url(#icon)" stroke-width="3.2" stroke-linejoin="round"/>
+<path d="M51 20v9h8M41 38h13M41 46h13" fill="none" stroke="#a8c9ff" stroke-width="2.8" stroke-linecap="round"/>
+<text x="82" y="36" fill="#f4f6ff" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700">Project Documentation</text>
+<text x="82" y="55" fill="#bdc9e2" font-family="Arial,Helvetica,sans-serif" font-size="10.5">Setup  •  Configuration  •  Guides  •  References</text>
+<path d="M368 38h25m-10-10 10 10-10 10" fill="none" stroke="#b66cff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
