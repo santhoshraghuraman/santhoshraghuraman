@@ -26,6 +26,109 @@
 
 </div>
 
+<!-- VISIBLE PROFILE SECTIONS: technology, credentials, experience and live work. -->
+<a name="flagship-projects"></a>
+<a name="featured-projects"></a>
+<p><img src="assets/flagship-projects-layers.svg" width="28" height="28" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Featured Projects</strong></p>
+<table width="100%" border="1" bordercolor="#263452" cellpadding="10" cellspacing="8" bgcolor="#080f20">
+<tr>
+<td width="33.33%" valign="top" bgcolor="#080f20">
+<p align="center"><a href="https://github.com/santhoshraghuraman/AgentSentinel"><img src="assets/agentsentinel-thumbnail.png" width="100%" alt="AgentSentinel project thumbnail — AI agent tool-call governance"></a></p>
+<p><img src="assets/featured-agentsentinel.svg" width="28" height="28" align="absmiddle" alt="Security shield">&nbsp;&nbsp;<strong><a href="https://github.com/santhoshraghuraman/AgentSentinel">AgentSentinel ↗</a></strong></p>
+<p>Model-agnostic runtime behavioral governance for autonomous AI agents, with pre-execution risk assessment and <strong>ALLOW, ALERT or BLOCK</strong> decisions.</p>
+<p><small>72.40% accuracy · 0.7782 ROC-AUC · 523 tests</small></p>
+<p><img src="assets/tag-python.svg" alt="Python"> <img src="assets/tag-fastapi.svg" alt="FastAPI"> <img src="assets/tag-scikitlearn.svg" alt="scikit-learn"></p>
+</td>
+<td width="33.33%" valign="top" bgcolor="#080f20">
+<p align="center"><a href="https://github.com/santhoshraghuraman/SciPilot"><img src="assets/scipilot-thumbnail.png" width="100%" alt="SciPilot project thumbnail — scientific PDF research assistant"></a></p>
+<p><img src="assets/featured-scipilot.svg" width="28" height="28" align="absmiddle" alt="Research book">&nbsp;&nbsp;<strong><a href="https://github.com/santhoshraghuraman/SciPilot">SciPilot ↗</a></strong></p>
+<p>Seven-agent research assistant for scientific PDFs, with retrieval, source citations and grounding checks. Includes live IBM watsonx.ai and offline demo modes.</p>
+<p><small>7-agent workflow · 378 tests · Granite 13B integration (not live-validated here)</small></p>
+<p><img src="assets/tag-python.svg" alt="Python"> <img src="assets/tag-streamlit.svg" alt="Streamlit"> <img src="assets/tag-faiss.svg" alt="FAISS"></p>
+</td>
+<td width="33.33%" valign="top" bgcolor="#080f20">
+<p align="center"><a href="https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine"><img src="assets/adaptive-layout-thumbnail.png" width="100%" alt="Adaptive Layout Engine project thumbnail — multi-surface deterministic layout engine"></a></p>
+<p><img src="assets/flagship-projects-layers.svg" width="28" height="28" align="absmiddle" alt="Layered layout icon">&nbsp;&nbsp;<strong><a href="https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine">Adaptive Layout Engine ↗</a></strong></p>
+<p>Framework-agnostic deterministic TypeScript engine for six ad surfaces, using hard and soft constraints, weighted ranking and text fitting.</p>
+<p><small>61 tests · 0.110 ms mean time · 6 surfaces</small></p>
+<p><img src="assets/tag-typescript.svg" alt="TypeScript"> <img src="assets/tag-react.svg" alt="React"> <img src="assets/tag-vite.svg" alt="Vite"> <img src="assets/tag-vitest.svg" alt="Vitest"></p>
+</td>
+</tr>
+</table>
+
+<a name="technology-stack"></a>
+<p><img src="assets/quick-link-stack.svg" width="30" height="30" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Technology Stack</strong></p>
+<p><small>Core languages, backend and data, frontend, applied AI, testing and delivery tools used across the featured work.</small></p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/stack-compact-mobile.svg">
+  <img src="assets/stack-compact.svg" width="100%" alt="Technology stack: Python, TypeScript, JavaScript, SQL, FastAPI, Pydantic, SQLAlchemy, PostgreSQL, SQLite, Supabase, React, Next.js, Vite, Tailwind CSS, Three.js, scikit-learn, FAISS, RAG, Agentic AI, Streamlit, pytest, Vitest, Playwright, Git, GitHub, Vercel and Cloudinary.">
+</picture>
+
+<a name="experience-section"></a>
+<p><img src="assets/quick-link-experience.svg" width="30" height="30" align="absmiddle" alt="">&nbsp;&nbsp;<strong>EXPERIENCE &amp; LIVE WORK</strong></p>
+
+<table width="100%" border="1" bordercolor="#262626" cellpadding="12" cellspacing="8" bgcolor="#000000">
+<tr>
+<td width="50%" valign="top" align="left" bgcolor="#000000">
+<p align="center"><img src="assets/experience-edunet-frame.svg" width="100%" alt="Edunet Foundation and IBM SkillsBuild logo"></p>
+<p><strong>Edunet Foundation</strong></p>
+<ul>
+<li><strong>AICTE–IBM SkillsBuild Programme</strong></li>
+<li>AI Intern · Remote · June 2026 – July 2026</li>
+<li>Developed SciPilot, a seven-agent research assistant for scientific PDFs with source-grounded citations.</li>
+</ul>
+<p><a href="https://drive.google.com/file/d/1-hWZi2o6ox5LnrxSGFpcaZoA2xtHzJRJ/view?usp=drive_link">View Internship Certificate ↗</a></p>
+</td>
+<td width="50%" valign="top" align="left" bgcolor="#000000">
+<p align="center"><img src="assets/local-rise-web-studio-frame.svg" width="100%" alt="Local Rise Web Studio original logo"></p>
+<p><strong>Local Rise Web Studio</strong></p>
+<ul>
+<li><strong>Freelance Software Developer</strong></li>
+<li>December 2024 – Present</li>
+<li>Building and delivering web experiences for local businesses through design and development.</li>
+</ul>
+<p><a href="https://local-rise-web-studio-two.vercel.app/">Visit Live Website ↗</a></p>
+</td>
+</tr>
+</table>
+
+<a name="education"></a>
+<p><img src="assets/quick-link-education.svg" width="30" height="30" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Education</strong></p>
+<p><strong>Integrated M.Tech in Software Engineering</strong><br>Vellore Institute of Technology (VIT), Vellore · 2022 – July 2027 (expected)</p>
+<a name="certifications-section"></a>
+<p><img src="assets/quick-link-certifications.svg" width="30" height="30" align="absmiddle" alt="">&nbsp;&nbsp;<strong>CERTIFICATIONS</strong></p>
+
+<table width="100%" border="1" bordercolor="#262626" cellpadding="12" cellspacing="8" bgcolor="#000000">
+<tr>
+<td width="50%" valign="top" align="center" bgcolor="#000000">
+<p align="center"><img src="assets/cert-logo-coursera-ml.svg" width="240" height="82" alt="Coursera logo"></p>
+<p align="center"><strong>Supervised Machine Learning</strong></p>
+<p align="center"><small>Coursera</small></p>
+<p align="center"><a href="https://www.coursera.org/account/accomplishments/verify/O12PW8DP5XY3">View Certificate ↗</a></p>
+</td>
+<td width="50%" valign="top" align="center" bgcolor="#000000">
+<p align="center"><img src="assets/cert-logo-oracle.svg" width="240" height="82" alt="Oracle logo"></p>
+<p align="center"><strong>Oracle AI Foundations</strong></p>
+<p align="center"><small>Oracle</small></p>
+<p align="center"><a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=C7DFBE3AA925D7235A04773B97BF7562987021A4953D1ED62F14ED4636D055AD">View Certificate ↗</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center" bgcolor="#000000">
+<p align="center"><img src="assets/cert-logo-claude.svg" width="240" height="82" alt="Claude logo"></p>
+<p align="center"><strong>Introduction to MCP</strong></p>
+<p align="center"><small>Claude</small></p>
+<p align="center"><a href="https://academy.claude.com/verify/33e50e516cd57c1ad0d39355f52e7155">View Certificate ↗</a></p>
+</td>
+<td width="50%" valign="top" align="center" bgcolor="#000000">
+<p align="center"><img src="assets/cert-logo-coursera-python.svg" width="240" height="82" alt="Coursera logo"></p>
+<p align="center"><strong>Python for Data Science &amp; AI</strong></p>
+<p align="center"><small>Coursera</small></p>
+<p align="center"><a href="https://www.coursera.org/account/accomplishments/verify/TWMJQV9C6C4D">View Certificate ↗</a></p>
+</td>
+</tr>
+</table>
+
 <!-- ACTIVITY DASHBOARD: three equal-width cards; one table level only. -->
 <table width="100%" border="1" bordercolor="#263452" cellpadding="4" cellspacing="4" bgcolor="#080f20">
 <tr>
@@ -68,9 +171,8 @@
 </details>
 <img src="assets/quick-links-divider.svg" width="100%" height="1" alt="">
 <details>
-<summary><img src="assets/quick-link-education.svg" width="25" height="25" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Education</strong><span aria-hidden="true">&nbsp;&nbsp;→</span></summary>
-<a name="education"></a>
-<p><strong>Integrated M.Tech in Software Engineering</strong><br>Vellore Institute of Technology (VIT), Vellore · 2022 – July 2027 (expected)</p>
+<summary>&nbsp;&nbsp;<strong>Education</strong><span aria-hidden="true">&nbsp;&nbsp;→</span></summary>
+<p><a href="#education">View Education ↓</a></p>
 </details>
 <img src="assets/quick-links-divider.svg" width="100%" height="1" alt="">
 <details>
@@ -92,106 +194,6 @@
 </details>
 
 
-</td>
-</tr>
-</table>
-
-<!-- VISIBLE PROFILE SECTIONS: technology, credentials, experience and live work. -->
-<a name="technology-stack"></a>
-<p><img src="assets/quick-link-stack.svg" width="30" height="30" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Technology Stack</strong></p>
-<p><small>Core languages, backend and data, frontend, applied AI, testing and delivery tools used across the featured work.</small></p>
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/stack-compact-mobile.svg">
-  <img src="assets/stack-compact.svg" width="100%" alt="Technology stack: Python, TypeScript, JavaScript, SQL, FastAPI, Pydantic, SQLAlchemy, PostgreSQL, SQLite, Supabase, React, Next.js, Vite, Tailwind CSS, Three.js, scikit-learn, FAISS, RAG, Agentic AI, Streamlit, pytest, Vitest, Playwright, Git, GitHub, Vercel and Cloudinary.">
-</picture>
-
-<a name="certifications-section"></a>
-<p><img src="assets/quick-link-certifications.svg" width="30" height="30" align="absmiddle" alt="">&nbsp;&nbsp;<strong>CERTIFICATIONS</strong></p>
-
-<table width="100%" border="1" bordercolor="#262626" cellpadding="12" cellspacing="8" bgcolor="#000000">
-<tr>
-<td width="50%" valign="top" align="center" bgcolor="#000000">
-<p align="center"><img src="assets/cert-logo-coursera-ml.svg" width="240" height="82" alt="Coursera logo"></p>
-<p align="center"><strong>Supervised Machine Learning</strong></p>
-<p align="center"><small>Coursera</small></p>
-<p align="center"><a href="https://www.coursera.org/account/accomplishments/verify/O12PW8DP5XY3">View Certificate ↗</a></p>
-</td>
-<td width="50%" valign="top" align="center" bgcolor="#000000">
-<p align="center"><img src="assets/cert-logo-oracle.svg" width="240" height="82" alt="Oracle logo"></p>
-<p align="center"><strong>Oracle AI Foundations</strong></p>
-<p align="center"><small>Oracle</small></p>
-<p align="center"><a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=C7DFBE3AA925D7235A04773B97BF7562987021A4953D1ED62F14ED4636D055AD">View Certificate ↗</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" align="center" bgcolor="#000000">
-<p align="center"><img src="assets/cert-logo-claude.svg" width="240" height="82" alt="Claude logo"></p>
-<p align="center"><strong>Introduction to MCP</strong></p>
-<p align="center"><small>Claude</small></p>
-<p align="center"><a href="https://academy.claude.com/verify/33e50e516cd57c1ad0d39355f52e7155">View Certificate ↗</a></p>
-</td>
-<td width="50%" valign="top" align="center" bgcolor="#000000">
-<p align="center"><img src="assets/cert-logo-coursera-python.svg" width="240" height="82" alt="Coursera logo"></p>
-<p align="center"><strong>Python for Data Science &amp; AI</strong></p>
-<p align="center"><small>Coursera</small></p>
-<p align="center"><a href="https://www.coursera.org/account/accomplishments/verify/TWMJQV9C6C4D">View Certificate ↗</a></p>
-</td>
-</tr>
-</table>
-
-<a name="experience-section"></a>
-<p><img src="assets/quick-link-experience.svg" width="30" height="30" align="absmiddle" alt="">&nbsp;&nbsp;<strong>EXPERIENCE &amp; LIVE WORK</strong></p>
-
-<table width="100%" border="1" bordercolor="#262626" cellpadding="12" cellspacing="8" bgcolor="#000000">
-<tr>
-<td width="50%" valign="top" align="left" bgcolor="#000000">
-<p align="center"><img src="assets/experience-edunet-frame.svg" width="100%" alt="Edunet Foundation and IBM SkillsBuild logo"></p>
-<p><strong>Edunet Foundation</strong></p>
-<ul>
-<li><strong>AICTE–IBM SkillsBuild Programme</strong></li>
-<li>AI Intern · Remote · June 2026 – July 2026</li>
-<li>Developed SciPilot, a seven-agent research assistant for scientific PDFs with source-grounded citations.</li>
-</ul>
-<p><a href="https://drive.google.com/file/d/1-hWZi2o6ox5LnrxSGFpcaZoA2xtHzJRJ/view?usp=drive_link">View Internship Certificate ↗</a></p>
-</td>
-<td width="50%" valign="top" align="left" bgcolor="#000000">
-<p align="center"><img src="assets/local-rise-web-studio-frame.svg" width="100%" alt="Local Rise Web Studio original logo"></p>
-<p><strong>Local Rise Web Studio</strong></p>
-<ul>
-<li><strong>Freelance Software Developer</strong></li>
-<li>December 2024 – Present</li>
-<li>Building and delivering web experiences for local businesses through design and development.</li>
-</ul>
-<p><a href="https://local-rise-web-studio-two.vercel.app/">Visit Live Website ↗</a></p>
-</td>
-</tr>
-</table>
-
-<a name="flagship-projects"></a>
-<a name="featured-projects"></a>
-<p><img src="assets/flagship-projects-layers.svg" width="28" height="28" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Featured Projects</strong></p>
-<table width="100%" border="1" bordercolor="#263452" cellpadding="10" cellspacing="8" bgcolor="#080f20">
-<tr>
-<td width="33.33%" valign="top" bgcolor="#080f20">
-<p align="center"><a href="https://github.com/santhoshraghuraman/AgentSentinel"><img src="assets/agentsentinel-thumbnail.png" width="100%" alt="AgentSentinel project thumbnail — AI agent tool-call governance"></a></p>
-<p><img src="assets/featured-agentsentinel.svg" width="28" height="28" align="absmiddle" alt="Security shield">&nbsp;&nbsp;<strong><a href="https://github.com/santhoshraghuraman/AgentSentinel">AgentSentinel ↗</a></strong></p>
-<p>Model-agnostic runtime behavioral governance for autonomous AI agents, with pre-execution risk assessment and <strong>ALLOW, ALERT or BLOCK</strong> decisions.</p>
-<p><small>72.40% accuracy · 0.7782 ROC-AUC · 523 tests</small></p>
-<p><img src="assets/tag-python.svg" alt="Python"> <img src="assets/tag-fastapi.svg" alt="FastAPI"> <img src="assets/tag-scikitlearn.svg" alt="scikit-learn"></p>
-</td>
-<td width="33.33%" valign="top" bgcolor="#080f20">
-<p align="center"><a href="https://github.com/santhoshraghuraman/SciPilot"><img src="assets/scipilot-thumbnail.png" width="100%" alt="SciPilot project thumbnail — scientific PDF research assistant"></a></p>
-<p><img src="assets/featured-scipilot.svg" width="28" height="28" align="absmiddle" alt="Research book">&nbsp;&nbsp;<strong><a href="https://github.com/santhoshraghuraman/SciPilot">SciPilot ↗</a></strong></p>
-<p>Seven-agent research assistant for scientific PDFs, with retrieval, source citations and grounding checks. Includes live IBM watsonx.ai and offline demo modes.</p>
-<p><small>7-agent workflow · 378 tests · Granite 13B integration (not live-validated here)</small></p>
-<p><img src="assets/tag-python.svg" alt="Python"> <img src="assets/tag-streamlit.svg" alt="Streamlit"> <img src="assets/tag-faiss.svg" alt="FAISS"></p>
-</td>
-<td width="33.33%" valign="top" bgcolor="#080f20">
-<p align="center"><a href="https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine"><img src="assets/adaptive-layout-thumbnail.png" width="100%" alt="Adaptive Layout Engine project thumbnail — multi-surface deterministic layout engine"></a></p>
-<p><img src="assets/flagship-projects-layers.svg" width="28" height="28" align="absmiddle" alt="Layered layout icon">&nbsp;&nbsp;<strong><a href="https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine">Adaptive Layout Engine ↗</a></strong></p>
-<p>Framework-agnostic deterministic TypeScript engine for six ad surfaces, using hard and soft constraints, weighted ranking and text fitting.</p>
-<p><small>61 tests · 0.110 ms mean time · 6 surfaces</small></p>
-<p><img src="assets/tag-typescript.svg" alt="TypeScript"> <img src="assets/tag-react.svg" alt="React"> <img src="assets/tag-vite.svg" alt="Vite"> <img src="assets/tag-vitest.svg" alt="Vitest"></p>
 </td>
 </tr>
 </table>
