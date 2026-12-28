@@ -180,4 +180,11 @@ Deterministic TypeScript layout engine with constraint validation and weighted r
   </tr>
 </table>
 
-<p align="center"><a href="./CONFIGURATION.md"><img src="assets/project-documentation-pill.svg" width="312" height="57" alt="Open Project Documentation"></a></p>
+<p align="center">
+  <a href="./CONFIGURATION.md">
+    <picture>
+      <source media="(max-width: 480px)" srcset="assets/project-documentation-pill-mobile.svg">
+      <img src="assets/project-documentation-pill.svg" width="420" height="76" alt="Project Documentation — Setup, Configuration, Guides and References">
+    </picture>
+  </a>
+</p>
