@@ -152,7 +152,6 @@
 </table>
 
 
-<a name="education"></a>
 <p><img src="assets/quick-link-education.svg" width="30" height="30" align="absmiddle" alt=""> &nbsp;&nbsp;<strong>EDUCATION</strong></p>
 <a name="education"></a>
 <p><strong>Integrated M.Tech in Software Engineering</strong><br>Vellore Institute of Technology (VIT), Vellore · 2022 – July 2027 (expected)</p>
@@ -216,7 +215,6 @@
 </details>
 
 
-<a name="research"></a>
 <p><img src="assets/quick-link-research.svg" width="30" height="30" align="absmiddle" alt=""> &nbsp;&nbsp;<strong>RESEARCH &amp; PATENT</strong></p>
 <a name="research"></a>
 <p><strong>Indian patent application IN202641067193 A1 (2026)</strong> · Fourth-listed co-inventor</p>
@@ -224,7 +222,6 @@
 <p>Status: application published; patent not granted.</p>
 
 
-<a name="other-projects"></a>
 <p><img src="assets/quick-link-projects.svg" width="30" height="30" align="absmiddle" alt=""> &nbsp;&nbsp;<strong>OTHER PROJECTS</strong></p>
 <a name="other-projects"></a>
 <p><strong><a href="https://github.com/santhoshraghuraman/reliable-vision-automation">Reliable Vision ↗</a></strong></p>
