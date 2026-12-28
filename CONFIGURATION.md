@@ -21,7 +21,7 @@
 
 ---
 
-## 🚀 Project Overview
+## Project Overview
 
 This repository powers the GitHub profile: its `README.md`, visual assets and the workflow that generates the 3D contribution graphic. It is a **profile and documentation repository**, not a standalone application.
 
@@ -75,7 +75,7 @@ A TypeScript layout engine designed to generate and validate layouts across diff
 
 ---
 
-## ⚙️ Setup & Configuration
+## Setup & Configuration
 
 This repository is maintained through GitHub's web interface or standard Git workflows. The profile is rendered from `README.md`; the supporting visual files live in `assets/`.
 
@@ -95,7 +95,7 @@ This repository is maintained through GitHub's web interface or standard Git wor
 
 ---
 
-## 💻 Technology Stack
+## Technology Stack
 
 The badges below represent technologies used by the three featured projects or profile automation.
 
@@ -124,7 +124,7 @@ The badges below represent technologies used by the three featured projects or p
 
 ---
 
-## 🗄️ Environment Configuration
+## Environment Configuration
 
 The profile repository does not require application-level environment variables, database credentials or a local runtime to render the README.
 
@@ -140,7 +140,7 @@ The 3D contribution workflow is defined in [`.github/workflows/profile-3d.yml`](
 
 ---
 
-## 🧰 Installation & Development
+## Installation & Development
 
 There is no package installation or application build step for this profile repository.
 
@@ -157,7 +157,7 @@ For application installation, dependency versions and run commands, follow the c
 
 ---
 
-## 🖼️ Profile Assets
+## Profile Assets
 
 The `assets/` directory contains the visual resources used by the profile.
 
@@ -182,7 +182,7 @@ The `assets/` directory contains the visual resources used by the profile.
 
 ---
 
-## 🔧 Maintenance Guidelines
+## Maintenance Guidelines
 
 - Keep project descriptions and technology claims consistent with their source repositories.
 - Do not add unverified metrics, capabilities, credentials or technology badges.
