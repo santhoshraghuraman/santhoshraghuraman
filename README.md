@@ -110,67 +110,68 @@
 <p><small>Verified learning milestones with direct links to the original certificate records.</small></p>
 
 <p align="center">
-  <img src="assets/cert-coursera-original.png" width="240" alt="Original rectangular Coursera logo">
+  <img src="assets/cert-coursera-wordmark-uploaded.webp" height="84" alt="Original Coursera logo supplied for the profile">
 </p>
 
-**Supervised Machine Learning**  
-<small>Coursera</small> · [View Certificate ↗](https://www.coursera.org/account/accomplishments/verify/O12PW8DP5XY3)
+<h3 align="center">Supervised Machine Learning</h3>
+<p align="center"><small>Coursera</small></p>
+<p align="center"><a href="https://www.coursera.org/account/accomplishments/verify/O12PW8DP5XY3"><strong>View Certificate ↗</strong></a></p>
 
 ---
 
 <p align="center">
-  <img src="assets/cert-oracle.webp" width="240" alt="Original Oracle red rectangular logo">
+  <img src="assets/cert-oracle.webp" height="84" alt="Original Oracle red rectangular logo">
 </p>
 
-**Oracle AI Foundations**  
-<small>Oracle</small> · [View Certificate ↗](https://catalog-education.oracle.com/ords/certview/sharebadge?id=C7DFBE3AA925D7235A04773B97BF7562987021A4953D1ED62F14ED4636D055AD)
+<h3 align="center">Oracle AI Foundations</h3>
+<p align="center"><small>Oracle</small></p>
+<p align="center"><a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=C7DFBE3AA925D7235A04773B97BF7562987021A4953D1ED62F14ED4636D055AD"><strong>View Certificate ↗</strong></a></p>
 
 ---
 
 <p align="center">
-  <img src="assets/cert-claude.webp" width="260" alt="Original Claude orange-and-black wordmark">
+  <img src="assets/cert-claude.webp" height="84" alt="Original Claude orange-and-black wordmark">
 </p>
 
-**Introduction to Model Context Protocol**  
-<small>Claude Academy</small> · [View Certificate ↗](https://academy.claude.com/verify/33e50e516cd57c1ad0d39355f52e7155)
+<h3 align="center">Introduction to Model Context Protocol</h3>
+<p align="center"><small>Claude Academy</small></p>
+<p align="center"><a href="https://academy.claude.com/verify/33e50e516cd57c1ad0d39355f52e7155"><strong>View Certificate ↗</strong></a></p>
 
 ---
 
 <p align="center">
-  <img src="assets/cert-coursera-original.png" width="240" alt="Original rectangular Coursera logo">
+  <img src="assets/cert-coursera-wordmark-uploaded.webp" height="84" alt="Original Coursera logo supplied for the profile">
 </p>
 
-**Python for Data Science &amp; AI**  
-<small>Coursera</small> · [View Certificate ↗](https://www.coursera.org/account/accomplishments/verify/TWMJQV9C6C4D)
+<h3 align="center">Python for Data Science &amp; AI</h3>
+<p align="center"><small>Coursera</small></p>
+<p align="center"><a href="https://www.coursera.org/account/accomplishments/verify/TWMJQV9C6C4D"><strong>View Certificate ↗</strong></a></p>
 
 <a name="experience-section"></a>
 <p><img src="assets/quick-link-experience.svg" width="30" height="30" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Experience &amp; Live Work</strong></p>
 
-### Edunet Foundation
-
 <p align="center">
-  <img src="assets/experience-edunet-ibm.webp" width="380" alt="Original combined Edunet Foundation and IBM logo">
+  <img src="assets/experience-edunet-ibm.webp" height="96" alt="Complete original combined Edunet Foundation and IBM logo">
 </p>
 
-**AICTE–IBM SkillsBuild Programme**  
-AI Intern · Remote · June 2026 – July 2026
+<h3 align="center">Edunet Foundation</h3>
+<p align="center"><strong>AICTE–IBM SkillsBuild Programme</strong></p>
+<p align="center">AI Intern · Remote · June 2026 – July 2026</p>
 
-Developed SciPilot, a seven-agent research assistant for scientific PDFs with source-grounded citations.
+<p>Developed SciPilot, a seven-agent research assistant for scientific PDFs with source-grounded citations.</p>
 
-[**View Internship Certificate ↗**](https://drive.google.com/file/d/1-hWZi2o6ox5LnrxSGFpcaZoA2xtHzJRJ/view?usp=drive_link)
+<p align="center"><a href="https://drive.google.com/file/d/1-hWZi2o6ox5LnrxSGFpcaZoA2xtHzJRJ/view?usp=drive_link"><strong>View Internship Certificate ↗</strong></a></p>
 
 ---
 
-### Local Rise Web Studio
-
 <p align="center">
-  <a href="https://local-rise-web-studio-two.vercel.app/"><img src="assets/local-rise-web-studio-original.webp" width="280" alt="Original Local Rise Web Studio logo showing the orange sunrise, navy upward-arrow road symbol, LOCAL RISE wordmark and WEB STUDIO subtitle"></a>
+  <a href="https://local-rise-web-studio-two.vercel.app/"><img src="assets/local-rise-web-studio-uploaded.webp" height="112" alt="Complete original Local Rise Web Studio logo with orange sunrise, navy upward-arrow symbol, LOCAL RISE wordmark and WEB STUDIO subtitle"></a>
 </p>
 
-**Freelance Software Developer**  
-December 2024 – Present
-
-[**Visit Live Website ↗**](https://local-rise-web-studio-two.vercel.app/)
+<h3 align="center">Local Rise Web Studio</h3>
+<p align="center"><strong>Freelance Software Developer</strong></p>
+<p align="center">December 2024 – Present</p>
+<p align="center"><a href="https://local-rise-web-studio-two.vercel.app/"><strong>Visit Live Website ↗</strong></a></p>
 
 <a name="flagship-projects"></a>
 <a name="featured-projects"></a>
