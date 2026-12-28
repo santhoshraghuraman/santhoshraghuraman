@@ -111,7 +111,7 @@
 <table width="100%" border="1" bordercolor="#263452" cellpadding="14" cellspacing="8" bgcolor="#080f20">
 <tr>
 <td width="50%" valign="top" bgcolor="#080f20">
-<p align="center"><img src="assets/cert-coursera-original.webp" height="76" alt="Coursera logo"></p>
+<p align="center"><img src="assets/cert-coursera-original.png" height="76" alt="Coursera logo"></p>
 <p align="center"><strong>Supervised Machine Learning</strong><br><small>Coursera</small></p>
 <p align="center"><a href="https://www.coursera.org/account/accomplishments/verify/O12PW8DP5XY3">View Certificate ↗</a></p>
 </td>
@@ -128,7 +128,7 @@
 <p align="center"><a href="https://academy.claude.com/verify/33e50e516cd57c1ad0d39355f52e7155">View Certificate ↗</a></p>
 </td>
 <td width="50%" valign="top" bgcolor="#080f20">
-<p align="center"><img src="assets/cert-coursera-original.webp" height="76" alt="Coursera logo"></p>
+<p align="center"><img src="assets/cert-coursera-original.png" height="76" alt="Coursera logo"></p>
 <p align="center"><strong>Python for Data Science &amp; AI</strong><br><small>Coursera</small></p>
 <p align="center"><a href="https://www.coursera.org/account/accomplishments/verify/TWMJQV9C6C4D">View Certificate ↗</a></p>
 </td>
