@@ -29,7 +29,7 @@
 
 <details>
 <summary><img src="assets/quick-link-projects.svg" width="25" height="25" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Other Projects</strong><span aria-hidden="true">&nbsp;&nbsp;→</span></summary>
-<a name="other-projects"></a>
+
 <p><strong><a href="https://github.com/santhoshraghuraman/reliable-vision-automation">Reliable Vision ↗</a></strong></p>
 <p>Excel and CSV lead intake with preview, row validation, duplicate phone detection, Supabase storage, searchable records and dashboard statistics. Built with Next.js, TypeScript and Supabase.</p>
 <p><strong><a href="https://github.com/santhoshraghuraman/nearva">Nearva ↗</a></strong></p>
@@ -44,13 +44,13 @@
 <img src="assets/quick-links-divider.svg" width="100%" height="1" alt="">
 <details>
 <summary><img src="assets/quick-link-education.svg" width="25" height="25" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Education</strong><span aria-hidden="true">&nbsp;&nbsp;→</span></summary>
-<a name="education"></a>
+
 <p><strong>Integrated M.Tech in Software Engineering</strong><br>Vellore Institute of Technology (VIT), Vellore · 2022 – July 2027 (expected)</p>
 </details>
 <img src="assets/quick-links-divider.svg" width="100%" height="1" alt="">
 <details>
 <summary><img src="assets/quick-link-research.svg" width="25" height="25" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Research &amp; Patent</strong><span aria-hidden="true">&nbsp;&nbsp;→</span></summary>
-<a name="research"></a>
+
 <p><strong>Indian patent application IN202641067193 A1 (2026)</strong> · Fourth-listed co-inventor</p>
 <p><em>System and Method for Victim-Side Detection and Attribution of SMS and Call Bombing Attacks</em></p>
 <p>Status: application published; patent not granted.</p>
