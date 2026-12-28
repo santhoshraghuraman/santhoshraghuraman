@@ -80,66 +80,35 @@ TypeScript · React · Vite
 </tr>
 </table>
 
-<!-- ACTIVITY DASHBOARD: three equal cards directly below flagship projects. -->
-<table width="100%" border="0" cellpadding="8" cellspacing="8">
-<colgroup>
-  <col width="33.33%">
-  <col width="33.33%">
-  <col width="33.33%">
-</colgroup>
-<tr>
-<td width="33.33%" valign="top" bgcolor="#080f20">
+<!-- RESPONSIVE ACTIVITY DASHBOARD
+     Single-column cards avoid nested fixed-width tables and GitHub mobile overflow.
+-->
 <table width="100%" border="1" bordercolor="#263452" cellpadding="8" cellspacing="0" bgcolor="#080f20">
 <tr><td valign="top" bgcolor="#080f20">
-
-
-
 <picture>
   <source media="(max-width: 768px)" srcset="assets/leetcode-panel-mobile.svg">
   <img src="assets/leetcode-panel-desktop.svg" width="100%" alt="100 LeetCode problems solved: 41 Easy, 55 Medium, 4 Hard">
 </picture>
-
-<table width="100%" cellpadding="3" cellspacing="3">
-<tr>
-<td width="50%" align="center">
-<a href="https://leetcode.com/u/Santhosh191204/"><picture><source media="(max-width: 768px)" srcset="assets/btn-leetcode-panel-mobile.svg"><img src="assets/btn-leetcode-panel-wide.svg" width="100%" alt="Open LeetCode profile"></picture></a>
-</td>
-<td width="50%" align="center">
-<a href="https://github.com/santhoshraghuraman/leetcode-dsa-journey"><picture><source media="(max-width: 768px)" srcset="assets/btn-dsa-panel-mobile.svg"><img src="assets/btn-dsa-panel-wide.svg" width="100%" alt="Open DSA repository"></picture></a>
-</td>
-</tr>
-</table>
-
+<p align="center"><a href="https://leetcode.com/u/Santhosh191204/"><picture><source media="(max-width: 768px)" srcset="assets/btn-leetcode-panel-mobile.svg"><img src="assets/btn-leetcode-panel-wide.svg" width="48%" alt="Open LeetCode profile"></picture></a><a href="https://github.com/santhoshraghuraman/leetcode-dsa-journey"><picture><source media="(max-width: 768px)" srcset="assets/btn-dsa-panel-mobile.svg"><img src="assets/btn-dsa-panel-wide.svg" width="48%" alt="Open DSA repository"></picture></a></p>
 </td></tr>
 </table>
-</td>
 
-<td width="33.33%" valign="top" bgcolor="#080f20">
 <table width="100%" border="1" bordercolor="#263452" cellpadding="8" cellspacing="0" bgcolor="#080f20">
 <tr><td valign="top" bgcolor="#080f20">
-
 <p><img src="assets/icon-github.svg" width="30" height="30" align="absmiddle" alt="GitHub">&nbsp;&nbsp;<strong>GitHub Contributions</strong></p>
 <img src="assets/quick-links-divider.svg" width="100%" height="1" alt="">
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/22c55e/santhoshraghuraman" width="100%" alt="Live GitHub contribution heatmap for santhoshraghuraman">
-</p>
+<p align="center"><img src="https://ghchart.rshah.org/22c55e/santhoshraghuraman" width="100%" alt="Live GitHub contribution heatmap for santhoshraghuraman"></p>
 <p align="center"><strong>Contribution activity</strong></p>
 <p align="center"><a href="https://github.com/santhoshraghuraman?tab=overview">View all GitHub activity ↗</a></p>
-
 <details>
 <summary><strong>Open 3D contribution view</strong></summary>
 <p align="center"><img src="profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D GitHub contribution visualisation"></p>
 </details>
-
 </td></tr>
 </table>
-</td>
 
-<td width="33.33%" valign="top" bgcolor="#080f20">
-<table width="100%" border="1" bordercolor="#403a77" cellpadding="10" cellspacing="0" bgcolor="#080f20" style="border:1px solid #403a77; border-radius:18px; border-collapse:separate; border-spacing:0; background:#080f20;">
+<table width="100%" border="1" bordercolor="#403a77" cellpadding="10" cellspacing="0" bgcolor="#080f20">
 <tr><td valign="top" bgcolor="#080f20">
-
 <p><img src="assets/quick-links-heading.svg" width="30" height="30" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Quick Links</strong></p>
 
 <img src="assets/quick-links-divider.svg" width="100%" height="1" alt="">
@@ -199,14 +168,12 @@ TypeScript · React · Vite
 </picture>
 </details>
 
+
 </td></tr>
 </table>
-</td>
-</tr>
-</table>
 
-<!-- GET IN TOUCH: one clean glass panel; contact buttons stay inline without nested tables. -->
-<table width="100%" border="1" bordercolor="#25264a" cellpadding="1" cellspacing="0" bgcolor="#080d1d" style="border-radius:22px; border-collapse:separate; border-spacing:0;">
+<!-- GET IN TOUCH: one responsive panel; button images wrap naturally on narrow screens. -->
+<table width="100%" border="1" bordercolor="#25264a" cellpadding="6" cellspacing="0" bgcolor="#080d1d">
 <tr>
 <td width="34%" valign="middle" bgcolor="#080d1d">
 <picture>
@@ -217,8 +184,8 @@ TypeScript · React · Vite
   <img src="assets/contact-intro-wide.svg" width="100%" alt="Get in Touch — For engineering, collaboration and project enquiries.">
 </picture>
 </td>
-<td width="66%" valign="middle" align="right" nowrap bgcolor="#080d1d">
-<p align="right" style="white-space:nowrap; margin:0;"><a href="mailto:santhosh.rv.work@gmail.com"><picture><source media="(max-width: 700px)" srcset="assets/contact-email-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-email-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-email-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-email-large.svg"><img src="assets/contact-email.svg" alt="Email santhosh.rv.work@gmail.com"></picture></a><a href="https://www.linkedin.com/in/santhosh-0407rv/"><picture><source media="(max-width: 700px)" srcset="assets/contact-linkedin-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-linkedin-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-linkedin-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-linkedin-large.svg"><img src="assets/contact-linkedin.svg" alt="LinkedIn"></picture></a><a href="https://github.com/santhoshraghuraman"><picture><source media="(max-width: 700px)" srcset="assets/contact-github-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-github-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-github-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-github-large.svg"><img src="assets/contact-github.svg" alt="GitHub"></picture></a><a href="https://santhosh-portfolio-gamma.vercel.app/"><picture><source media="(max-width: 700px)" srcset="assets/contact-portfolio-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-portfolio-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-portfolio-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-portfolio-large.svg"><img src="assets/contact-portfolio.svg" alt="Portfolio"></picture></a></p>
+<td width="66%" valign="middle" align="right" bgcolor="#080d1d">
+<p align="right"><a href="mailto:santhosh.rv.work@gmail.com"><picture><source media="(max-width: 700px)" srcset="assets/contact-email-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-email-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-email-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-email-large.svg"><img src="assets/contact-email.svg" alt="Email santhosh.rv.work@gmail.com"></picture></a><a href="https://www.linkedin.com/in/santhosh-0407rv/"><picture><source media="(max-width: 700px)" srcset="assets/contact-linkedin-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-linkedin-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-linkedin-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-linkedin-large.svg"><img src="assets/contact-linkedin.svg" alt="LinkedIn"></picture></a><a href="https://github.com/santhoshraghuraman"><picture><source media="(max-width: 700px)" srcset="assets/contact-github-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-github-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-github-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-github-large.svg"><img src="assets/contact-github.svg" alt="GitHub"></picture></a><a href="https://santhosh-portfolio-gamma.vercel.app/"><picture><source media="(max-width: 700px)" srcset="assets/contact-portfolio-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-portfolio-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-portfolio-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-portfolio-large.svg"><img src="assets/contact-portfolio.svg" alt="Portfolio"></picture></a></p>
 </td>
 </tr>
 </table>
