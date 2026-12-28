@@ -160,18 +160,24 @@ Deterministic TypeScript layout engine with constraint validation and weighted r
 </tr>
 </table>
 
-<!-- GET IN TOUCH: 35/65 single-row layout; four contact links stay in one row. -->
-<table width="100%" border="1" bordercolor="#34315f" cellpadding="4" cellspacing="0" bgcolor="#070d20">
-<tr>
-<td width="35%" valign="middle" bgcolor="#070d20">
-<p><img src="assets/contact-mail-icon.svg" width="34" height="34" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Get in Touch</strong></p>
-<p>For engineering, collaboration and project enquiries.</p>
-</td>
-<td width="24%" valign="middle" align="center" bgcolor="#070d20"><a href="mailto:santhosh.rv.work@gmail.com"><picture><source media="(max-width: 700px)" srcset="assets/contact-email-mobile-compact.svg"><source media="(max-width: 899px)" srcset="assets/contact-email-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-email-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-email-large.svg"><img src="assets/contact-email.svg" align="absmiddle" alt="Email santhosh.rv.work@gmail.com"></picture></a></td>
-<td width="14%" valign="middle" align="center" bgcolor="#070d20"><a href="https://www.linkedin.com/in/santhosh-0407rv/"><picture><source media="(max-width: 700px)" srcset="assets/contact-linkedin-mobile-compact.svg"><source media="(max-width: 899px)" srcset="assets/contact-linkedin-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-linkedin-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-linkedin-large.svg"><img src="assets/contact-linkedin.svg" align="absmiddle" alt="LinkedIn"></picture></a></td>
-<td width="13%" valign="middle" align="center" bgcolor="#070d20"><a href="https://github.com/santhoshraghuraman"><picture><source media="(max-width: 700px)" srcset="assets/contact-github-mobile-compact.svg"><source media="(max-width: 899px)" srcset="assets/contact-github-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-github-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-github-large.svg"><img src="assets/contact-github.svg" align="absmiddle" alt="GitHub"></picture></a></td>
-<td width="14%" valign="middle" align="center" bgcolor="#070d20"><a href="https://santhosh-portfolio-gamma.vercel.app/"><picture><source media="(max-width: 700px)" srcset="assets/contact-portfolio-mobile-compact.svg"><source media="(max-width: 899px)" srcset="assets/contact-portfolio-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-portfolio-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-portfolio-large.svg"><img src="assets/contact-portfolio.svg" align="absmiddle" alt="Portfolio"></picture></a></td>
-</tr>
+<!-- GET IN TOUCH: two-section 35/65 panel; contact links share one controlled row. -->
+<table width="100%" border="1" bordercolor="#34315f" cellpadding="5" cellspacing="0" bgcolor="#070d20">
+  <tr>
+    <td width="35%" valign="middle" bgcolor="#070d20">
+      <p><img src="assets/contact-mail-icon.svg" width="34" height="34" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Get in Touch</strong></p>
+      <p>For engineering, collaboration and project enquiries.</p>
+    </td>
+    <td width="65%" valign="middle" bgcolor="#070d20">
+      <table width="100%" border="0" cellpadding="2" cellspacing="0" bgcolor="#070d20">
+        <tr>
+          <td width="42%" align="center" valign="middle"><a href="mailto:santhosh.rv.work@gmail.com"><picture><source media="(max-width: 700px)" srcset="assets/contact-email-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-email-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-email-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-email-large.svg"><img src="assets/contact-email.svg" width="100%" alt="Email santhosh.rv.work@gmail.com"></picture></a></td>
+          <td width="20%" align="center" valign="middle"><a href="https://www.linkedin.com/in/santhosh-0407rv/"><picture><source media="(max-width: 700px)" srcset="assets/contact-linkedin-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-linkedin-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-linkedin-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-linkedin-large.svg"><img src="assets/contact-linkedin.svg" width="100%" alt="LinkedIn"></picture></a></td>
+          <td width="18%" align="center" valign="middle"><a href="https://github.com/santhoshraghuraman"><picture><source media="(max-width: 700px)" srcset="assets/contact-github-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-github-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-github-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-github-large.svg"><img src="assets/contact-github.svg" width="100%" alt="GitHub"></picture></a></td>
+          <td width="20%" align="center" valign="middle"><a href="https://santhosh-portfolio-gamma.vercel.app/"><picture><source media="(max-width: 700px)" srcset="assets/contact-portfolio-mobile.svg"><source media="(max-width: 899px)" srcset="assets/contact-portfolio-tablet.svg"><source media="(max-width: 1199px)" srcset="assets/contact-portfolio-medium.svg"><source media="(max-width: 1499px)" srcset="assets/contact-portfolio-large.svg"><img src="assets/contact-portfolio.svg" width="100%" alt="Portfolio"></picture></a></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
 </table>
 
 <p align="center"><a href="./CONFIGURATION.md"><img src="assets/project-documentation-pill.svg" width="312" height="57" alt="Open Project Documentation"></a></p>
