@@ -110,25 +110,25 @@
 <p><small>Verified learning milestones with direct links to the original certificate records.</small></p>
 <table width="100%" border="1" bordercolor="#263452" cellpadding="14" cellspacing="8" bgcolor="#080f20">
 <tr>
-<td width="50%" valign="middle" bgcolor="#080f20">
-<p align="center"><img src="assets/cert-coursera.webp" height="76" alt="Coursera logo"></p>
+<td width="50%" valign="top" bgcolor="#080f20">
+<p align="center"><img src="assets/cert-coursera-original.webp" height="76" alt="Coursera logo"></p>
 <p align="center"><strong>Supervised Machine Learning</strong><br><small>Coursera</small></p>
 <p align="center"><a href="https://www.coursera.org/account/accomplishments/verify/O12PW8DP5XY3">View Certificate ↗</a></p>
 </td>
-<td width="50%" valign="middle" bgcolor="#080f20">
+<td width="50%" valign="top" bgcolor="#080f20">
 <p align="center"><img src="assets/cert-oracle.webp" height="76" alt="Oracle logo"></p>
 <p align="center"><strong>Oracle AI Foundations</strong><br><small>Oracle</small></p>
 <p align="center"><a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=C7DFBE3AA925D7235A04773B97BF7562987021A4953D1ED62F14ED4636D055AD">View Certificate ↗</a></p>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="middle" bgcolor="#080f20">
+<td width="50%" valign="top" bgcolor="#080f20">
 <p align="center"><img src="assets/cert-claude.webp" height="76" alt="Claude logo"></p>
 <p align="center"><strong>Introduction to Model Context Protocol</strong><br><small>Claude Academy</small></p>
 <p align="center"><a href="https://academy.claude.com/verify/33e50e516cd57c1ad0d39355f52e7155">View Certificate ↗</a></p>
 </td>
-<td width="50%" valign="middle" bgcolor="#080f20">
-<p align="center"><img src="assets/cert-coursera.webp" height="76" alt="Coursera logo"></p>
+<td width="50%" valign="top" bgcolor="#080f20">
+<p align="center"><img src="assets/cert-coursera-original.webp" height="76" alt="Coursera logo"></p>
 <p align="center"><strong>Python for Data Science &amp; AI</strong><br><small>Coursera</small></p>
 <p align="center"><a href="https://www.coursera.org/account/accomplishments/verify/TWMJQV9C6C4D">View Certificate ↗</a></p>
 </td>
@@ -147,64 +147,39 @@
 <p><a href="https://drive.google.com/file/d/1-hWZi2o6ox5LnrxSGFpcaZoA2xtHzJRJ/view?usp=drive_link">View Internship Certificate ↗</a></p>
 </td>
 <td width="50%" valign="top" bgcolor="#080f20">
-<p align="center"><img src="assets/local-rise-web-studio.webp" height="112" alt="Original Local Rise Web Studio logo with sunrise, upward-arrow road symbol and wordmark"></p>
+<p align="center"><a href="https://local-rise-web-studio-two.vercel.app/"><img src="assets/local-rise-web-studio-original.webp" height="112" alt="Original Local Rise Web Studio logo with orange sunrise, navy upward-road symbol and full wordmark"></a></p>
 <p><strong>Local Rise Web Studio</strong></p>
 <p><strong>Freelance Software Developer</strong><br><small>December 2024 – Present</small></p>
-<p>Delivered 5+ web projects across e-commerce, business and portfolio domains.</p>
-<p>Built a document submission and administration platform for AI Madina Consultants using FastAPI, Supabase and Cloudinary.</p>
 <p><a href="https://local-rise-web-studio-two.vercel.app/">Visit Live Website ↗</a></p>
 </td>
 </tr>
 </table>
-
 
 <a name="flagship-projects"></a>
 <a name="featured-projects"></a>
 <p><img src="assets/flagship-projects-layers.svg" width="28" height="28" align="absmiddle" alt="">&nbsp;&nbsp;<strong>Featured Projects</strong></p>
 <table width="100%" border="1" bordercolor="#263452" cellpadding="10" cellspacing="8" bgcolor="#080f20">
 <tr>
-<td width="100%" valign="top" bgcolor="#080f20">
-<table width="100%" border="0" cellpadding="4" cellspacing="0" bgcolor="#080f20">
-<tr>
-<td width="160" valign="middle" align="center"><a href="https://github.com/santhoshraghuraman/AgentSentinel"><img src="assets/agentsentinel-thumbnail.png" width="145" alt="AgentSentinel project preview"></a></td>
-<td valign="middle">
+<td width="33.33%" valign="top" bgcolor="#080f20">
+<p align="center"><a href="https://github.com/santhoshraghuraman/AgentSentinel"><img src="assets/agentsentinel-thumbnail.png" width="100%" alt="AgentSentinel project thumbnail — AI agent tool-call governance"></a></p>
 <p><img src="assets/featured-agentsentinel.svg" width="28" height="28" align="absmiddle" alt="Security shield">&nbsp;&nbsp;<strong><a href="https://github.com/santhoshraghuraman/AgentSentinel">AgentSentinel ↗</a></strong></p>
 <p>Model-agnostic runtime behavioral governance for autonomous AI agents, with pre-execution risk assessment and <strong>ALLOW, ALERT or BLOCK</strong> decisions.</p>
 <p><small>72.40% accuracy · 0.7782 ROC-AUC · 523 tests</small></p>
-<p><img src="assets/tag-python.svg" alt="Python"> <img src="assets/tag-fastapi.svg" alt="FastAPI"> <img src="assets/tag-scikitlearn.svg" alt="scikit-learn"> · <a href="https://github.com/santhoshraghuraman/AgentSentinel">View Repository ↗</a></p>
+<p><img src="assets/tag-python.svg" alt="Python"> <img src="assets/tag-fastapi.svg" alt="FastAPI"> <img src="assets/tag-scikitlearn.svg" alt="scikit-learn"></p>
 </td>
-</tr>
-</table>
-</td>
-</tr>
-<tr>
-<td width="100%" valign="top" bgcolor="#080f20">
-<table width="100%" border="0" cellpadding="4" cellspacing="0" bgcolor="#080f20">
-<tr>
-<td width="160" valign="middle" align="center"><a href="https://github.com/santhoshraghuraman/SciPilot"><img src="assets/scipilot-thumbnail.png" width="145" alt="SciPilot project preview"></a></td>
-<td valign="middle">
+<td width="33.33%" valign="top" bgcolor="#080f20">
+<p align="center"><a href="https://github.com/santhoshraghuraman/SciPilot"><img src="assets/scipilot-thumbnail.png" width="100%" alt="SciPilot project thumbnail — scientific PDF research assistant"></a></p>
 <p><img src="assets/featured-scipilot.svg" width="28" height="28" align="absmiddle" alt="Research book">&nbsp;&nbsp;<strong><a href="https://github.com/santhoshraghuraman/SciPilot">SciPilot ↗</a></strong></p>
 <p>Seven-agent research assistant for scientific PDFs, with retrieval, source citations and grounding checks. Includes live IBM watsonx.ai and offline demo modes.</p>
 <p><small>7-agent workflow · 378 tests · Granite 13B integration (not live-validated here)</small></p>
-<p><img src="assets/tag-python.svg" alt="Python"> <img src="assets/tag-streamlit.svg" alt="Streamlit"> <img src="assets/tag-faiss.svg" alt="FAISS"> · <a href="https://github.com/santhoshraghuraman/SciPilot">View Repository ↗</a></p>
+<p><img src="assets/tag-python.svg" alt="Python"> <img src="assets/tag-streamlit.svg" alt="Streamlit"> <img src="assets/tag-faiss.svg" alt="FAISS"></p>
 </td>
-</tr>
-</table>
-</td>
-</tr>
-<tr>
-<td width="100%" valign="top" bgcolor="#080f20">
-<table width="100%" border="0" cellpadding="4" cellspacing="0" bgcolor="#080f20">
-<tr>
-<td width="160" valign="middle" align="center"><a href="https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine"><img src="assets/adaptive-layout-thumbnail.png" width="145" alt="Adaptive Layout Engine project preview"></a></td>
-<td valign="middle">
+<td width="33.33%" valign="top" bgcolor="#080f20">
+<p align="center"><a href="https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine"><img src="assets/adaptive-layout-thumbnail.png" width="100%" alt="Adaptive Layout Engine project thumbnail — multi-surface deterministic layout engine"></a></p>
 <p><img src="assets/flagship-projects-layers.svg" width="28" height="28" align="absmiddle" alt="Layered layout icon">&nbsp;&nbsp;<strong><a href="https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine">Adaptive Layout Engine ↗</a></strong></p>
 <p>Framework-agnostic deterministic TypeScript engine for six ad surfaces, using hard and soft constraints, weighted ranking and text fitting.</p>
 <p><small>61 tests · 0.110 ms mean time · 6 surfaces</small></p>
-<p><img src="assets/tag-typescript.svg" alt="TypeScript"> <img src="assets/tag-react.svg" alt="React"> <img src="assets/tag-vite.svg" alt="Vite"> <img src="assets/tag-vitest.svg" alt="Vitest"> · <a href="https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine">View Repository ↗</a></p>
-</td>
-</tr>
-</table>
+<p><img src="assets/tag-typescript.svg" alt="TypeScript"> <img src="assets/tag-react.svg" alt="React"> <img src="assets/tag-vite.svg" alt="Vite"> <img src="assets/tag-vitest.svg" alt="Vitest"></p>
 </td>
 </tr>
 </table>
