@@ -1,39 +1,111 @@
 # Configuration & Project Documentation
 
-This is my GitHub profile repository (`santhoshraghuraman/santhoshraghuraman`). GitHub displays its `README.md` on my profile page. It holds that README, its supporting assets and the contribution-graph workflow. The profile itself does not require Node.js installation, environment variables or application runtime configuration.
+A practical guide to the **santhoshraghuraman/santhoshraghuraman** profile repository. This repository publishes the GitHub profile README, its visual assets, and the workflow that generates the 3D contribution graphic. It is a profile/documentation repository, not a standalone application.
+
+---
+
+## Contents
+
+- [Project Setup & Configuration](#project-setup--configuration)
+- [Technology Stack](#technology-stack)
+- [Environment Configuration](#environment-configuration)
+- [Installation & Development Instructions](#installation--development-instructions)
+- [Profile Assets](#profile-assets)
+- [Maintenance & Documentation Guidelines](#maintenance--documentation-guidelines)
+
+---
 
 ## Project Setup & Configuration
 
-For installation, prerequisites, environment variables and execution instructions, refer to each project's own documentation.
+The profile repository is centred on `README.md`. GitHub renders that file on the owner's profile when the repository name matches the account name.
 
-| Project | Technology | Documentation |
+| Project | Verified technology summary | Repository |
 |---|---|---|
-| AgentSentinel | Python, FastAPI, React | [Repository](https://github.com/santhoshraghuraman/AgentSentinel) |
-| SciPilot | Python, Streamlit, FAISS | [Repository](https://github.com/santhoshraghuraman/SciPilot) |
-| Adaptive Layout Engine | TypeScript, React, Vite | [Repository](https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine) |
-| Reliable Vision | Next.js, TypeScript, Supabase | [Repository](https://github.com/santhoshraghuraman/reliable-vision-automation) |
-| Nearva | Python, FastAPI, Supabase | [Repository](https://github.com/santhoshraghuraman/nearva) |
+| AgentSentinel | Python · FastAPI · React | [Open repository](https://github.com/santhoshraghuraman/AgentSentinel) |
+| SciPilot | Python · Streamlit · FAISS | [Open repository](https://github.com/santhoshraghuraman/SciPilot) |
+| Adaptive Layout Engine | TypeScript · React · Vite | [Open repository](https://github.com/santhoshraghuraman/flamai-adaptive-layout-engine) |
+
+For application prerequisites, setup commands, environment variables, and run instructions, use the README and configuration examples in the relevant project repository. Those requirements are project-specific and are not duplicated here.
+
+---
+
+## Technology Stack
+
+| Area | Technologies / tools represented in the profile |
+|---|---|
+| Languages | Python, TypeScript, JavaScript |
+| Backend & APIs | FastAPI |
+| Frontend | React |
+| Application UI | Streamlit |
+| Retrieval / search | FAISS |
+| Build tooling | Vite |
+| Profile automation | GitHub Actions |
+| Presentation assets | Markdown, SVG, PNG, GIF |
+
+The profile's technology artwork is maintained separately in the `assets/` directory. Update the artwork only when the corresponding profile content or verified skills change.
+
+---
 
 ## Environment Configuration
 
-Configuration requirements vary by project.
+The profile repository does **not** require application-level environment variables, database credentials, or a local runtime to display its README.
 
-Refer to the individual project's README and environment example files before setting up its local environment.
+The 3D contribution workflow uses GitHub Actions and the repository-provided `GITHUB_TOKEN` secret context. The workflow is configured in [`.github/workflows/profile-3d.yml`](.github/workflows/profile-3d.yml). Do not create or paste a personal access token into the README or committed files.
 
-Never commit:
-- API keys
-- Database passwords
-- Private access tokens
-- Production credentials
+For the individual application repositories:
+
+1. Read that project's current README first.
+2. Check its tracked environment example file, if one exists.
+3. Use the exact variable names and setup instructions documented by that project.
+4. Keep real credentials in the project's approved local secret store; never commit them.
+
+---
+
+## Installation & Development Instructions
+
+There is no package installation or application build step for this profile repository.
+
+To update the profile safely:
+
+1. Edit `README.md` for profile text, section order, and links.
+2. Edit the relevant existing file under `assets/` when a profile image or icon needs to change.
+3. Keep asset paths relative to the repository root (for example, `assets/hero.gif`).
+4. Check every changed link and asset path before committing.
+5. Open the repository's [README preview](https://github.com/santhoshraghuraman/santhoshraghuraman) and confirm the rendered result at the widths you use.
+
+Do not add application dependencies or environment variables to this repository unless its purpose genuinely changes.
+
+---
 
 ## Profile Assets
 
-The profile README loads its artwork from `assets/` using relative paths: the hero (`hero*.gif`, `hero*.png`), section titles (`title-*.svg`), project cards (`card-*.png`), the compact stack (`stack-compact*.svg`), navigation buttons and the LeetCode card. Project cards contain real application screenshots. Earlier artwork, including the original thumbnails, is kept but not referenced.
+The README references static files from `assets/`. Common asset groups include:
 
-The hero globe is rendered from NASA night-lights imagery distributed with the `three-globe` package.
+| Asset group | Purpose |
+|---|---|
+| `hero*.gif`, `hero*.png` | Animated profile hero and static fallbacks |
+| `title-*.svg` | Section title artwork |
+| `card-*.png` | Project-card imagery |
+| `contact-*.svg` | Email, LinkedIn, GitHub, and portfolio buttons |
+| `project-documentation-pill.svg` | Link artwork for this document |
+| `stack-compact*.svg` | Technology-stack graphic |
+| `btn-*.svg` | Profile navigation artwork |
+| LeetCode SVG asset(s) | Coding-practice summary |
 
-## Maintenance
+Keep referenced filenames stable unless all corresponding README references are updated in the same change. Prefer optimised SVG for simple vector artwork and appropriately compressed raster/GIF assets for imagery and animation. Provide meaningful alt text for informative images.
 
-When project technologies, capabilities, benchmarks or documentation change, update the corresponding project description in the profile README.
+---
 
-All performance claims should include their measurement context.
+## Maintenance & Documentation Guidelines
+
+- Keep project names, links, technologies, and claims aligned with the current project repositories.
+- Do not publish credentials, access tokens, private URLs, or personal data in Markdown or assets.
+- Keep links descriptive and verify that they resolve to the intended destination.
+- Preserve the profile's existing visual language and responsive image variants when editing contact or navigation artwork.
+- Use concise headings, readable tables, and fenced code blocks only when a verified command or example is available.
+- Update this guide whenever the repository structure, profile assets, or GitHub Actions workflow changes.
+- Keep performance figures and benchmark claims accompanied by their measurement context in the relevant project documentation.
+
+---
+
+*Last reviewed: 28 December 2026.*
